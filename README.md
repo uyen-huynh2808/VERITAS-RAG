@@ -130,15 +130,7 @@ Chạy trên PDF kiểm thử trong `data/contract` và manifest `data/contract/
 python -m run.run_contract_eval
 ```
 
-Hoặc chỉ định parser/PDF directory, bật ghi quarantine hoặc chấm một file kết quả JSON đã có:
-
-```powershell
-python -m run.run_contract_eval --pdf-dir data/contract --parser pymupdf
-python -m run.run_contract_eval --write-quarantine
-python -m run.run_contract_eval --input results/contract/mutation_results.json
-```
-
-Chế độ PDF chạy contract checkpoints và so sánh với manifest. Báo cáo có Contract Detection Rate, rule-hit rates, kết quả theo mutation type/layer/severity/variant, false-positive rate, confusion matrix, checkpoint distribution và thời gian contract. Script không tự sinh PDF mutation; các PDF kiểm thử và kỳ vọng được cung cấp sẵn. Mặc định không ghi lakehouse; `--write-quarantine` bật lưu quarantine reports.
+Chế độ PDF chạy contract checkpoints và so sánh với manifest. Báo cáo có Contract Detection Rate, rule-hit rates, kết quả theo mutation type/layer/severity/variant, false-positive rate, confusion matrix, checkpoint distribution và thời gian contract. Script không tự sinh PDF mutation; các PDF kiểm thử và kỳ vọng được cung cấp sẵn. Mặc định không ghi lakehouse.
 
 ## Metric và giới hạn diễn giải
 
