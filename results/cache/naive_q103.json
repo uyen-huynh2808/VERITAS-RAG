@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2026, một cơ sở giáo dục nghề nghiệp đã có quyết định thành lập trước ngày này phải đáp ứng chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn chuyển tiếp bao lâu?",
-  "answer": "Cơ sở giáo dục nghề nghiệp phải đáp ứng chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn **60 tháng** kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.\n\nNguồn: 124/2025/QH15.",
-  "latency_ms": 7224.870000034571,
+  "answer": "Cơ sở giáo dục nghề nghiệp phải đáp ứng chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn **60 tháng** kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.  \nNguồn: 124/2025/QH15.",
+  "latency_ms": 951.2082000001101,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.14:20:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cơ sở giáo dục nghề nghiệp đã có quyết định thành lập trước ngày 01/01/2026 phải đáp ứng chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn 60 tháng kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:45.14:20:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Các cơ sở giáo dục nghề nghiệp đã có quyết định về việc thành lập... trước ngày 01 tháng 01 năm 2026 phải đáp ứng quy định chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn 60 tháng kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

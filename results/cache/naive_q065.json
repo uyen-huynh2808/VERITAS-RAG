@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Sau ngày 01/01/2021, Bộ luật Lao động 10/2012/QH13 còn tiếp tục có hiệu lực theo điều khoản thi hành của Bộ luật 45/2019/QH14 không?",
-  "answer": "Không, Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày 01/01/2021 khi Bộ luật 45/2019/QH14 có hiệu lực.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 7905.209299991839,
+  "answer": "Không, Bộ luật Lao động 10/2012/QH13 hết hiệu lực thi hành kể từ ngày 01/01/2021. N​guồn: 45/2019/QH14.",
+  "latency_ms": 450.7039000018267,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động 10/2012/QH13 hết hiệu lực thi hành kể từ ngày 01/01/2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ Bộ luật 45/2019/QH14 có hiệu lực từ 01/01/2021 và Bộ luật Lao động 10/2012/QH13 hết hiệu lực kể từ ngày đó.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động 10/2012/QH13 không còn tiếp tục có hiệu lực sau ngày 01/01/2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Do Bộ luật 10/2012/QH13 hết hiệu lực từ 01/01/2021, nên nó không còn hiệu lực sau ngày này.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

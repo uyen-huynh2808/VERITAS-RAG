@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một gia đình có từ 02 con đẻ trở lên cần xác định đồng thời chính sách nhà ở và chính sách dân số; cần truy xuất những sửa đổi nào trong Điều 29 của Luật Dân số để thấy mối liên hệ?",
-  "answer": "Các sửa đổi liên quan trong Điều 29 của Luật Dân số (113/2025/QH15) bao gồm:\n\n- 29.1: “Lao động nữ được nghỉ thai sản …” (sửa đổi, bổ sung khoản 1 Điều 139 của Bộ luật Lao động).  \n- 29.2: “Trường hợp vợ sinh đôi hoặc vợ sinh con thứ hai …” (sửa đổi, bổ sung điểm c khoản 2 Điều 53 của Luật Bảo hiểm xã hội).\n\nNguồn: 113/2025/QH15.  \nNguồn: 113/2025/QH15.  \n\nNguồn: 113/2025/QH15.",
-  "latency_ms": 1115.3471000143327,
+  "answer": "- Sửa đổi, bổ sung khoản 1 Điều 139 của Bộ luật Lao động (được trích trong Điều 29 của Luật Dân số) quy định thời gian nghỉ thai sản của lao động nữ: nghỉ 06 tháng (07 tháng nếu sinh con thứ hai), thời gian nghỉ trước khi sinh không quá 02 tháng; nghỉ thêm 01 tháng cho mỗi con từ con thứ hai trở đi khi sinh đôi trở lên【Document: 113/2025/QH15】.  \n- Sửa đổi, bổ sung điểm c khoản 2 Điều 53 của Luật Bảo hiểm xã hội (được trích trong Điều 29 của Luật Dân số) quy định thời gian nghỉ việc khi vợ sinh đôi hoặc sinh con thứ hai là 10 ngày làm việc; sinh ba trở lên thì nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi【Document: 113/2025/QH15】.  \n\nNguồn: 113/2025/QH15.",
+  "latency_ms": 2645.861099998001,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:14.1.đ:6:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "đ) Ưu tiên mua, thuê mua hoặc thuê nhà ở xã hội theo quy định của pháp luật về nhà ở đối với người có từ 02 con đẻ trở lên;",
       "global_page": 6,
-      "score": 39.82533854307772,
+      "score": 39.82195734630919,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:14.1.đ",
@@ -24,7 +24,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "2. Thực hiện chính sách dân số và phát triển là trách nhiệm của cả hệ thống chính trị, của mỗi cá nhân, gia đình, doanh nghiệp, tổ chức và toàn xã hội. Nhà nước giữ vai trò chủ đạo và huy động xã hội thực hiện chính sách dân số.",
       "global_page": 3,
-      "score": 35.57420630097659,
+      "score": 35.56418139576127,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:7.2",
@@ -38,7 +38,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Trợ cấp thai sản Mức trợ cấp thai sản là 2.000.000 đồng cho mỗi con được sinh ra và mỗi thai từ 22 tuần tuổi trở lên chết trong tử cung, thai chết trong khi chuyển dạ. Lao động nữ là người dân tộc thiểu số hoặc lao động nữ là người dân tộc Kinh có chồng là người dân tộc thiểu số thuộc hộ nghèo khi sinh con còn được hưởng chính sách hỗ trợ khác theo quy định của Chính phủ. BẢO HIỂM XÃ HỘI TỰ NGUYỆN",
       "global_page": 46,
-      "score": 35.485330397426054,
+      "score": 35.46938590956293,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:95",
@@ -52,7 +52,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "1. Sửa đổi, bổ sung khoản 1 Điều 139 của Bộ luật Lao động số 49/2019/QH14 đã được sửa đổi, bổ sung theo Luật số 71/2025/QH15 như sau: “1. Lao động nữ được nghỉ thai sản trước và sau khi sinh con là 06 tháng; trường hợp sinh con thứ hai, lao động nữ được nghỉ thai sản trước và sau khi sinh con là 07 tháng; thời gian nghỉ trước khi sinh không quá 02 tháng. Trường hợp lao động nữ sinh đôi trở lên thì tính từ con thứ hai trở đi, cứ mỗi con, người mẹ được nghỉ thêm 01 tháng.”.",
       "global_page": 11,
-      "score": 33.50642566165177,
+      "score": 33.49120100149616,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:29.1",
@@ -66,7 +66,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "2. Sửa đổi, bổ sung điểm c khoản 2 Điều 53 của Luật Bảo hiểm xã hội số 41/2024/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 73/2025/QH15 và Luật số 84/2025/QH15 như sau: “c) Trường hợp vợ sinh đôi hoặc vợ sinh con thứ hai thì được nghỉ 10 ngày làm việc. Trường hợp sinh ba trở lên thì được nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi;”.",
       "global_page": 11,
-      "score": 33.24640780244882,
+      "score": 33.228870826338756,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:29.2",
@@ -74,5 +74,60 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Sửa đổi, bổ sung khoản 1 Điều 139 của Bộ luật Lao động quy định thời gian nghỉ thai sản của lao động nữ là 06 tháng.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.1:11:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn trực tiếp nội dung sửa đổi khoản 1 Điều 139 Bộ luật Lao động, nêu rõ thời gian nghỉ thai sản trước và sau khi sinh con là 06 tháng.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Thời gian nghỉ thai sản là 07 tháng nếu sinh con thứ hai.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.1:11:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ: 'trường hợp sinh con thứ hai, lao động nữ được nghỉ thai sản trước và sau khi sinh con là 07 tháng'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Thời gian nghỉ trước khi sinh không quá 02 tháng.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.1:11:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ: 'thời gian nghỉ trước khi sinh không quá 02 tháng'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nghỉ thêm 01 tháng cho mỗi con từ con thứ hai trở đi khi sinh đôi trở lên.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.1:11:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ: 'Trường hợp lao động nữ sinh đôi trở lên thì tính từ con thứ hai trở đi, cứ mỗi con, người mẹ được nghỉ thêm 01 tháng'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Sửa đổi, bổ sung điểm c khoản 2 Điều 53 của Luật Bảo hiểm xã hội quy định thời gian nghỉ việc khi vợ sinh đôi hoặc sinh con thứ hai là 10 ngày làm việc.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.2:11:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nội dung sửa đổi điểm c khoản 2 Điều 53 Luật Bảo hiểm xã hội, nêu rõ: 'Trường hợp vợ sinh đôi hoặc vợ sinh con thứ hai thì được nghỉ 10 ngày làm việc'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khi sinh ba trở lên thì nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.2:11:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ: 'Trường hợp sinh ba trở lên thì được nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Theo Luật Giáo dục nghề nghiệp, người học hoàn thành chương trình trung học nghề nhưng không dự thi tốt nghiệp hoặc thi không đạt được cấp loại giấy tờ nào?",
-  "answer": "Người học hoàn thành chương trình trung học nghề nhưng không dự thi tốt nghiệp hoặc thi không đạt yêu cầu sẽ được cấp “giấy chứng nhận hoàn thành chương trình”. Nguồn: 124/2025/QH15.",
-  "latency_ms": 7636.707599973306,
+  "answer": "Người học hoàn thành chương trình trung học nghề nhưng không dự thi tốt nghiệp hoặc thi không đạt yêu cầu sẽ được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp **giấy chứng nhận hoàn thành chương trình**.  \n\nNguồn: 124/2025/QH15.",
+  "latency_ms": 1398.058899998432,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:6.3.c:3:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "c) Người học học hết chương trình giáo dục trung học nghề và đủ điều kiện theo quy định thì được dự thi tốt nghiệp; đạt yêu cầu thì được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp bằng trung học nghề; trường hợp người học không dự thi tốt nghiệp hoặc thi tốt nghiệp không đạt yêu cầu thì được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp giấy chứng nhận hoàn thành chương trình. Giấy chứng nhận hoàn thành chương trình được sử dụng để đăng ký dự thi lấy bằng trung học nghề hoặc sử dụng trong trường hợp cụ thể theo quy định của pháp luật;",
       "global_page": 3,
-      "score": 87.42781784541485,
+      "score": 87.41659601027212,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:6.3.c",
@@ -24,7 +24,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "8. Người có bằng tốt nghiệp trung cấp nhưng không có bằng tốt nghiệp trung học phổ thông được sử dụng giấy chứng nhận hoàn thành chương trình giáo dục phổ thông hoặc giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông để tham gia tuyển sinh chương trình đào tạo trình độ cao đẳng.",
       "global_page": 19,
-      "score": 58.113598169152354,
+      "score": 58.10662477194989,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.8",
@@ -38,7 +38,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "6. Bộ trưởng Bộ Giáo dục và Đào tạo hướng dẫn các khoản 1, 2, 3 và 4 Điều này; ban hành quy chế tuyển sinh, đào tạo, kiểm tra, thi, xét công nhận tốt nghiệp đối với trình độ cao đẳng, trình độ trung cấp và giáo dục trung học nghề; quy định tuyển sinh, tổ chức đào tạo trình độ sơ cấp và các chương trình đào tạo nghề khác. Chương IV GIẢNG VIÊN, GIÁO VIÊN, NGƯỜI DẠY NGHỀ VÀ NGƯỜI HỌC",
       "global_page": 9,
-      "score": 43.861814637774934,
+      "score": 43.855617853108896,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:20.6",
@@ -52,7 +52,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "2. Cơ sở giáo dục nghề nghiệp chấm dứt tuyển sinh trình độ trung cấp đối với người học đã hoàn thành chương trình giáo dục trung học cơ sở các ngành, nghề thuộc lĩnh vực sức khỏe kể từ ngày 01 tháng 01 năm 2026.",
       "global_page": 19,
-      "score": 40.141958314588955,
+      "score": 40.137977540611196,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.2",
@@ -66,7 +66,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "6. Cơ sở hoạt động giáo dục nghề nghiệp áp dụng các quy định về khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng để xây dựng chương trình đào tạo cho đến khi cơ quan có thẩm quyền ban hành chuẩn chương trình đào tạo.",
       "global_page": 19,
-      "score": 39.163701089525375,
+      "score": 39.158118603220124,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.6",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người học hoàn thành chương trình trung học nghề nhưng không dự thi tốt nghiệp hoặc thi không đạt yêu cầu sẽ được cấp giấy chứng nhận hoàn thành chương trình.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:6.3.c:3:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'trường hợp người học không dự thi tốt nghiệp hoặc thi tốt nghiệp không đạt yêu cầu thì được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp giấy chứng nhận hoàn thành chương trình.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Giấy chứng nhận hoàn thành chương trình được cấp bởi người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:6.3.c:3:0"
+        ],
+        "rationale": "Đoạn trích xác nhận: 'được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp giấy chứng nhận hoàn thành chương trình.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

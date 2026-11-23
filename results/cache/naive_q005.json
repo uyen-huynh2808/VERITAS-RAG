@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Người sử dụng lao động có những quyền cơ bản nào trong tuyển dụng và quản lý lao động?",
   "answer": "- Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động;  \n- Khen thưởng và xử lý vi phạm kỷ luật lao động;  \n- Thành lập, gia nhập, hoạt động trong tổ chức đại diện người sử dụng lao động, tổ chức nghề nghiệp và các tổ chức khác theo quy định của pháp luật;  \n- Yêu cầu tổ chức đại diện người lao động thương lượng để ký kết thỏa ước lao động tập thể;  \n- Tham gia giải quyết tranh chấp lao động, đình công;  \n- Đối thoại, trao đổi với tổ chức đại diện người lao động về các vấn đề trong quan hệ lao động, cải thiện đời sống vật chất và tinh thần của người lao động;  \n- Đóng cửa tạm thời nơi làm việc;  \n- Các quyền khác theo quy định của pháp luật.  \n\nNguồn: 45/2019/QH14.",
-  "latency_ms": 9270.851699984632,
+  "latency_ms": 1034.1225000011036,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:6:3:0",
@@ -24,7 +24,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Làm việc; tự do lựa chọn việc làm, nơi làm việc, nghề nghiệp, học nghề, nâng cao trình độ nghề nghiệp; không bị phân biệt đối xử, cưỡng bức lao động, quấy rối tình dục tại nơi làm việc; Hưởng lương phù hợp với trình độ, kỹ năng nghề trên cơ sở thỏa thuận với người sử dụng lao động; được bảo hộ lao động, làm việc trong điều kiện bảo đảm về an toàn, vệ sinh lao động; nghỉ theo chế độ, nghỉ hằng năm có hưởng lương và được hưởng phúc lợi tập thể; Thành lập, gia nhập, hoạt động trong tổ chức đại diện người lao động, tổ chức nghề nghiệp và tổ chức khác theo quy định của pháp luật; yêu cầu và tham gia đối thoại, thực hiện quy chế dân chủ, thương lượng tập thể với người sử dụng lao động và được tham vấn tại nơi làm việc để bảo vệ quyền và lợi ích hợp pháp, chính đáng của mình; tham gia quản lý theo nội quy của người sử dụng lao động; Từ chối làm việc nếu có nguy cơ rõ ràng đe dọa trực tiếp đến tính mạng, sức khỏe trong quá trình thực hiện công việc; đ) Đơn phương chấm dứt hợp đồng lao động; Đình công; Các quyền khác theo quy định của pháp luật. Người lao động có các nghĩa vụ sau đây: Thực hiện hợp đồng lao động, thỏa ước lao động tập thể và thỏa thuận hợp pháp khác; Chấp hành kỷ luật lao động, nội quy lao động; tuân theo sự quản lý, điều hành, giám sát của người sử dụng lao động; Thực hiện quy định của pháp luật về lao động, việc làm, giáo dục nghề nghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh lao động.",
       "global_page": 3,
-      "score": 0.6510863304138184,
+      "score": 0.6510865092277527,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:5",
@@ -74,5 +74,76 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người sử dụng lao động có quyền tuyển dụng, bố trí, quản lý, điều hành và giám sát lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn liệt kê rõ ràng quyền 'Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động' của người sử dụng lao động.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền khen thưởng và xử lý vi phạm kỷ luật lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ quyền 'khen thưởng và xử lý vi phạm kỷ luật lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền thành lập, gia nhập và hoạt động trong các tổ chức đại diện người sử dụng lao động, tổ chức nghề nghiệp và các tổ chức khác theo quy định của pháp luật.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn xác nhận quyền 'Thành lập, gia nhập, hoạt động trong tổ chức đại diện người sử dụng lao động, tổ chức nghề nghiệp và tổ chức khác theo quy định của pháp luật'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền yêu cầu tổ chức đại diện người lao động thương lượng để ký kết thỏa ước lao động tập thể.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ quyền 'Yêu cầu tổ chức đại diện người lao động thương lượng với mục đích ký kết thỏa ước lao động tập thể'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền tham gia giải quyết tranh chấp lao động và đình công.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn liệt kê quyền 'tham gia giải quyết tranh chấp lao động, đình công'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền đối thoại và trao đổi với tổ chức đại diện người lao động về các vấn đề trong quan hệ lao động và cải thiện đời sống vật chất, tinh thần của người lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ quyền 'đối thoại, trao đổi với tổ chức đại diện người lao động về các vấn đề trong quan hệ lao động, cải thiện đời sống vật chất và tinh thần của người lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền đóng cửa tạm thời nơi làm việc.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn liệt kê quyền 'Đóng cửa tạm thời nơi làm việc'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có các quyền khác theo quy định của pháp luật.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn kết thúc danh sách quyền bằng mục 'Các quyền khác theo quy định của pháp luật'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

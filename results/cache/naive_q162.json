@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Bộ luật Lao động 45/2019/QH14 sửa đổi điều nào của Luật Bảo hiểm xã hội 58/2014/QH13 về điều kiện hưởng lương hưu khi suy giảm khả năng lao động?",
-  "answer": "Điều 54 của Luật Bảo hiểm xã hội 58/2014/QH13 được sửa đổi, bổ sung về điều kiện hưởng lương hưu khi suy giảm khả năng lao động.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 1230.2647000178695,
+  "answer": "Bộ luật Lao động 45/2019/QH14 sửa đổi Điều 54 của Luật Bảo hiểm xã hội 58/2014/QH13 về điều kiện hưởng lương hưu khi suy giảm khả năng lao động.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 694.7895999910543,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:219:67:0",
@@ -74,5 +74,45 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.75,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 sửa đổi Điều 54 của Luật Bảo hiểm xã hội 58/2014/QH13.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:66:0 explicitly states 'Sửa đổi, bổ sung Điều 54 như sau' under the section amending Law 58/2014/QH13.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 sửa đổi Điều 55 của Luật Bảo hiểm xã hội 58/2014/QH13.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:0 explicitly states 'Sửa đổi, bổ sung Điều 55 như sau' under the section amending Law 58/2014/QH13.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Điều 55 của Luật Bảo hiểm xã hội 58/2014/QH13 quy định về điều kiện hưởng lương hưu khi suy giảm khả năng lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:0 quotes the amended text of Article 55 with the title 'Điều 55. Điều kiện hưởng lương hưu khi suy giảm khả năng lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 sửa đổi Điều 54 của Luật Bảo hiểm xã hội 58/2014/QH13 về điều kiện hưởng lương hưu khi suy giảm khả năng lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0",
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "The answer claims Article 54 was amended regarding conditions for pension when labor capacity is reduced. However, Passage 45/2019/QH14:45/2019/QH14:article:219:66:0 shows Article 54 is titled 'Điều kiện hưởng lương hưu' (general pension conditions), while Passage 45/2019/QH14:45/2019/QH14:article:219:67:0 shows Article 55 is titled 'Điều kiện hưởng lương hưu khi suy giảm khả năng lao động'. The specific topic mentioned in the question/answer corresponds to Article 55, not Article 54.",
+        "verdict": "contradicted"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

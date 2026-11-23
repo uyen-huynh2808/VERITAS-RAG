@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2026, cơ sở giáo dục nghề nghiệp được tuyển sinh trung cấp cho người đã hoàn thành trung học cơ sở đến mốc nào, trừ trường hợp thuộc lĩnh vực sức khỏe?",
-  "answer": "Cơ sở giáo dục nghề nghiệp được tuyển sinh trình độ trung cấp cho người đã hoàn thành trung học cơ sở đến hết ngày 31 /12 /2030, trừ trường hợp thuộc lĩnh vực sức khỏe.\n\nNguồn: 124/2025/QH15.",
-  "latency_ms": 6328.813100000843,
+  "answer": "Cơ sở giáo dục nghề nghiệp được tuyển sinh trình độ trung cấp cho người đã hoàn thành trung học cơ sở đến hết ngày 31 tháng 12 năm 2030, trừ các trường hợp quy định tại khoản 2 (lĩnh vực sức khỏe).\n\nNguồn: 124/2025/QH15.",
+  "latency_ms": 926.2746000022162,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.2:19:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "2. Cơ sở giáo dục nghề nghiệp chấm dứt tuyển sinh trình độ trung cấp đối với người học đã hoàn thành chương trình giáo dục trung học cơ sở các ngành, nghề thuộc lĩnh vực sức khỏe kể từ ngày 01 tháng 01 năm 2026.",
       "global_page": 19,
-      "score": 186.49753482179145,
+      "score": 0.016393526030181696,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.2",
@@ -27,7 +27,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "1. Cơ sở giáo dục nghề nghiệp được tuyển sinh trình độ trung cấp đối với người đã hoàn thành chương trình giáo dục trung học cơ sở cho đến hết ngày 31 tháng 12 năm 2030, trừ trường hợp quy định tại khoản 2 Điều này.",
       "global_page": 19,
-      "score": 180.51840787893013,
+      "score": 0.016129095290984764,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.1",
@@ -44,7 +44,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "3. Các khóa đào tạo đã được tuyển sinh theo quy định trước ngày 01 tháng 01 năm 2026 thì cơ sở hoạt động giáo dục nghề nghiệp được tiếp tục tổ chức đào tạo, cấp văn bằng, chứng chỉ theo quy định của Luật Giáo dục nghề nghiệp số 74/2014/QH13 cho đến khi kết thúc khóa học.",
       "global_page": 19,
-      "score": 81.57431264172291,
+      "score": 0.015873062484808183,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.3",
@@ -56,16 +56,16 @@
       "is_in_force_at_event": true
     },
     {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.7:19:0",
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.4:19:0",
       "article_id": "124/2025/QH15:article:45",
       "logical_doc_id": "124/2025/QH15",
-      "text": "7. Cơ sở giáo dục nghề nghiệp được thực hiện giảng dạy khối lượng kiến thức văn hóa trung học phổ thông theo quy định của Luật Giáo dục số 43/2019/QH14 đối với các khóa tuyển sinh quy định tại khoản 1 Điều này cho đến khi kết thúc khóa học.",
+      "text": "4. Cơ sở giáo dục đại học được nâng cấp từ trường cao đẳng và cơ sở giáo dục đại học có trường cao đẳng sáp nhập vào trước ngày 01 tháng 01 năm 2026 thì được tiếp tục tuyển sinh trình độ cao đẳng đến hết ngày 31 tháng 12 năm 2028 đối với các ngành, nghề mà trường cao đẳng đã được cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp, giấy chứng nhận đăng ký bổ sung hoạt động giáo dục nghề nghiệp; có trách nhiệm đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp theo quy định tại Điều 20 của Luật này.",
       "global_page": 19,
-      "score": 72.17963751938161,
+      "score": 0.015540910509291472,
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:45.7",
-      "provision_path": "45.7",
+      "provision_id": "124/2025/QH15:provision:45.4",
+      "provision_path": "45.4",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
@@ -73,21 +73,45 @@
       "is_in_force_at_event": true
     },
     {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:30.1.b:13:0",
-      "article_id": "124/2025/QH15:article:30",
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:6.3.c:3:0",
+      "article_id": "124/2025/QH15:article:6",
       "logical_doc_id": "124/2025/QH15",
-      "text": "b) Chương trình đào tạo thuộc lĩnh vực sức khỏe, pháp luật; chương trình đào tạo thuộc nhóm ngành, nghề đào tạo giáo viên và chương trình đào tạo thuộc các nhóm ngành, lĩnh vực khác do Bộ trưởng Bộ Giáo dục và Đào tạo quyết định.",
-      "global_page": 13,
-      "score": 68.20470622495245,
+      "text": "c) Người học học hết chương trình giáo dục trung học nghề và đủ điều kiện theo quy định thì được dự thi tốt nghiệp; đạt yêu cầu thì được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp bằng trung học nghề; trường hợp người học không dự thi tốt nghiệp hoặc thi tốt nghiệp không đạt yêu cầu thì được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp giấy chứng nhận hoàn thành chương trình. Giấy chứng nhận hoàn thành chương trình được sử dụng để đăng ký dự thi lấy bằng trung học nghề hoặc sử dụng trong trường hợp cụ thể theo quy định của pháp luật;",
+      "global_page": 3,
+      "score": 0.01546879444307384,
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:30.1.b",
-      "provision_path": "30.1.b",
+      "provision_id": "124/2025/QH15:provision:6.3.c",
+      "provision_path": "6.3.c",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
       "date_basis": "effective",
       "is_in_force_at_event": true
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cơ sở giáo dục nghề nghiệp được tuyển sinh trình độ trung cấp cho người đã hoàn thành trung học cơ sở đến hết ngày 31 tháng 12 năm 2030.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:45.1:19:0"
+        ],
+        "rationale": "Khoản 1 Điều 45 nêu rõ thời hạn tuyển sinh trung cấp cho người đã hoàn thành THCS là đến hết ngày 31/12/2030.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quy định tuyển sinh trung cấp cho người đã hoàn thành THCS có ngoại lệ đối với các trường hợp quy định tại khoản 2 (lĩnh vực sức khỏe).",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:45.1:19:0",
+          "124/2025/QH15:124/2025/QH15:provision:45.2:19:0"
+        ],
+        "rationale": "Khoản 1 nêu 'trừ trường hợp quy định tại khoản 2'; khoản 2 xác định ngoại lệ là các ngành nghề thuộc lĩnh vực sức khỏe chấm dứt tuyển sinh từ 01/01/2026.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

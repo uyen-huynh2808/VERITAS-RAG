@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Công nghiệp công nghệ số 71/2025/QH15 bổ sung khoản nào vào Điều 154 của Bộ luật Lao động 45/2019/QH14 để xác định nhân lực công nghiệp công nghệ số chất lượng cao?",
-  "answer": "Bộ luật Lao động 45/2019/QH14 được bổ sung **khoản 8a** (sau khoản 8 và trước khoản 9) để quy định về nhân lực công nghiệp công nghệ số chất lượng cao.  \nNguồn: 71/2025/QH15.  \nNguồn: 71/2025/QH15.",
-  "latency_ms": 1090.2281000162475,
+  "answer": "Bổ sung khoản 8a vào sau khoản 8 và trước khoản 9 của Điều 154 Bộ luật Lao động 45/2019/QH14 để quy định về nhân lực công nghiệp công nghệ số chất lượng cao.  \nNguồn: 71/2025/QH15.",
+  "latency_ms": 739.1952000034507,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:49:21:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Công nghiệp công nghệ số 71/2025/QH15 bổ sung khoản 8a vào Điều 154 của Bộ luật Lao động 45/2019/QH14.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "The retrieved passage explicitly states: 'Bổ sung khoản 8a vào sau khoản 8 và trước khoản 9 Điều 154 của Bộ luật Lao động số 45/2019/QH14'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khoản 8a được bổ sung vào sau khoản 8 và trước khoản 9 của Điều 154.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "The text specifies the exact position: 'vào sau khoản 8 và trước khoản 9 Điều 154'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khoản 8a quy định về nhân lực công nghiệp công nghệ số chất lượng cao.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "The content of the added clause is quoted as: '8a. Nhân lực công nghiệp công nghệ số chất lượng cao theo quy định của pháp luật về công nghiệp công nghệ số.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2021, nếu hợp đồng lao động đã ký trước đó có điều kiện thuận lợi hơn cho người lao động nhưng không trái Bộ luật mới, nguyên tắc tiếp tục thực hiện được áp dụng thế nào?",
-  "answer": "Các hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã ký trước ngày Bộ luật mới có hiệu lực, nếu có nội dung không trái quy định và bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật mới, sẽ được tiếp tục thực hiện, trừ khi các bên thỏa thuận sửa đổi, bổ sung để phù hợp với quy định mới.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 13237.123599974439,
+  "answer": "Các hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã ký trước ngày Bộ luật mới có hiệu lực, nếu có nội dung không trái Bộ luật và bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật mới, sẽ được tiếp tục thực hiện, trừ khi các bên thỏa thuận sửa đổi, bổ sung để phù hợp với quy định mới.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 1489.7457000042778,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Hiệu lực thi hành Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021. Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật này có hiệu lực. Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã giao kết có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật này được tiếp tục thực hiện, trừ trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật này. Chế độ lao động đối với cán bộ, công chức, viên chức, người thuộc lực lượng Quân đội nhân dân, Công an nhân dân, tổ chức xã hội, xã viên hợp tác xã, người làm việc không có quan hệ lao động do các văn bản pháp luật khác quy định nhưng tùy từng đối tượng mà được áp dụng một số quy định trong Bộ luật này. Bộ luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 8 thông qua ngày 20 tháng 11 năm 2019./. CHỦ TỊCH QUỐC HỘI Nguyễn Thị Kim Ngân",
       "global_page": 68,
-      "score": 49.8255515080214,
+      "score": 49.81407161009162,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:220",
@@ -24,7 +24,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Loại hợp đồng lao động Hợp đồng lao động phải được giao kết theo một trong các loại sau đây: Hợp đồng lao động không xác định thời hạn là hợp đồng mà trong đó hai bên không xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng; Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng. Khi hợp đồng lao động quy định tại điểm b khoản 1 Điều này hết hạn mà người lao động vẫn tiếp tục làm việc thì thực hiện như sau: Trong thời hạn 30 ngày kể từ ngày hợp đồng lao động hết hạn, hai bên phải ký kết hợp đồng lao động mới; trong thời gian chưa ký kết hợp đồng lao động mới thì quyền, nghĩa vụ và lợi ích của hai bên được thực hiện theo hợp đồng đã giao kết; Nếu hết thời hạn 30 ngày kể từ ngày hợp đồng lao động hết hạn mà hai bên không ký kết hợp đồng lao động mới thì hợp đồng đã giao kết theo quy định tại điểm b khoản 1 Điều này trở thành hợp đồng lao động không xác định thời hạn; Trường hợp hai bên ký kết hợp đồng lao động mới là hợp đồng lao động xác định thời hạn thì cũng chỉ được ký thêm 01 lần, sau đó nếu người lao động vẫn tiếp tục làm việc thì phải ký kết hợp đồng lao động không xác định thời hạn, trừ hợp đồng lao động đối với người được thuê làm giám đốc trong doanh nghiệp có vốn nhà nước và trường hợp quy định tại khoản 1 Điều 149, khoản 2 Điều 151 và khoản 4 Điều 177 của Bộ luật này.",
       "global_page": 7,
-      "score": 46.28022954723545,
+      "score": 46.27087956692412,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:20",
@@ -38,7 +38,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Sửa đổi, bổ sung hợp đồng lao động Trong quá trình thực hiện hợp đồng lao động, nếu bên nào có yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động thì phải báo cho bên kia biết trước ít nhất 03 ngày làm việc về nội dung cần sửa đổi, bổ sung. Trường hợp hai bên thỏa thuận được thì việc sửa đổi, bổ sung nội dung hợp đồng lao động được tiến hành bằng việc ký kết phụ lục hợp đồng lao động hoặc giao kết hợp đồng lao động mới. Trường hợp hai bên không thỏa thuận được việc sửa đổi, bổ sung nội dung hợp đồng lao động thì tiếp tục thực hiện hợp đồng lao động đã giao kết. Mục 3. CHẤM DỨT HỢP ĐỒNG LAO ĐỘNG",
       "global_page": 11,
-      "score": 42.407165590252255,
+      "score": 42.39963863677309,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:33",
@@ -52,7 +52,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "động làm công việc khác so với hợp đồng lao động quá 60 ngày làm việc cộng dồn trong 01 năm thì chỉ được thực hiện khi người lao động đồng ý bằng văn bản. Người sử dụng lao động quy định cụ thể trong nội quy lao động những trường hợp do nhu cầu sản xuất, kinh doanh mà người sử dụng lao động được tạm thời chuyển người lao động làm công việc khác so với hợp đồng lao động. Khi tạm thời chuyển người lao động làm công việc khác so với hợp đồng lao động quy định tại khoản 1 Điều này, người sử dụng lao động phải báo cho người lao động biết trước ít nhất 03 ngày làm việc, thông báo rõ thời hạn làm tạm thời và bố trí công việc phù hợp với sức khỏe, giới tính của người lao động. Người lao động chuyển sang làm công việc khác so với hợp đồng lao động được trả lương theo công việc mới. Nếu tiền lương của công việc mới thấp hơn tiền lương của công việc cũ thì được giữ nguyên tiền lương của công việc cũ trong thời hạn 30 ngày làm việc. Tiền lương theo công việc mới ít nhất phải bằng 85% tiền lương của công việc cũ nhưng không thấp hơn mức lương tối thiểu. Người lao động không đồng ý tạm thời làm công việc khác so với hợp đồng lao động quá 60 ngày làm việc cộng dồn trong 01 năm mà phải ngừng việc thì người sử dụng lao động phải trả lương ngừng việc theo quy định tại Điều 99 của Bộ luật này.",
       "global_page": 10,
-      "score": 39.941447729629104,
+      "score": 39.93285577899084,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:29",
@@ -66,7 +66,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Hợp đồng cho thuê lại lao động không được có những thỏa thuận về quyền, lợi ích của người lao động thấp hơn so với hợp đồng lao động mà doanh nghiệp cho thuê lại lao động đã ký với người lao động.",
       "global_page": 19,
-      "score": 37.305224896402905,
+      "score": 37.30168293045444,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:55",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động số 45/2019/QH14 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Hiệu lực thi hành Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các hợp đồng lao động, thỏa ước lao động tập thể và các thỏa thuận hợp pháp đã giao kết trước ngày Bộ luật mới có hiệu lực sẽ được tiếp tục thực hiện nếu có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật mới.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích quy định: 'Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã giao kết có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật này được tiếp tục thực hiện...'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Việc tiếp tục thực hiện các văn bản nêu trên có ngoại lệ là trừ trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật mới.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ ngoại lệ: '...trừ trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật này.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

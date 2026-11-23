@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Dân số yêu cầu truyền thông, vận động, giáo dục về dân số phải đáp ứng những yêu cầu cơ bản nào?",
-  "answer": "Không đủ thông tin trong tài liệu.  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 4475.175699975807,
+  "answer": "Luật Dân số quy định rằng truyền thông, vận động, giáo dục về dân số phải đáp ứng các yêu cầu cơ bản sau:\n\n1. Chính xác, khoa học, kịp thời, rõ ràng, dễ hiểu, thiết thực;  \n2. Phù hợp với truyền thống, bản sắc văn hoá dân tộc, đạo đức xã hội, tôn giáo, tín ngưỡng, phong tục tập quán, phát huy giá trị gia đình, gắn kết cộng đồng, xóa bỏ định kiến giới;  \n3. Phù hợp với đặc điểm của địa bàn, nhóm đối tượng được truyền thông, vận động, giáo dục về dân số.  \n\nNguồn: 113/2025/QH15.",
+  "latency_ms": 1529.245900004753,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:8.2:4:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "2. Việc truyền thông, vận động, giáo dục về dân số phải bảo đảm các yêu cầu sau đây:",
       "global_page": 4,
-      "score": 130.33891552193293,
+      "score": 0.016393490661509028,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:8.2",
@@ -18,7 +18,58 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "issued",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "113/2025/QH15:113/2025/QH15:provision:8.2.a:4:0",
+      "article_id": "113/2025/QH15:article:8",
+      "logical_doc_id": "113/2025/QH15",
+      "text": "a) Chính xác, khoa học, kịp thời, rõ ràng, dễ hiểu, thiết thực;",
+      "global_page": 4,
+      "score": 0.01622955575489394,
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "provision_id": "113/2025/QH15:provision:8.2.a",
+      "provision_path": "8.2.a",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "113/2025/QH15:113/2025/QH15:provision:8.2.b:4:0",
+      "article_id": "113/2025/QH15:article:8",
+      "logical_doc_id": "113/2025/QH15",
+      "text": "b) Phù hợp với truyền thống, bản sắc văn hóa dân tộc, đạo đức xã hội, tôn giáo, tín ngưỡng, phong tục tập quán, phát huy giá trị gia đình, gắn kết cộng đồng, xóa bỏ định kiến giới;",
+      "global_page": 4,
+      "score": 0.006008522290657795,
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "provision_id": "113/2025/QH15:provision:8.2.b",
+      "provision_path": "8.2.b",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "113/2025/QH15:113/2025/QH15:provision:8.2.c:4:0",
+      "article_id": "113/2025/QH15:article:8",
+      "logical_doc_id": "113/2025/QH15",
+      "text": "c) Phù hợp với đặc điểm của địa bàn, nhóm đối tượng được truyền thông, vận động, giáo dục về dân số.",
+      "global_page": 4,
+      "score": 0.013736712251954192,
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "provision_id": "113/2025/QH15:provision:8.2.c",
+      "provision_path": "8.2.c",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
@@ -27,7 +78,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "Mục đích, yêu cầu trong truyền thông, vận động, giáo dục về dân số",
       "global_page": 4,
-      "score": 113.77001573718796,
+      "score": 0.01612907911181273,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:article:8",
@@ -35,59 +86,48 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "issued",
-      "is_in_force_at_event": false
-    },
-    {
-      "chunk_id": "113/2025/QH15:113/2025/QH15:provision:10.3:5:0",
-      "article_id": "113/2025/QH15:article:10",
-      "logical_doc_id": "113/2025/QH15",
-      "text": "3. Cơ quan quản lý nhà nước về dân số có trách nhiệm hướng dẫn truyền thông, vận động, giáo dục về dân số; phối hợp với các cơ quan, tổ chức, cá nhân thực hiện truyền thông, vận động, giáo dục về dân số.",
-      "global_page": 5,
-      "score": 101.94853375455604,
-      "effective_from": "2026-07-01",
-      "effective_to": null,
-      "provision_id": "113/2025/QH15:provision:10.3",
-      "provision_path": "10.3",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "issued",
-      "is_in_force_at_event": false
-    },
-    {
-      "chunk_id": "113/2025/QH15:113/2025/QH15:provision:10.1:5:0",
-      "article_id": "113/2025/QH15:article:10",
-      "logical_doc_id": "113/2025/QH15",
-      "text": "1. Cơ quan, tổ chức, cộng đồng, cá nhân có quyền được tiếp nhận thông tin, giáo dục, truyền thông về dân số và tham gia truyền thông, vận động, giáo dục về dân số.",
-      "global_page": 5,
-      "score": 100.2866131781944,
-      "effective_from": "2026-07-01",
-      "effective_to": null,
-      "provision_id": "113/2025/QH15:provision:10.1",
-      "provision_path": "10.1",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "issued",
-      "is_in_force_at_event": false
-    },
-    {
-      "chunk_id": "113/2025/QH15:113/2025/QH15:article:1:1:0",
-      "article_id": "113/2025/QH15:article:1",
-      "logical_doc_id": "113/2025/QH15",
-      "text": "Phạm vi điều chỉnh Luật này quy định về truyền thông, vận động, giáo dục về dân số; duy trì mức sinh thay thế, giảm thiểu mất cân bằng giới tính khi sinh; thích ứng với già hóa dân số; nâng cao chất lượng dân số; điều kiện bảo đảm thực hiện công tác dân số.",
-      "global_page": 1,
-      "score": 98.66167109896891,
-      "effective_from": "2026-07-01",
-      "effective_to": null,
-      "provision_id": "113/2025/QH15:article:1",
-      "provision_path": "1",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Dân số quy định rằng truyền thông, vận động, giáo dục về dân số phải đáp ứng các yêu cầu cơ bản.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:8.2:4:0",
+          "113/2025/QH15:113/2025/QH15:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 8.2 nêu rõ 'Việc truyền thông, vận động, giáo dục về dân số phải bảo đảm các yêu cầu sau đây', và tiêu đề bài 8 xác nhận chủ đề này.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Yêu cầu thứ nhất là truyền thông, vận động, giáo dục về dân số phải chính xác, khoa học, kịp thời, rõ ràng, dễ hiểu, thiết thực.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:8.2.a:4:0"
+        ],
+        "rationale": "Đoạn trích 8.2.a liệt kê chính xác các từ khóa: 'Chính xác, khoa học, kịp thời, rõ ràng, dễ hiểu, thiết thực'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Yêu cầu thứ hai là phải phù hợp với truyền thống, bản sắc văn hoá dân tộc, đạo đức xã hội, tôn giáo, tín ngưỡng, phong tục tập quán, phát huy giá trị gia đình, gắn kết cộng đồng, xóa bỏ định kiến giới.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:8.2.b:4:0"
+        ],
+        "rationale": "Đoạn trích 8.2.b nêu chi tiết các yếu tố văn hóa, xã hội và đạo đức mà truyền thông phải phù hợp, bao gồm cả việc xóa bỏ định kiến giới.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Yêu cầu thứ ba là phải phù hợp với đặc điểm của địa bàn, nhóm đối tượng được truyền thông, vận động, giáo dục về dân số.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:8.2.c:4:0"
+        ],
+        "rationale": "Đoạn trích 8.2.c xác nhận yêu cầu về sự phù hợp với đặc điểm địa bàn và nhóm đối tượng.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

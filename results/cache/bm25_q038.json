@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Điều lệ cơ sở giáo dục nghề nghiệp phải bao gồm những nhóm nội dung chủ yếu nào?",
-  "answer": "Điều lệ cơ sở giáo dục nghề nghiệp bao gồm các nội dung chủ yếu: Điều lệ trường cao đẳng, Điều lệ trường trung cấp và Điều lệ trường trung học nghề.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 7033.273899985943,
+  "answer": "Không đủ thông tin trong tài liệu.  \nNguồn: 124/2025/QH15",
+  "latency_ms": 1562.5997000024654,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:9.1:5:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "1. Điều lệ của cơ sở giáo dục nghề nghiệp có các nội dung chủ yếu sau đây:",
       "global_page": 5,
-      "score": 37.2118885236034,
+      "score": 37.20346734710907,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:9.1",
@@ -24,7 +24,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "2. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành điều lệ chung áp dụng cho các cơ sở giáo dục nghề nghiệp, bao gồm: Điều lệ trường cao đẳng, Điều lệ trường trung cấp, Điều lệ trường trung học nghề. Cơ sở giáo dục nghề nghiệp căn cứ vào điều lệ chung do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành để xây dựng quy chế tổ chức, hoạt động và công bố công khai tại cơ sở giáo dục nghề nghiệp.",
       "global_page": 5,
-      "score": 28.597180913662275,
+      "score": 28.587563863011347,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:9.2",
@@ -38,7 +38,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Nội dung hợp đồng lao động Hợp đồng lao động phải có những nội dung chủ yếu sau đây: Tên, địa chỉ của người sử dụng lao động và họ tên, chức danh của người giao kết hợp đồng lao động bên phía người sử dụng lao động;",
       "global_page": 7,
-      "score": 22.56309569518647,
+      "score": 22.56057080815289,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:21",
@@ -52,7 +52,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Nội quy lao động Người sử dụng lao động phải ban hành nội quy lao động, nếu sử dụng từ 10 người lao động trở lên thì nội quy lao động phải bằng văn bản. Nội dung nội quy lao động không được trái với pháp luật về lao động và quy định của pháp luật có liên quan. Nội quy lao động bao gồm những nội dung chủ yếu sau đây: Thời giờ làm việc, thời giờ nghỉ ngơi; Trật tự tại nơi làm việc; An toàn, vệ sinh lao động; Phòng, chống quấy rối tình dục tại nơi làm việc; trình tự, thủ tục xử lý hành vi quấy rối tình dục tại nơi làm việc; đ) Việc bảo vệ tài sản và bí mật kinh doanh, bí mật công nghệ, sở hữu trí tuệ của người sử dụng lao động; Trường hợp được tạm thời chuyển người lao động làm việc khác so với hợp đồng lao động; Các hành vi vi phạm kỷ luật lao động của người lao động và các hình thức xử lý kỷ luật lao động; Trách nhiệm vật chất;",
       "global_page": 36,
-      "score": 21.75613233615911,
+      "score": 21.748438637311505,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:118",
@@ -66,7 +66,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "Điều lệ cơ sở giáo dục nghề nghiệp",
       "global_page": 5,
-      "score": 21.27059159798272,
+      "score": 21.263275302885706,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:article:9",
@@ -74,5 +74,11 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.0,
+    "claims": [],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

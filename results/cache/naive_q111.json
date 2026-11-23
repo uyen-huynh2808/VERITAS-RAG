@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một người đang nghỉ ốm đau dài ngày theo luật cũ và đồng thời có nghĩa vụ đóng bảo hiểm xã hội chưa hoàn tất đến hết 30/06/2025; tại 01/07/2025, hai vấn đề này được xử lý theo những khoản chuyển tiếp khác nhau như thế nào?",
-  "answer": "- Người đang nghỉ ốm đau dài ngày theo quy định cũ sẽ được tiếp tục hưởng chế độ ốm đau đến khi hết thời hạn đã được giải quyết (theo quy định chuyển tiếp trong Điều 141).  \n- Khi thời gian đóng bảo hiểm xã hội bắt buộc còn thiếu (tối đa 06 tháng) đến ngày 30/06/2025, người lao động hoặc thân nhân được đóng tiếp một lần số tháng còn thiếu với mức đóng hằng tháng bằng tổng mức đóng của người lao động và người sử dụng lao động (theo Điều 33).  \n\nNguồn: 41/2024/QH15:article:141; 41/2024/QH15:article:33.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 16945.907399989665,
+  "answer": "- Theo quy định chuyển tiếp, người đang hưởng chế độ ốm đau dài ngày theo luật cũ sẽ được tiếp tục hưởng chế độ này đến khi hết thời hạn đã được giải quyết (theo Điều 141).  \n- Đối với nghĩa vụ đóng bảo hiểm xã hội còn thiếu đến ngày 30/06/2025, khi đến ngày 01/07/2025 người lao động (hoặc thân nhân) được phép đóng tiếp một lần số tháng còn thiếu, với mức đóng bằng tổng mức đóng của người lao động và người sử dụng lao động trước khi nghỉ việc (theo Điều 33).  \n\nNguồn: 41/2024/QH15:article:141; 41/2024/QH15:article:33.  \nNguồn: 41/2024/QH15.",
+  "latency_ms": 1314.6927000052528,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:141:62:0",
@@ -74,5 +74,52 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người đang nghỉ việc hưởng chế độ ốm đau do mắc bệnh thuộc danh mục bệnh cần chữa trị dài ngày theo quy định cũ sẽ tiếp tục thực hiện đến hết thời hạn đã được giải quyết.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:141:62:0 nêu rõ: 'Kể từ ngày Luật này có hiệu lực thi hành mà người lao động đang nghỉ việc hưởng chế độ ốm đau do mắc bệnh thuộc danh mục bệnh cần chữa trị dài ngày... thì tiếp tục thực hiện đến hết thời hạn đã được giải quyết.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối với nghĩa vụ đóng bảo hiểm xã hội còn thiếu tối đa 06 tháng để đủ điều kiện hưởng lương hưu hoặc trợ cấp tuất hằng tháng, người lao động hoặc thân nhân được đóng tiếp một lần cho số tháng còn thiếu.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:33:19:0"
+        ],
+        "rationale": "Chunk 41/2024/QH15:41/2024/QH15:article:33:19:0 quy định: 'Trường hợp thời gian đóng bảo hiểm xã hội bắt buộc còn thiếu tối đa 06 tháng... thì người lao động hoặc thân nhân của người lao động được đóng tiếp một lần cho số tháng còn thiếu'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Mức đóng tiếp cho số tháng còn thiếu bằng tổng mức đóng của người lao động và người sử dụng lao động trước khi người lao động nghỉ việc hoặc chết.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:33:19:0"
+        ],
+        "rationale": "Chunk 41/2024/QH15:41/2024/QH15:article:33:19:0 nêu rõ: '...với mức đóng hằng tháng bằng tổng mức đóng của người lao động và người sử dụng lao động trước khi người lao động nghỉ việc hoặc chết...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quy định về việc tiếp tục hưởng chế độ ốm đau dài ngày được quy định tại Điều 141.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:0"
+        ],
+        "rationale": "Chunk ID chứa thông tin này là 41/2024/QH15:41/2024/QH15:article:141:62:0, xác nhận nội dung thuộc Điều 141.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quy định về việc đóng tiếp bảo hiểm xã hội cho số tháng còn thiếu được quy định tại Điều 33.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:33:19:0"
+        ],
+        "rationale": "Chunk ID chứa thông tin này là 41/2024/QH15:41/2024/QH15:article:33:19:0, xác nhận nội dung thuộc Điều 33.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

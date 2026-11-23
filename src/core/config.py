@@ -45,6 +45,7 @@ class RetrievalConfig(BaseModel):
     bm25_k1: float
     bm25_b: float
     supersession_rules_path: Optional[str] = None
+    effectivity_overrides_path: Optional[str] = None
 
 
 class BenchmarkConfig(BaseModel):
@@ -54,6 +55,8 @@ class BenchmarkConfig(BaseModel):
     results_dir: str
     cache_dir: str
     contract_metrics_path: str
+    judge_model: str = "qwen/qwen3.8-27b"
+    judge_temperature: float = 0.0
 
 
 class SystemConfig(BaseModel):

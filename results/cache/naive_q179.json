@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Bảo hiểm xã hội 41/2024/QH15 sửa Luật An toàn, vệ sinh lao động về việc tạm dừng và hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp theo các điều nào của Luật mới?",
-  "answer": "Việc tạm dừng và hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp được thực hiện theo quy định tại Điều 75, Điều 80 và Điều 81 của Luật Bảo hiểm xã hội.\n\nNguồn: 41/2024/QH15.",
-  "latency_ms": 8165.773899992928,
+  "answer": "Việc tạm dừng và hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp được thực hiện theo quy định tại Điều 75, Điều 80 và Điều 81 của Luật Bảo hiểm xã hội.  \nNguồn: 41/2024/QH15.",
+  "latency_ms": 3009.4212999974843,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:139:61:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Việc tạm dừng và hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp được thực hiện theo quy định tại Điều 75 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn trích dẫn trực tiếp nội dung sửa đổi khoản 3 Điều 49 Luật An toàn, vệ sinh lao động, trong đó nêu rõ: 'Việc tạm dừng, hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng... thực hiện theo quy định tại Điều 75 của Luật Bảo hiểm xã hội'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hồ sơ, trình tự giải quyết hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng thực hiện theo quy định tại Điều 80 và Điều 81 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn trích dẫn trực tiếp nội dung sửa đổi khoản 3 Điều 49 Luật An toàn, vệ sinh lao động, trong đó nêu rõ: 'hồ sơ, trình tự giải quyết hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng thực hiện theo quy định tại Điều 80 và Điều 81 của Luật Bảo hiểm xã hội'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

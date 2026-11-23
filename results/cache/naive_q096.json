@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/07/2025, người có thời gian đóng bảo hiểm xã hội bao gồm phụ cấp khu vực trước 01/01/2007 được giải quyết trợ cấp khu vực một lần trong những trường hợp nào?",
-  "answer": "Người lao động đã có thời gian đóng bảo hiểm xã hội bao gồm phụ cấp khu vực trước ngày 01/01/2007 được hưởng trợ cấp khu vực một lần khi giải quyết :\n\n* hưởng lương hưu;  \n* hưởng bảo hiểm xã hội một lần;  \n* hưởng chế độ tử tuất.  \n\nNguồn: 41/2024/QH15:article:141.",
-  "latency_ms": 15540.6842000084,
+  "answer": "Người lao động có thời gian đóng bảo hiểm xã hội bao gồm phụ cấp khu vực trước ngày 01/01/2007 được hưởng trợ cấp khu vực một lần khi giải quyết:\n\n* hưởng lương hưu;  \n* hưởng bảo hiểm xã hội một lần; hoặc  \n* hưởng chế độ tử tuất.  \n\nNguồn: 41/2024/QH15:article:141.",
+  "latency_ms": 1187.2806000028504,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:141:62:0",
@@ -52,7 +52,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Hồ sơ đề nghị hưởng trợ cấp một lần bao gồm văn bản đề nghị hưởng trợ cấp một lần kèm theo bản sao giấy xác nhận của cơ quan có thẩm quyền về việc thôi quốc tịch Việt Nam hoặc bản dịch tiếng Việt được chứng thực hoặc công chứng một trong các giấy tờ quy định tại các điểm a, b, c và d khoản 2 Điều 106 của Luật này; Trong thời hạn 07 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, cơ quan bảo hiểm xã hội có trách nhiệm giải quyết; trường hợp không giải quyết thì phải trả lời bằng văn bản và nêu rõ lý do. Người đang hưởng lương hưu chuyển đến nơi ở khác trong nước và có nguyện vọng hưởng bảo hiểm xã hội ở nơi cư trú mới được thực hiện như sau: Người đang hưởng lương hưu có nguyện vọng thay đổi hình thức nhận hoặc thay đổi nơi nhận do chuyển nơi cư trú trong nước thì có văn bản gửi cơ quan bảo hiểm xã hội nơi đang chi trả; Trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản quy định tại điểm a khoản này, cơ quan bảo hiểm xã hội có trách nhiệm giải quyết; trường hợp không giải quyết thì phải trả lời bằng văn bản và nêu rõ lý do. Việc tạm dừng, chấm dứt, tiếp tục hưởng lương hưu được thực hiện theo quy định tại các Điều 75, 80 và 81 của Luật này. Chương VII QUỸ BẢO HIỂM XÃ HỘI Mục 1. HÌNH THÀNH VÀ SỬ DỤNG QUỸ BẢO HIỂM XÃ HỘI",
       "global_page": 53,
-      "score": 0.595039963722229,
+      "score": 0.5950402021408081,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:115",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người lao động đã có thời gian đóng bảo hiểm xã hội bao gồm phụ cấp khu vực trước ngày 01 tháng 01 năm 2007 được hưởng trợ cấp khu vực một lần khi giải quyết hưởng lương hưu.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:141:62:0 nêu rõ: 'Người lao động đã có thời gian đóng bảo hiểm xã hội bao gồm phụ cấp khu vực trước ngày 01 tháng 01 năm 2007 thì được hưởng trợ cấp khu vực một lần khi giải quyết hưởng lương hưu...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động đã có thời gian đóng bảo hiểm xã hội bao gồm phụ cấp khu vực trước ngày 01 tháng 01 năm 2007 được hưởng trợ cấp khu vực một lần khi giải quyết hưởng bảo hiểm xã hội một lần.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:141:62:0 nêu rõ: '...thì được hưởng trợ cấp khu vực một lần khi giải quyết hưởng lương hưu hoặc hưởng bảo hiểm xã hội một lần...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động đã có thời gian đóng bảo hiểm xã hội bao gồm phụ cấp khu vực trước ngày 01 tháng 01 năm 2007 được hưởng trợ cấp khu vực một lần khi giải quyết hưởng chế độ tử tuất.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:141:62:0 nêu rõ: '...hoặc hưởng bảo hiểm xã hội một lần hoặc hưởng chế độ tử tuất.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

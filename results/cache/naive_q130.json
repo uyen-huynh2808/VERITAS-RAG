@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/01/2021, nếu cần xác định mức trợ cấp mất việc làm tối thiểu, nên truy xuất quy định nào?",
-  "answer": "Theo Điều 47 của Luật Bảo hiểm xã hội, trợ cấp mất việc làm phải trả ít nhất bằng 02 tháng tiền lương.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 17997.38700001035,
+  "answer": "Theo Điều 47 của Luật số 45/2019/QH14, trợ cấp mất việc làm phải ít nhất bằng 02 tháng tiền lương.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 974.8239000036847,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:47:16:0",
@@ -38,7 +38,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Vợ, chồng đủ tuổi theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động. Vợ, chồng chưa đủ tuổi theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động mà bị suy giảm khả năng lao động từ 81% trở lên; Cha đẻ, mẹ đẻ; cha đẻ, mẹ đẻ của vợ hoặc của chồng; thành viên khác của gia đình đủ tuổi theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động mà người quy định tại khoản 1 Điều này đang có nghĩa vụ nuôi dưỡng theo quy định của pháp luật về hôn nhân và gia đình; đ) Cha đẻ, mẹ đẻ; cha đẻ, mẹ đẻ của vợ hoặc của chồng; thành viên khác của gia đình chưa đủ tuổi theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động bị suy giảm khả năng lao động từ 81% trở lên mà người tham gia bảo hiểm xã hội đang có nghĩa vụ nuôi dưỡng theo quy định của pháp luật về hôn nhân và gia đình. Không áp dụng trợ cấp tuất hằng tháng đối với thân nhân quy định tại các điểm b, c, d và đ khoản 2 Điều này là người đang hưởng tiền lương và tham gia bảo hiểm xã hội bắt buộc hoặc đang hưởng lương hưu, trợ cấp mất sức lao động hằng tháng, trợ cấp hằng tháng mà mức hưởng bằng hoặc cao hơn mức tham chiếu, không bao gồm khoản trợ cấp theo quy định của pháp luật về ưu đãi người có công với cách mạng. Kết quả khám giám định mức suy giảm khả năng lao động để hưởng trợ cấp tuất hằng tháng phải được xác định chậm nhất 06 tháng kể từ ngày người tham gia bảo hiểm xã hội chết hoặc kể từ ngày thân nhân quy định tại điểm a khoản 2 Điều này hết thời hạn hưởng trợ cấp theo quy định. Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định về việc tính, việc xác định điều kiện đối với từng trường hợp để giải quyết chế độ tử tuất.",
       "global_page": 43,
-      "score": 0.5924350619316101,
+      "score": 0.5924350023269653,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:86",
@@ -50,9 +50,9 @@
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:89:44:0",
       "article_id": "41/2024/QH15:article:89",
       "logical_doc_id": "41/2024/QH15",
-      "text": "Mức trợ cấp tuất một lần Mức trợ cấp tuất một lần đối với thân nhân của đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này bằng mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội nhân với số năm đóng bảo hiểm xã hội nhưng không thấp hơn 03 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội. Mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội để tính trợ cấp tuất một lần thực hiện theo quy định tại Điều 72 của Luật này tính đến thời điểm dừng đóng. Mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội được quy định như sau: Bằng 1,5 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho những năm đóng bảo hiểm xã hội trước năm 2014. Trường hợp thời gian đóng bảo hiểm xã hội có cả trước và sau năm 2014 mà thời gian đóng trước năm 2014 có tháng lẻ thì những tháng lẻ đó được chuyển sang giai đoạn đóng bảo hiểm xã hội từ năm 2014 trở đi; Bằng 02 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho các năm đóng bảo hiểm xã hội từ năm 2014 trở đi. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng lương hưu hoặc đang tạm dừng hưởng lương hưu chết được tính theo thời gian đã hưởng lương hưu và được quy định như sau: Trường hợp chết trong 02 tháng đầu thì mức trợ cấp tuất một lần bằng 48 tháng lương hưu của tháng đang hưởng; Trường hợp chết từ tháng thứ ba trở đi thì cứ mỗi tháng mức trợ cấp tuất một lần giảm 0,5 tháng lương hưu so với mức trợ cấp quy định tại điểm a khoản này nhưng không thấp hơn 03 tháng lương hưu của tháng đang hưởng. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đã nghỉ việc hưởng bảo hiểm xã hội một lần trước khi chết bằng 03 tháng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng của tháng đang hưởng. Mức tham chiếu dùng để tính trợ cấp tuất một lần là mức tham chiếu tại tháng mà đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này chết. Chính phủ quy định việc giải quyết chế độ tử tuất đối với trường hợp người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng chưa nghỉ việc hoặc còn bảo lưu thời gian đóng bảo hiểm xã hội và người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đồng thời là người đang hưởng lương hưu.",
+      "text": "Mức trợ cấp tuất một lần Mức trợ cấp tuất một lần đối với thân nhân của đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này bằng mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội nhân với số năm đóng bảo hiểm xã hội nhưng không thấp hơn 03 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội. Mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội để tính trợ cấp tuất một lần thực hiện theo quy định tại Điều 72 của Luật này tính đến thời điểm dừng đóng. Mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội được quy định như sau: Bằng 1,5 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho những năm đóng bảo hiểm xã hội trước năm 2014. Trường hợp thời gian đóng bảo hiểm xã hội có cả trước và sau năm 2014 mà thời gian đóng trước năm 2014 có tháng lẻ thì những tháng lẻ đó được chuyển sang giai đoạn đóng bảo hiểm xã hội từ năm 2014 trở đi; Bằng 02 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho các năm đóng bảo hiểm xã hội từ năm 2014 trở đi. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng lương hưu hoặc đang tạm dừng hưởng lương hưu chết được tính theo thời gian đã hưởng lương hưu và được quy định như sau: Trường hợp chết trong 02 tháng đầu thì mức trợ cấp tuất một lần bằng 48 tháng lương hưu của tháng đang hưởng; Trường hợp chết từ tháng thứ ba trở đi thì cứ mỗi tháng mức trợ cấp tuất một lần giảm 0,5 tháng lương hưu so với mức trợ cấp quy định tại điểm a khoản này nhưng không thấp hơn 03 tháng lương hưu của tháng đang hưởng. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đã nghỉ việc hưởng bảo hiểm xã hội một lần trước khi chết bằng 03 tháng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng của tháng đang hưởng. Mức tham chiếu dùng để tính trợ cấp tuất một lần là mức tham chiếu tại tháng mà đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này chết. Chính phủ quy định việc giải quyết chế độ tử tuất đối với trường hợp người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng chưa nghỉ việc hoặc còn bảo lưu thời gian đóng bảo hiểm xã hội và người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đồng thời là người đang hưởng lương hưu.",
       "global_page": 44,
-      "score": 0.5864108204841614,
+      "score": 0.5870672464370728,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:89",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Theo Điều 47 của Luật số 45/2019/QH14, trợ cấp mất việc làm phải ít nhất bằng 02 tháng tiền lương.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:47:16:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn từ Điều 47 của Luật 45/2019/QH14 nêu rõ: \"...cứ mỗi năm làm việc trả 01 tháng tiền lương nhưng ít nhất bằng 02 tháng tiền lương.\" Điều này xác nhận mức trợ cấp tối thiểu là 02 tháng tiền lương.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2021, nếu cần xác định hiệu lực của một thỏa thuận lao động đã ký trước đó nhưng có điều kiện thuận lợi hơn cho người lao động, cần truy xuất điều khoản thi hành của văn bản nào?",
-  "answer": "Cần truy xuất Điều 220 của Bộ luật Lao động số 45/2019/QH14 để xác định hiệu lực của thỏa thuận lao động có nội dung có lợi hơn cho người lao động kể từ ngày 01/01/2021.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 7070.592099975329,
+  "answer": "Cần truy xuất Điều 220 của Bộ luật Lao động số 45/2019/QH14 để xác định hiệu lực của thỏa thuận lao động có nội dung thuận lợi hơn cho người lao động kể từ ngày 01/01/2021.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 546.3814999966417,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động số 45/2019/QH14 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Hiệu lực thi hành Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Kể từ ngày 01/01/2021, các thỏa thuận hợp pháp đã giao kết có nội dung bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật Lao động số 45/2019/QH14 được tiếp tục thực hiện.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích quy định: 'Kể từ ngày Bộ luật này có hiệu lực thi hành, ... các thỏa thuận hợp pháp đã giao kết có nội dung ... bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật này được tiếp tục thực hiện...'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quy định về hiệu lực thi hành và việc tiếp tục thực hiện các thỏa thuận có lợi cho người lao động nằm trong Điều 220 của Bộ luật Lao động số 45/2019/QH14.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Chunk ID '45/2019/QH14:45/2019/QH14:article:220:68:0' xác nhận nội dung này thuộc Điều 220 của văn bản 45/2019/QH14.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

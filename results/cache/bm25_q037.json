@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Những nhóm đối tượng nào được ưu tiên truyền thông, vận động, giáo dục về dân số?",
-  "answer": "Các nhóm đối tượng được ưu tiên truyền thông, vận động, giáo dục về dân số là những nhóm phù hợp với đặc điểm của địa bàn, theo quy định tại Điều 8, khoản 2, mục c.  \n\nNguồn: 113/2025/QH15.",
-  "latency_ms": 4179.590999963693,
+  "answer": "Các nhóm đối tượng được ưu tiên truyền thông, vận động, giáo dục về dân số là những nhóm có đặc điểm phù hợp với địa bàn và đối tượng được truyền thông, vận động, giáo dục.  \nNguồn: 113/2025/QH15:article:8.",
+  "latency_ms": 2525.440500001423,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:10.2:5:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "2. Ưu tiên truyền thông, vận động, giáo dục nội dung phù hợp về dân số cho các đối tượng sau đây:",
       "global_page": 5,
-      "score": 41.390931674257594,
+      "score": 41.38264236678556,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:10.2",
@@ -24,7 +24,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "c) Phù hợp với đặc điểm của địa bàn, nhóm đối tượng được truyền thông, vận động, giáo dục về dân số.",
       "global_page": 4,
-      "score": 39.20370657627627,
+      "score": 39.19556932995151,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:8.2.c",
@@ -38,7 +38,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "4. Ưu tiên truyền thông, vận động, giáo dục về các nội dung sau đây:",
       "global_page": 4,
-      "score": 32.073385056323005,
+      "score": 32.07178761179373,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:9.4",
@@ -52,7 +52,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "Đối tượng và trách nhiệm truyền thông, vận động, giáo dục về dân số 07/10/2026, 22:15 about:blank about:blank 4/12",
       "global_page": 4,
-      "score": 30.962145962817534,
+      "score": 30.954447429003096,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:article:10",
@@ -66,7 +66,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "1. Cơ quan, tổ chức, cộng đồng, cá nhân có quyền được tiếp nhận thông tin, giáo dục, truyền thông về dân số và tham gia truyền thông, vận động, giáo dục về dân số.",
       "global_page": 5,
-      "score": 30.05580284594237,
+      "score": 30.047313760025,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:10.1",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Các nhóm đối tượng được ưu tiên truyền thông, vận động, giáo dục về dân số là những nhóm có đặc điểm phù hợp với địa bàn và đối tượng được truyền thông, vận động, giáo dục.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:8.2.c:4:0"
+        ],
+        "rationale": "The retrieved passage states that the content must be suitable for the characteristics of the locality and the target groups (\"Phù hợp với đặc điểm của địa bàn, nhóm đối tượng...\"), which supports the claim that the prioritized groups are those whose characteristics match the locality and target audience.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

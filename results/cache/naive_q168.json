@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Giáo dục nghề nghiệp 124/2025/QH15 sửa Bộ luật Lao động 45/2019/QH14 ở những điều nào liên quan đến đào tạo nghề?",
-  "answer": "Không đủ thông tin trong tài liệu.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 7127.1061999723315,
+  "answer": "Luật Giáo dục nghề nghiệp 124/2025/QH15 sửa đổi, bổ sung một số điều của Bộ luật Lao động số 45/2019/QH14 liên quan đến đào tạo nghề tại Điều 43 (phần 43.1).  \nNguồn: 124/2025/QH15.",
+  "latency_ms": 903.3406999951694,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.1:19:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Giáo dục nghề nghiệp 124/2025/QH15 sửa đổi, bổ sung một số điều của Bộ luật Lao động số 45/2019/QH14.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1:18:0"
+        ],
+        "rationale": "The passage explicitly states: 'Sửa đổi, bổ sung một số điều của Bộ luật Lao động số 45/2019/QH14...' (Amend and supplement some articles of the Labor Code No. 45/2019/QH14...).",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Việc sửa đổi, bổ sung này được quy định tại Điều 43 của Luật Giáo dục nghề nghiệp 124/2025/QH15.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1:18:0"
+        ],
+        "rationale": "The chunk_id '124/2025/QH15:124/2025/QH15:provision:43.1:18:0' indicates that the text belongs to Article 43, Clause 1 of the law, which contains the provision for amending the Labor Code.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nội dung sửa đổi liên quan đến đào tạo nghề bao gồm việc thành lập cơ sở giáo dục nghề nghiệp hoặc mở lớp đào tạo nghề tại nơi làm việc.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1.a:18:0"
+        ],
+        "rationale": "The passage details the amendment to Article 59, Clause 2, Point a, which includes 'Thành lập cơ sở giáo dục nghề nghiệp hoặc mở lớp đào tạo nghề tại nơi làm việc...' (Establish vocational education institutions or open vocational training classes at the workplace...).",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

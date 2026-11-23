@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một khóa đào tạo đã tuyển sinh trước 01/01/2026 nhưng nội dung quản lý mới có điều khoản riêng chỉ có hiệu lực từ 01/07/2026; tại 01/01/2026, cần kết hợp điều khoản hiệu lực và điều khoản chuyển tiếp nào để xác định quy định áp dụng?",
-  "answer": "Áp dụng Điều 45 của Luật 124/2025/QH15 (cho phép các khóa đào tạo tuyển sinh trước ngày 01/01/2026 tiếp tục thực hiện theo quy định của Luật Giáo dục nghề nghiệp 74/2014/QH13) kết hợp với Điều 50 của Luật 71/2025/QH15 (qui định hiệu lực thi hành chung của Luật này từ ngày 01/01/2026, trừ các điều được quy định có hiệu lực từ ngày 01/07/2025).  \n\nNguồn: 124/2025/QH15.",
-  "latency_ms": 6280.566999979783,
+  "answer": "Cần áp dụng Điều 45 của Luật 124/2025/QH15 để cho các khóa tuyển sinh trước ngày 01/01/2026 tiếp tục theo quy định của Luật Giáo dục nghề nghiệp cũ, đồng thời lưu ý rằng các quy định mới của Luật này chỉ có hiệu lực từ ngày 01/07/2026 (theo Điều 1 của Luật 113/2025/QH15).  \nNguồn: 124/2025/QH15; 113/2025/QH15.",
+  "latency_ms": 1463.5368999879574,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:50:22:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Hiệu lực thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này. Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Luật này. Trừ trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Luật này thì đối tượng được ưu đãi được áp dụng mức ưu đãi có lợi nhất.",
       "global_page": 22,
-      "score": 72.71216378184552,
+      "score": 72.70098145472808,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:50",
@@ -24,7 +24,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. Luật Giáo dục nghề nghiệp số 74/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 97/2015/QH13, Luật số 21/2017/QH14, Luật số 43/2019/QH14 và Luật số 84/2025/QH15 (sau đây gọi là Luật Giáo dục nghề nghiệp số 74/2014/QH13) hết hiệu lực từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 2 Điều này và các nội dung liên quan trong Điều 45 Luật này.",
       "global_page": 19,
-      "score": 72.30742405619559,
+      "score": 72.2958612993613,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:44.1",
@@ -38,7 +38,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "1. Luật này có hiệu lực kể từ ngày 01 tháng 7 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.",
       "global_page": 12,
-      "score": 71.65833078703643,
+      "score": 71.65296996927916,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:30.1",
@@ -52,7 +52,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "3. Các khóa đào tạo đã được tuyển sinh theo quy định trước ngày 01 tháng 01 năm 2026 thì cơ sở hoạt động giáo dục nghề nghiệp được tiếp tục tổ chức đào tạo, cấp văn bằng, chứng chỉ theo quy định của Luật Giáo dục nghề nghiệp số 74/2014/QH13 cho đến khi kết thúc khóa học.",
       "global_page": 19,
-      "score": 70.80424194452964,
+      "score": 70.78114583823891,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.3",
@@ -66,7 +66,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "a) Đối với trường hợp quyết định công nhận hoặc bổ nhiệm có thời hạn kết thúc từ ngày 01 tháng 01 năm 2026, hiệu trưởng và phó hiệu trưởng tiếp tục thực hiện nhiệm vụ, quyền hạn cho đến khi cơ quan quản lý trực tiếp có quyết định về nhân sự. Trong thời hạn 06 tháng kể từ ngày 01 tháng 01 năm 2026, cơ quan quản lý trực tiếp hoàn thành việc bổ nhiệm hiệu trưởng, phó hiệu trưởng cơ sở giáo dục nghề nghiệp theo quy định của pháp luật;",
       "global_page": 20,
-      "score": 68.96379879955512,
+      "score": 68.95583909586921,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.12.a",
@@ -74,5 +74,44 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.75,
+    "claims": [
+      {
+        "claim": "Điều 45 của Luật 124/2025/QH15 quy định các khóa đào tạo đã tuyển sinh trước ngày 01/01/2026 được tiếp tục theo quy định của Luật Giáo dục nghề nghiệp cũ.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:45.3:19:0"
+        ],
+        "rationale": "Passage 124/2025/QH15:124/2025/QH15:provision:45.3:19:0 explicitly states that courses recruited before 01/01/2026 continue under the old Vocational Education Law (74/2014/QH13).",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật 124/2025/QH15 có hiệu lực thi hành từ ngày 01/01/2026.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:44.1:19:0"
+        ],
+        "rationale": "Passage 124/2025/QH15:124/2025/QH15:provision:44.1:19:0 states 'Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật 113/2025/QH15 có hiệu lực từ ngày 01/07/2026.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.1:12:0"
+        ],
+        "rationale": "Passage 113/2025/QH15:113/2025/QH15:provision:30.1:12:0 states 'Luật này có hiệu lực kể từ ngày 01 tháng 7 năm 2026'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các quy định mới của Luật 124/2025/QH15 chỉ có hiệu lực từ ngày 01/07/2026.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:44.1:19:0"
+        ],
+        "rationale": "The retrieved passage for Law 124/2025/QH15 states it takes effect on 01/01/2026, not 01/07/2026. The date 01/07/2026 is associated with Law 113/2025/QH15 in the other passage. Therefore, the claim that Law 124's new provisions take effect on 01/07/2026 is contradicted by the text which says 01/01/2026.",
+        "verdict": "contradicted"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2021, một hợp đồng lao động bị tuyên bố vô hiệu từng phần thì việc xử lý phần vô hiệu có thể dựa trên thỏa ước đang áp dụng hay không?",
-  "answer": "Có, khi hợp đồng lao động bị tuyên bố vô hiệu từng phần, quyền, nghĩa vụ và lợi ích của các bên được giải quyết theo thỏa ước lao động tập thể đang áp dụng (nếu có). Nguồn: 45/2019/QH14.",
-  "latency_ms": 6075.37079998292,
+  "answer": "Có, khi hợp đồng lao động bị tuyên bố vô hiệu từng phần, quyền, nghĩa vụ và lợi ích của các bên được giải quyết theo thỏa ước lao động tập thể đang áp dụng (nếu có). Nguồn: 45/2019/QH14:article:51.",
+  "latency_ms": 820.0144000002183,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:51:17:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Khi hợp đồng lao động bị tuyên bố vô hiệu từng phần, quyền, nghĩa vụ và lợi ích của các bên được giải quyết theo thỏa ước lao động tập thể đang áp dụng (nếu có).",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:51:17:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:51:17:0 nêu rõ: 'Khi hợp đồng lao động bị tuyên bố vô hiệu từng phần... Quyền, nghĩa vụ và lợi ích của hai bên được giải quyết theo thỏa ước lao động tập thể đang áp dụng; trường hợp không có thỏa ước lao động tập thể thì thực hiện theo quy định của pháp luật'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

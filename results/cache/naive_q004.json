@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Người lao động có những quyền cơ bản nào liên quan đến lựa chọn việc làm và nơi làm việc?",
-  "answer": "Người lao động có quyền tự do lựa chọn việc làm, lựa chọn nơi làm việc và nghề nghiệp; được tự do tìm kiếm việc làm theo nguyện vọng, khả năng, trình độ và sức khỏe; không bị cấm hoặc phân biệt đối xử trong việc lựa chọn việc làm và nơi làm việc. Nguồn: 45/2019/QH14:article:10.",
-  "latency_ms": 716.7428000248037,
+  "answer": "Người lao động có quyền tự do lựa chọn việc làm, nơi làm việc, nghề nghiệp; được tự do tìm kiếm việc làm theo nguyện vọng, khả năng, trình độ và sức khỏe; không bị phân biệt đối xử, cưỡng bức lao động; và có quyền từ chối làm việc nếu có nguy cơ đe dọa trực tiếp đến tính mạng, sức khỏe.  \n\nNguồn: 45/2019/QH14:article:5.",
+  "latency_ms": 902.9697000078158,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:10:5:0",
@@ -74,5 +74,45 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người lao động có quyền tự do lựa chọn việc làm, nơi làm việc, nghề nghiệp.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:5:3:0",
+          "45/2019/QH14:45/2019/QH14:article:10:5:0"
+        ],
+        "rationale": "Đoạn 45/2019/QH14:45/2019/QH14:article:5:3:0 nêu rõ quyền 'tự do lựa chọn việc làm, nơi làm việc, nghề nghiệp'; đoạn 45/2019/QH14:45/2019/QH14:article:10:5:0 cũng nêu 'Được tự do lựa chọn việc làm'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động được tự do tìm kiếm việc làm theo nguyện vọng, khả năng, trình độ và sức khỏe.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:10:5:0"
+        ],
+        "rationale": "Đoạn 45/2019/QH14:45/2019/QH14:article:10:5:0 nêu rõ 'tìm kiếm việc làm theo nguyện vọng, khả năng, trình độ nghề nghiệp và sức khỏe của mình'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động không bị phân biệt đối xử, cưỡng bức lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:5:3:0"
+        ],
+        "rationale": "Đoạn 45/2019/QH14:45/2019/QH14:article:5:3:0 nêu rõ quyền 'không bị phân biệt đối xử, cưỡng bức lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động có quyền từ chối làm việc nếu có nguy cơ đe dọa trực tiếp đến tính mạng, sức khỏe.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:5:3:0"
+        ],
+        "rationale": "Đoạn 45/2019/QH14:45/2019/QH14:article:5:3:0 nêu rõ quyền 'Từ chối làm việc nếu có nguy cơ rõ ràng đe dọa trực tiếp đến tính mạng, sức khỏe trong quá trình thực hiện công việc'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

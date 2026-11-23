@@ -4,7 +4,6 @@ import json
 import re
 import unicodedata
 from dataclasses import asdict, dataclass, field
-from datetime import date
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
 from src.core.config import load_system_config
@@ -38,6 +37,9 @@ class BenchmarkSample:
     # ``issued`` retrieves text already promulgated by t_event; ``effective``
     # retrieves provisions legally in force at t_event.
     date_basis: Optional[str] = None
+    # Independently adjudicated status at t_event. Each entry identifies a
+    # provision and carries its own legal source citation.
+    temporal_labels: List[Dict[str, Any]] = field(default_factory=list)
 
 
 @dataclass
@@ -71,13 +73,17 @@ class SystemOutput:
 class EvaluationResult:
     sample_id: str
     model_name: str
-    recall_at_k: Optional[float]
-    temporal_validity: Optional[float]
-    temporal_coverage: float
-    invalid_citation_rate: Optional[float]
-    citation_coverage: Optional[float]
-    faithfulness: Optional[float]
+    recall_at_k: float
+    temporal_validity_precision: Optional[float]
+    temporal_labeled_provisions: int
+    temporal_retrieved_provisions: int
+    invalid_citation_rate: float
+    invalid_citation_count: int
+    citation_opportunities: int
+    faithfulness: float
     latency_ms: float
+    faithfulness_claims: List[Dict[str, Any]] = field(default_factory=list)
+    faithfulness_judge_model: Optional[str] = None
 
 
 # ---------------------------------------------------------------------------
@@ -90,54 +96,72 @@ def load_dataset(path: str | Path) -> List[BenchmarkSample]:
     with path.open("r", encoding="utf-8") as f:
         data = json.load(f)
 
+    temporal_truth_by_date = data.get("temporal_truth_by_date")
+    if temporal_truth_by_date is not None and not isinstance(temporal_truth_by_date, dict):
+        raise ValueError("temporal_truth_by_date must be an object keyed by YYYY-MM-DD.")
+
     samples = []
     for raw_sample in data["samples"]:
         sample = dict(raw_sample)
         if sample.get("date_basis") is None:
-            # These categories ask about the text of an enacted instrument.
-            # Its provisions can be retrieved from issuance even before they
-            # take legal effect. Applicability questions still use effective.
-            status_question = any(re.search(
-                pattern, sample.get("query", ""), flags=re.IGNORECASE
-            ) for pattern in (
-                r"đã.{0,30}có hiệu lực",
-                r"có hiệu lực.{0,30}(?:chưa|không)",
-                r"còn hiệu lực.{0,30}(?:chưa|không)",
-                r"nằm trong mốc hiệu lực",
-                r"mốc hiệu lực.{0,30}(?:đến|chưa)",
-                r"được coi là.{0,30}hiệu lực",
-            ))
-            content_categories = {"document_understanding", "amendment_retrieval"}
-            if status_question:
-                sample["date_basis"] = "status"
-            else:
-                sample["date_basis"] = (
-                    "issued"
-                    if sample.get("category") in content_categories
-                    else "effective"
-                )
+            # Missing applicability is treated conservatively: assess as an
+            # effective-date question so missing temporal labels cannot vanish.
+            sample["date_basis"] = "effective"
         if sample["date_basis"] not in {"issued", "effective", "status"}:
             raise ValueError(
                 f"Benchmark sample {sample.get('id')} has invalid date_basis "
                 f"{sample['date_basis']!r}; expected 'issued', 'effective', or 'status'."
             )
-        for reference in sample.get("gold_provisions", []):
-            if not isinstance(reference, dict):
+        labels = sample.get("temporal_labels", [])
+        if sample["date_basis"] == "effective" and temporal_truth_by_date is not None:
+            # The exhaustive date-keyed table is the temporal gold source for
+            # top-K evaluation. A missing date maps to no labels and therefore
+            # scores retrieved provisions as not in force under the benchmark rule.
+            labels = temporal_truth_by_date.get(str(sample.get("t_event")), [])
+            sample["temporal_labels"] = labels
+        if labels is None:
+            labels = []
+            sample["temporal_labels"] = labels
+        if not isinstance(labels, list):
+            raise ValueError(
+                f"Benchmark sample {sample.get('id')} temporal_labels must be a list."
+            )
+        seen_labels = set()
+        for label in labels:
+            if not isinstance(label, dict):
+                raise ValueError("Each temporal_labels entry must be an object.")
+            doc_id = label.get("logical_doc_id")
+            provision_id = label.get("provision_id")
+            provision_path = label.get("provision_path")
+            if not doc_id or not (provision_id or provision_path):
                 raise ValueError(
-                    f"Benchmark sample {sample.get('id')} has a non-object "
-                    "gold_provisions entry."
+                    f"Benchmark sample {sample.get('id')} has a temporal label "
+                    "without logical_doc_id and provision_id/provision_path."
                 )
-            logical_doc_id = reference.get("logical_doc_id")
-            provision_id = reference.get("provision_id")
-            provision_path = reference.get("provision_path")
-            if not logical_doc_id or not (provision_id or provision_path):
-                raise ValueError(
-                    f"Benchmark sample {sample.get('id')} has an invalid "
-                    "gold_provisions entry; expected logical_doc_id and "
-                    "provision_id or provision_path."
-                )
+            if not isinstance(label.get("is_in_force"), bool):
+                raise ValueError("Temporal label is_in_force must be a boolean.")
+            if not label.get("source_reference"):
+                raise ValueError("Temporal labels require source_reference.")
+            identity = (doc_id, provision_id or "", provision_path or "")
+            if identity in seen_labels:
+                raise ValueError(f"Duplicate temporal label identity: {identity}")
+            seen_labels.add(identity)
         samples.append(BenchmarkSample(**sample))
+
+    validate_benchmark_dataset(samples)
     return samples
+
+
+def validate_benchmark_dataset(samples: List[BenchmarkSample]) -> None:
+    """Retain all samples; missing annotations receive conservative zero scores."""
+    if not samples:
+        raise ValueError("Benchmark dataset contains no samples.")
+    for sample in samples:
+        if sample.date_basis not in {"issued", "effective", "status"}:
+            raise ValueError(
+                f"Benchmark sample {sample.id} has invalid date_basis "
+                f"{sample.date_basis!r}."
+            )
 
 
 # ---------------------------------------------------------------------------
@@ -148,169 +172,152 @@ def retrieval_recall_at_k(
     sample: BenchmarkSample,
     output: SystemOutput,
     k: int = DEFAULT_K,
-) -> Optional[float]:
+) -> float:
     """
     Retrieval Recall@K at provision level for the hierarchical benchmark.
-    Legacy files without gold_provisions continue to use gold_chunk_ids.
-
     Only the first K retrieved chunks are evaluated.
-    Gold provision identity is matched by provision_id when available,
-    otherwise by logical document ID and provision path.
+    Gold/retrieved provisions match when either their provision IDs or their
+    document-scoped provision paths match. When both are present, they are
+    treated as aliases for one provision.
 
     Formula:
         |gold provisions ∩ retrieved top-K provisions| / |gold provisions|
 
-    Legacy samples without provision annotations use chunk IDs instead.
     """
     if k <= 0:
         raise ValueError("k must be > 0")
 
-    gold_provisions: Set[Tuple[str, str, str]] = set()
-    for reference in sample.gold_provisions:
-        logical_doc_id = reference["logical_doc_id"]
-        if reference.get("provision_id"):
-            gold_provisions.add(
-                ("id", logical_doc_id, reference["provision_id"])
-            )
-        elif reference.get("provision_path"):
-            gold_provisions.add(
-                ("path", logical_doc_id, reference["provision_path"])
-            )
+    gold_provision_aliases: List[Set[Tuple[str, str, str]]] = []
+    missing_gold_count = 0
+    for reference in sample.gold_provisions or []:
+        if not isinstance(reference, dict):
+            missing_gold_count += 1
+            continue
+        logical_doc_id = reference.get("logical_doc_id")
+        if not logical_doc_id:
+            missing_gold_count += 1
+            continue
+        aliases = _provision_aliases(
+            logical_doc_id,
+            reference.get("provision_id"),
+            reference.get("provision_path"),
+        )
+        if aliases:
+            gold_provision_aliases.append(aliases)
+        else:
+            missing_gold_count += 1
 
-    if gold_provisions:
-        retrieved_provisions: Set[Tuple[str, str, str]] = set()
+    if gold_provision_aliases:
+        # ID and path identify the same gold provision when both are present.
+        unique_gold: List[Set[Tuple[str, str, str]]] = []
+        for aliases in gold_provision_aliases:
+            overlaps = [group for group in unique_gold if group & aliases]
+            if not overlaps:
+                unique_gold.append(set(aliases))
+                continue
+            merged = set(aliases)
+            for group in overlaps:
+                merged.update(group)
+                unique_gold.remove(group)
+            unique_gold.append(merged)
+
+        retrieved_aliases: Set[Tuple[str, str, str]] = set()
         for chunk in output.retrieved_chunks[:k]:
-            if chunk.provision_id:
-                retrieved_provisions.add(
-                    ("id", chunk.logical_doc_id, chunk.provision_id)
-                )
-            if chunk.provision_path:
-                retrieved_provisions.add(
-                    ("path", chunk.logical_doc_id, chunk.provision_path)
-                )
-        return len(gold_provisions & retrieved_provisions) / len(gold_provisions)
+            retrieved_aliases.update(_provision_aliases(
+                chunk.logical_doc_id, chunk.provision_id, chunk.provision_path
+            ))
+        hits = sum(bool(group & retrieved_aliases) for group in unique_gold)
+        return hits / (len(unique_gold) + missing_gold_count)
 
-    gold: Set[str] = set(sample.gold_chunk_ids)
-
-    if not gold:
-        # Without provision or chunk labels there is no retrieval target to
-        # score. Keep the sample in the benchmark, but exclude it from Recall.
-        return None
-
-    retrieved_top_k = output.retrieved_chunks[:k]
-    retrieved: Set[str] = {
-        chunk.chunk_id
-        for chunk in retrieved_top_k
-    }
-
-    return len(gold & retrieved) / len(gold)
+    return 0.0
 
 
 # ---------------------------------------------------------------------------
 # Date / temporal validity
 # ---------------------------------------------------------------------------
 
-def _parse_date(value: Optional[str]) -> Optional[date]:
-    """
-    Parse ISO date strings (YYYY-MM-DD).
-
-    NULL / empty values are accepted as missing values.
-    In the current Gold dataset, effective_to is NULL because no upper
-    validity bound is encoded.
-
-    A non-empty, non-NULL value with an invalid format raises ValueError
-    instead of being silently treated as missing.
-    """
-    if value is None:
-        return None
-
-    value = str(value).strip()
-
-    if value == "" or value.lower() in {"null", "none"}:
-        return None
-
-    return date.fromisoformat(value)
-
-
-def temporal_validity_accuracy(
+def temporal_validity_precision(
     sample: BenchmarkSample,
     output: SystemOutput,
     k: int = DEFAULT_K,
-) -> Optional[float]:
-    """
-    Fraction of temporally assessable top-K retrieved chunks whose interval
-    contains t_event. Provisions with unknown or externally triggered dates
-    are excluded; temporal_coverage_accuracy reports their share separately.
-    Returns None (N/A) when no retrieved result can be assessed.
+) -> Tuple[Optional[float], int, int]:
+    """In-force rate among retrieved provisions with independent labels.
 
-    Current Gold convention:
-        effective_from = required lower bound
-        effective_to   = NULL means no encoded upper bound
-
-    Therefore:
-        valid iff
-            effective_from <= t_event
-        AND
-            (effective_to IS NULL OR t_event < effective_to)
-
-    Note:
-    This metric evaluates the temporal metadata stored in Gold. It does not
-    independently infer that a document became invalid because another legal
-    document later amended/replaced it when that relation is not encoded in
-    effective_to.
+    Retrieved provisions without labels count as not in force. Retriever date
+    metadata is not used as a substitute.
     """
     if k <= 0:
         raise ValueError("k must be > 0")
 
-    if sample.date_basis in {"issued", "status"}:
-        return None
-
-    retrieved_top_k = output.retrieved_chunks[:k]
-
-    if not retrieved_top_k:
-        return None
-
-    t_event = _parse_date(sample.t_event)
-
-    if t_event is None:
-        return None
-
-    valid = 0
-    assessable = 0
-
-    for chunk in retrieved_top_k:
-        start = _parse_date(chunk.effective_from)
-        end = _parse_date(chunk.effective_to)
-
-        if start is None:
-            continue
-
-        assessable += 1
-
-        if start <= t_event and (end is None or t_event < end):
-            valid += 1
-
-    return valid / assessable if assessable else None
-
-
-def temporal_coverage_accuracy(
-    sample: BenchmarkSample,
-    output: SystemOutput,
-    k: int = DEFAULT_K,
-) -> float:
-    """Share of top-K retrieved provisions with a known effective_from."""
-    if k <= 0:
-        raise ValueError("k must be > 0")
-
-    retrieved_top_k = output.retrieved_chunks[:k]
-    if not retrieved_top_k:
-        return 0.0
-
-    assessable = sum(
-        _parse_date(chunk.effective_from) is not None
-        for chunk in retrieved_top_k
+    if sample.date_basis != "effective":
+        return None, 0, 0
+    labels = _temporal_label_map(sample)
+    top_k_chunks = output.retrieved_chunks[:k]
+    provision_groups = _unique_provision_alias_groups(top_k_chunks)
+    unidentified_chunks = sum(
+        not _provision_aliases(chunk.logical_doc_id, chunk.provision_id, chunk.provision_path)
+        for chunk in top_k_chunks
     )
-    return assessable / len(retrieved_top_k)
+    valid_count = 0
+    labeled_count = 0
+    for aliases in provision_groups:
+        matching_labels = {labels[key] for key in aliases if key in labels}
+        if len(matching_labels) > 1:
+            raise ValueError(f"Conflicting temporal labels for provision aliases: {aliases}")
+        if matching_labels:
+            labeled_count += 1
+            valid_count += int(matching_labels.pop())
+        # A missing temporal label is counted as not in force (false).
+    retrieved_count = len(provision_groups) + unidentified_chunks
+    # No retrieved evidence, or no labeled in-force evidence, scores zero.
+    precision = valid_count / retrieved_count if retrieved_count else 0.0
+    return precision, labeled_count, retrieved_count
+
+
+def _provision_aliases(
+    logical_doc_id: str,
+    provision_id: Optional[str],
+    provision_path: Optional[str],
+) -> Set[Tuple[str, str, str]]:
+    aliases: Set[Tuple[str, str, str]] = set()
+    if provision_id:
+        aliases.add((str(logical_doc_id), "id", str(provision_id)))
+    if provision_path:
+        aliases.add((str(logical_doc_id), "path", str(provision_path)))
+    return aliases
+
+
+def _unique_provision_alias_groups(
+    chunks: List[RetrievedChunk],
+) -> List[Set[Tuple[str, str, str]]]:
+    groups: List[Set[Tuple[str, str, str]]] = []
+    for chunk in chunks:
+        aliases = _provision_aliases(
+            chunk.logical_doc_id, chunk.provision_id, chunk.provision_path
+        )
+        if not aliases:
+            continue
+        overlaps = [group for group in groups if group & aliases]
+        if not overlaps:
+            groups.append(aliases)
+            continue
+        merged = set(aliases)
+        for group in overlaps:
+            merged.update(group)
+            groups.remove(group)
+        groups.append(merged)
+    return groups
+
+
+def _temporal_label_map(sample: BenchmarkSample) -> Dict[Tuple[str, str, str], bool]:
+    result = {}
+    for label in sample.temporal_labels:
+        doc_id = str(label["logical_doc_id"])
+        if label.get("provision_id"):
+            result[(doc_id, "id", str(label["provision_id"]))] = label["is_in_force"]
+        if label.get("provision_path"):
+            result[(doc_id, "path", str(label["provision_path"]))] = label["is_in_force"]
+    return result
 
 
 # ---------------------------------------------------------------------------
@@ -357,115 +364,150 @@ def extract_cited_documents(text: str) -> Set[str]:
 def invalid_citation_rate(
     sample: BenchmarkSample,
     output: SystemOutput,
-) -> Optional[float]:
+    k: int = DEFAULT_K,
+) -> Tuple[float, int, int]:
     """
-    Invalid Citation Rate:
-
-        number of predicted citations not in gold
-        -----------------------------------------
-              number of predicted citations
-
-    An empty response or a response with no explicit legal-document citation
-    is excluded (None). Citation coverage is reported separately, so missing
-    citations are not treated as error-free citations.
+    Cited IDs outside either the gold set or retrieved top-K are invalid.
     """
-    citation_doc_ids = sample.gold_citation_doc_ids or [
-        reference["logical_doc_id"]
-        for reference in sample.gold_provisions
-        if reference.get("logical_doc_id")
-    ]
-    if not citation_doc_ids:
-        citation_doc_ids = sample.gold_doc_ids
-    if not citation_doc_ids or not output.answer.strip():
-        return None
-
+    if k <= 0:
+        raise ValueError("k must be > 0")
+    citation_doc_ids = sample.gold_citation_doc_ids or []
     predicted = extract_cited_documents(output.answer)
     if not predicted:
-        return None
+        # Citation is required for each answer in this legal benchmark.
+        return 1.0, 1, 1
 
     gold = {
         _normalize_unicode(doc_id).upper()
         for doc_id in citation_doc_ids
     }
-
-    invalid = predicted - gold
-
-    return len(invalid) / len(predicted)
-
-
-def citation_coverage(output: SystemOutput) -> Optional[float]:
-    """Whether a non-empty answer includes an explicit ``Nguồn:`` citation."""
-    if not output.answer.strip():
-        return None
-    return 1.0 if extract_cited_documents(output.answer) else 0.0
-
-
-# ---------------------------------------------------------------------------
-# Lexical faithfulness
-# ---------------------------------------------------------------------------
-
-def normalize(text: str) -> Set[str]:
-    """
-    Lightweight lexical normalization used for the seminar faithfulness proxy.
-
-    This is intentionally a lexical overlap metric, not an NLI/HART
-    faithfulness score.
-    """
-    text = _normalize_unicode(text).lower()
-    text = re.sub(r"[^\w\s]", " ", text, flags=re.UNICODE)
-
-    # Keep single-character letters and all numeric tokens because legal
-    # references such as "Điều 5", "Khoản 1", and "Điểm a" are meaningful.
-    return {
-        token
-        for token in text.split()
-        if len(token) > 1 or token.isdigit() or token.isalpha()
+    retrieved = {
+        _normalize_unicode(chunk.logical_doc_id).upper()
+        for chunk in output.retrieved_chunks[:k]
+        if chunk.logical_doc_id
     }
 
+    invalid_count = len(predicted - (gold & retrieved))
+    citation_count = len(predicted)
+    return invalid_count / citation_count, invalid_count, citation_count
 
-def answer_faithfulness(
-    sample: BenchmarkSample,
-    output: SystemOutput,
-    k: int = DEFAULT_K,
-) -> Optional[float]:
-    """
-    Lexical evidence-overlap proxy over the same top-K evidence used by the
-    other retrieval metrics:
 
-        |answer_tokens ∩ evidence_tokens|
-        ---------------------------------
-              |answer_tokens|
+FAITHFULNESS_PROMPT_VERSION = "claim-judge-v3"
 
-    Important:
-    This is NOT semantic faithfulness and cannot detect contradiction.
-    """
+
+def judge_faithfulness(question, output, client, judge_model, temperature=0.0, k=DEFAULT_K):
     if k <= 0:
         raise ValueError("k must be > 0")
-
     if not output.answer.strip():
-        return None
-
-    retrieved_top_k = output.retrieved_chunks[:k]
-
-    evidence = " ".join(
-        chunk.text
-        for chunk in retrieved_top_k
+        return 0.0, []
+    passages = [{"chunk_id": c.chunk_id, "text": c.text} for c in output.retrieved_chunks[:k]]
+    valid_chunk_ids = {passage["chunk_id"] for passage in passages}
+    schema = {"type":"object","properties":{"claims":{"type":"array","items":{"type":"object","properties":{"claim":{"type":"string"},"verdict":{"type":"string","enum":["supported","contradicted","insufficient"]},"evidence_chunk_ids":{"type":"array","items":{"type":"string"}},"rationale":{"type":"string"}},"required":["claim","verdict","evidence_chunk_ids","rationale"],"additionalProperties":False}}},"required":["claims"],"additionalProperties":False}
+    payload = {"question": question, "answer": output.answer, "retrieved_passages": passages}
+    system_prompt = (
+        "Extract every distinct factual or legal claim from the answer. Judge each "
+        "against retrieved passage text only as supported, contradicted, or "
+        "insufficient. For each supported claim, provide at least one exact "
+        "chunk_id from the supplied passages that supports it. Use only chunk IDs "
+        "listed in those passages; never invent IDs. For contradicted or "
+        "insufficient claims, provide relevant passage IDs if any, otherwise []. "
+        "Return JSON matching the schema."
     )
+    response_format = {
+        "type": "json_schema",
+        "json_schema": {"name": "faithfulness_judgment", "strict": True, "schema": schema},
+    }
 
-    answer_body = re.sub(
-        r"(?im)^\s*(?:nguồn|nguon|source|sources|citation)\s*:\s*.*$",
-        "",
-        output.answer,
-    )
-    answer_tokens = normalize(answer_body)
-    evidence_tokens = normalize(evidence)
+    def request_judgment(messages):
+        response = client.chat.completions.create(
+            model=judge_model,
+            temperature=temperature,
+            response_format=response_format,
+            messages=messages,
+        )
+        return response.choices[0].message.content
 
-    if not answer_tokens:
-        return 0.0
+    def parse_claims(raw_response):
+        try:
+            parsed_claims = json.loads(raw_response)["claims"]
+            if not isinstance(parsed_claims, list):
+                raise ValueError("claims must be a list")
+            for claim in parsed_claims:
+                if not isinstance(claim["claim"], str) or not claim["claim"].strip():
+                    raise ValueError("claim text must be non-empty")
+                if not isinstance(claim["rationale"], str):
+                    raise ValueError("claim rationale must be a string")
+                if claim["verdict"] not in {"supported", "contradicted", "insufficient"}:
+                    raise ValueError("invalid verdict")
+                evidence_ids = claim["evidence_chunk_ids"]
+                if not isinstance(evidence_ids, list) or any(not isinstance(cid, str) for cid in evidence_ids):
+                    raise ValueError("evidence_chunk_ids must be a list of strings")
+                if len(evidence_ids) != len(set(evidence_ids)):
+                    raise ValueError("evidence_chunk_ids must not contain duplicates")
+                claim["_unknown_evidence_chunk_ids"] = sorted(set(evidence_ids) - valid_chunk_ids)
+                claim["evidence_chunk_ids"] = [cid for cid in evidence_ids if cid in valid_chunk_ids]
+            return parsed_claims
+        except (TypeError, KeyError, json.JSONDecodeError, ValueError) as exc:
+            raise ValueError(
+                f"Faithfulness judge returned invalid JSON/schema: {raw_response!r}"
+            ) from exc
 
-    supported = answer_tokens & evidence_tokens
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
+    ]
+    raw = request_judgment(messages)
+    claims = parse_claims(raw)
+    invalid_claims = [
+        claim for claim in claims
+        if claim["_unknown_evidence_chunk_ids"]
+        or (claim["verdict"] == "supported" and not claim["evidence_chunk_ids"])
+    ]
+    if invalid_claims:
+        bad_ids = sorted({
+            chunk_id
+            for claim in invalid_claims
+            for chunk_id in claim["_unknown_evidence_chunk_ids"]
+        })
+        missing_support = sum(
+            claim["verdict"] == "supported" and not claim["evidence_chunk_ids"]
+            for claim in invalid_claims
+        )
+        correction = (
+            "Re-evaluate the claims and return the complete corrected JSON. "
+            f"The only allowed chunk IDs are {sorted(valid_chunk_ids)}. "
+            f"Your response used unknown IDs {bad_ids} and had {missing_support} "
+            "claim(s) marked supported without a valid evidence chunk ID. "
+            "Every supported claim must cite at least one supplied chunk that "
+            "directly supports it. If no supplied passage supports a claim, "
+            "mark it insufficient and use an empty evidence_chunk_ids list."
+        )
+        retry_messages = messages + [
+            {"role": "assistant", "content": raw},
+            {"role": "user", "content": correction},
+        ]
+        raw = request_judgment(retry_messages)
+        claims = parse_claims(raw)
 
-    return len(supported) / len(answer_tokens)
+    for claim in claims:
+        unknown_ids = claim.pop("_unknown_evidence_chunk_ids")
+        if unknown_ids:
+            claim["invalid_evidence_chunk_ids"] = unknown_ids
+            if claim["verdict"] == "supported" and not claim["evidence_chunk_ids"]:
+                claim["verdict"] = "insufficient"
+            claim["rationale"] += (
+                " Invalid evidence IDs were excluded because they were not in the "
+                "retrieved top-K passages."
+            )
+        if claim["verdict"] == "supported" and not claim["evidence_chunk_ids"]:
+            claim["verdict"] = "insufficient"
+            claim["rationale"] += (
+                " Reclassified as insufficient because no valid retrieved chunk "
+                "was cited as evidence."
+            )
+    if not claims:
+        return 0.0, []
+    return sum(c["verdict"] == "supported" for c in claims) / len(claims), claims
 
 
 # ---------------------------------------------------------------------------
@@ -477,16 +519,40 @@ def evaluate_system(
     output: SystemOutput,
     model_name: str,
     k: int = DEFAULT_K,
+    judge_client: Any = None,
+    judge_model: Optional[str] = None,
+    judge_temperature: float = 0.0,
+    cached_judgment: Optional[Dict[str, Any]] = None,
 ) -> EvaluationResult:
+    if not judge_client or not judge_model:
+        raise ValueError("A Faithfulness Judge client and model are required.")
+    if cached_judgment is not None and cached_judgment.get("faithfulness") is not None:
+        claims = cached_judgment.get("claims", [])
+        faithfulness = (
+            sum(claim.get("verdict") == "supported" for claim in claims) / len(claims)
+            if claims else float(cached_judgment["faithfulness"])
+        )
+    else:
+        faithfulness, claims = judge_faithfulness(
+            sample.query, output, judge_client, judge_model, judge_temperature, k
+        )
+    temporal_precision, temporal_labeled, temporal_retrieved = (
+        temporal_validity_precision(sample, output, k=k)
+    )
+    citation_rate, invalid_ids, citation_ids = invalid_citation_rate(sample, output, k=k)
     return EvaluationResult(
         sample_id=sample.id,
         model_name=model_name,
         recall_at_k=retrieval_recall_at_k(sample, output, k=k),
-        temporal_validity=temporal_validity_accuracy(sample, output, k=k),
-        temporal_coverage=temporal_coverage_accuracy(sample, output, k=k),
-        invalid_citation_rate=invalid_citation_rate(sample, output),
-        citation_coverage=citation_coverage(output),
-        faithfulness=answer_faithfulness(sample, output, k=k),
+        temporal_validity_precision=temporal_precision,
+        temporal_labeled_provisions=temporal_labeled,
+        temporal_retrieved_provisions=temporal_retrieved,
+        invalid_citation_rate=citation_rate,
+        invalid_citation_count=invalid_ids,
+        citation_opportunities=citation_ids,
+        faithfulness=faithfulness,
+        faithfulness_claims=claims,
+        faithfulness_judge_model=judge_model,
         latency_ms=output.latency_ms,
     )
 

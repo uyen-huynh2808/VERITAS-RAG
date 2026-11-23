@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Trong trường hợp một người thuộc đồng thời một số nhóm đối tượng tại khoản 1 Điều 2, Luật Bảo hiểm xã hội ưu tiên nhóm nào trong một số trường hợp cụ thể?",
-  "answer": "Ưu tiên theo thứ tự: người có công với cách mạng → thân nhân liệt sĩ → người khuyết tật → người được bố trí tái định cư theo hình thức mua, thuê mua nhà ở xã hội → người có từ 02 con đẻ trở lên → nữ giới.  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 11306.443199981004,
+  "answer": "Ưu tiên tham gia bảo hiểm xã hội được xác định theo thứ tự: người có công với cách mạng → thân nhân liệt sĩ → người khuyết tật → người được bố trí tái định cư theo hình thức mua, thuê mua nhà ở xã hội → người có từ 02 con đẻ trở lên → nữ giới.  \n\nNguồn: 113/2025/QH15.",
+  "latency_ms": 834.0686000010464,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:2:3:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Trong một số trường hợp cụ thể, Luật Bảo hiểm xã hội ưu tiên tham gia theo thứ tự: người có công với cách mạng, thân nhân liệt sĩ, người khuyết tật, người được bố trí tái định cư theo hình thức mua, thuê mua nhà ở xã hội, người có từ 02 con đẻ trở lên, nữ giới.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.3.h:12:0"
+        ],
+        "rationale": "Đoạn trích 113/2025/QH15:113/2025/QH15:provision:29.3.h:12:0 liệt kê chính xác các nhóm đối tượng và cụm từ 'theo thứ tự ưu tiên trước đối với' khớp với nội dung câu hỏi và câu trả lời.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

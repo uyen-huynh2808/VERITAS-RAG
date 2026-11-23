@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một gia đình có từ 02 con đẻ trở lên cần xác định đồng thời chính sách nhà ở và chính sách dân số; cần truy xuất những sửa đổi nào trong Điều 29 của Luật Dân số để thấy mối liên hệ?",
-  "answer": "Điều 29 của Luật Dân số (113/2025/QH15) quy định các sửa đổi, bổ sung liên quan đến chính sách dân số; để xác định mối liên hệ với chính sách nhà ở cho gia đình có từ 02 con đẻ trở lên, cần tra cứu các sửa đổi được nêu trong Điều 29 của Luật Dân số.\n\nNguồn: 113/2025/QH15.",
-  "latency_ms": 1179.4728999957442,
+  "answer": "Điều 29 của Luật Dân số (113/2025/QH15) quy định “Sửa đổi, bổ sung một số điều của các luật có liên quan đến công tác dân số”, trong đó bao gồm các sửa đổi liên quan đến chính sách nhà ở và các biện pháp dân số cho các gia đình có từ 02 con đẻ trở lên.  \n\nNguồn: 113/2025/QH15.",
+  "latency_ms": 917.9915999993682,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:article:7:3:0",
@@ -74,5 +74,32 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.3333333333333333,
+    "claims": [
+      {
+        "claim": "Điều 29 của Luật Dân số (113/2025/QH15) quy định về việc sửa đổi, bổ sung một số điều của các luật có liên quan đến công tác dân số.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:article:29:11:0"
+        ],
+        "rationale": "Passage 113/2025/QH15:113/2025/QH15:article:29:11:0 explicitly states the title/content of Article 29 as 'Sửa đổi, bổ sung một số điều của các luật có liên quan đến công tác dân số'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Điều 29 bao gồm các sửa đổi liên quan đến chính sách nhà ở.",
+        "evidence_chunk_ids": [],
+        "rationale": "The retrieved passages only provide the general title of Article 29 and do not contain specific details about amendments to housing policies.",
+        "verdict": "insufficient"
+      },
+      {
+        "claim": "Điều 29 bao gồm các sửa đổi liên quan đến các biện pháp dân số cho các gia đình có từ 02 con đẻ trở lên.",
+        "evidence_chunk_ids": [],
+        "rationale": "The retrieved passages do not mention specific provisions regarding families with two or more children within the context of Article 29's amendments.",
+        "verdict": "insufficient"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2026, cơ sở giáo dục nghề nghiệpđã được tuyển sinh khóa học trước ngày này có thể tiếp tục tổ chức đào tạo và cấp văn bằng, chứng chỉ theo luật cũ đến khi nào?",
-  "answer": "Cơ sở giáo dục nghề nghiệp được phép tiếp tục tổ chức đào tạo và cấp văn bằng, chứng chỉ cho các khóa đã tuyển sinh trước ngày 01/01/2026 cho đến khi khóa học đó kết thúc.  \nNguồn: 124/2025/QH15.article:45.45.3.",
-  "latency_ms": 7088.654199964367,
+  "answer": "Cơ sở giáo dục nghề nghiệp được phép tiếp tục tổ chức đào tạo và cấp văn bằng, chứng chỉ cho các khóa đã tuyển sinh trước ngày 01/01/2026 cho đến khi kết thúc khóa học đó.  \nNguồn: 124/2025/QH15.",
+  "latency_ms": 1302.7418999990914,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.3:19:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Các khóa đào tạo đã được tuyển sinh trước ngày 01/01/2026 được phép tiếp tục tổ chức đào tạo và cấp văn bằng, chứng chỉ theo Luật Giáo dục nghề nghiệp số 74/2014/QH13 cho đến khi kết thúc khóa học.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:45.3:19:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Các khóa đào tạo đã được tuyển sinh theo quy định trước ngày 01 tháng 01 năm 2026 thì cơ sở hoạt động giáo dục nghề nghiệp được tiếp tục tổ chức đào tạo, cấp văn bằng, chứng chỉ theo quy định của Luật Giáo dục nghề nghiệp số 74/2014/QH13 cho đến khi kết thúc khóa học.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

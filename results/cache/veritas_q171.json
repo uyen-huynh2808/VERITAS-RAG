@@ -1,16 +1,16 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Bộ luật Lao động 45/2019/QH14 sửa đổi Điều 32 của Bộ luật Tố tụng dân sự 92/2015/QH13 theo hướng bổ sung những trường hợp tranh chấp lao động nào không cần hòa giải trước?",
-  "answer": "Các trường hợp tranh chấp lao động không bắt buộc phải qua thủ tục hòa giải trước khi đưa ra Hội đồng trọng tài lao động hoặc Tòa án giải quyết bao gồm:\n\n- Xử lý kỷ luật lao động dạng sa thải hoặc trường hợp người lao động đơn phương chấm dứt hợp đồng lao động;  \n- Bồi thường thiệt hại, trợ cấp khi chấm dứt hợp đồng lao động;  \n- Tranh chấp giữa người giúp việc gia đình và người sử dụng lao động;  \n- Các tranh chấp liên quan đến bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp, bảo hiểm tai nạn lao động, bệnh nghề nghiệp theo quy định của pháp luật tương ứng;  \n- Bồi thường thiệt hại giữa người lao động với doanh nghiệp, tổ chức đưa người lao động đi làm việc ở nước ngoài theo hợp đồng;  \n- Tranh chấp giữa người lao động thuê lại và người sử dụng lao động thuê lại.  \n\nNguồn: 45/2019/QH14.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 20560.047600010876,
+  "answer": "Các trường hợp tranh chấp lao động không bắt buộc phải qua thủ tục hòa giải là:\n- Tranh chấp về xử lý kỷ luật lao động theo hình thức sa thải hoặc về trường hợp bị đơn phương chấm dứt hợp đồng lao động;\n- Tranh chấp về bồi thường thiệt hại, trợ cấp khi chấm dứt hợp đồng lao động.\n\nNguồn: 45/2019/QH14.",
+  "latency_ms": 1186.1332999978913,
   "retrieved_chunks": [
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:219:67:0",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:219:67:1",
       "article_id": "45/2019/QH14:article:219",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Điều kiện về tuổi hưởng lương hưu đối với một số trường hợp đặc biệt theo quy định của Chính phủ.'; Sửa đổi, bổ sung Điều 55 như sau: 'Điều 55. Điều kiện hưởng lương hưu khi suy giảm khả năng lao động Người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật này khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên được hưởng lương hưu với mức thấp hơn so với người đủ điều kiện hưởng lương hưu quy định tại các điểm a, b và c khoản 1 Điều 54 của Luật này nếu thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động khi bị suy giảm khả năng lao động từ 61% đến dưới 81%; Có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động khi bị suy giảm khả năng lao động từ 81% trở lên; Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành và bị suy giảm khả năng lao động từ 61% trở lên. Người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật này khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61% trở lên được hưởng lương hưu với mức thấp hơn so với người đủ điều kiện hưởng lương hưu quy định tại điểm a và điểm b khoản 2 Điều 54 của Luật này khi thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động; Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành.'; Sửa đổi, bổ sung khoản 1 Điều 73 như sau: ' 1. Người lao động hưởng lương hưu khi có đủ các điều kiện sau đây: Đủ tuổi nghỉ hưu theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động; Đủ 20 năm đóng bảo hiểm xã hội trở lên.'. Sửa đổi, bổ sung Điều 32 của Bộ luật Tố tụng dân sự số 92/2015/QH13 như sau: Sửa đổi, bổ sung tên điều, khoản 1; bổ sung các khoản 1a, 1b và 1c vào sau khoản 1 như sau: ' Điều 32. Những tranh chấp về lao động và tranh chấp liên quan đến lao động thuộc thẩm quyền giải quyết của Tòa án Tranh chấp lao động cá nhân giữa người lao động với",
+      "text": "dân sự số 92/2015/QH13 như sau: Sửa đổi, bổ sung tên điều, khoản 1; bổ sung các khoản 1a, 1b và 1c vào sau khoản 1 như sau: ' Điều 32. Những tranh chấp về lao động và tranh chấp liên quan đến lao động thuộc thẩm quyền giải quyết của Tòa án Tranh chấp lao động cá nhân giữa người lao động với người sử dụng lao động phải thông qua thủ tục hòa giải của hòa giải viên lao động mà hòa giải thành nhưng các bên không thực hiện hoặc thực hiện không đúng, hòa giải không thành hoặc hết thời hạn hòa giải theo quy định của pháp luật về lao động mà hòa giải viên lao động không tiến hành hòa giải, trừ các tranh chấp lao động sau đây không bắt buộc phải qua thủ tục hòa giải: Về xử lý kỷ luật lao động theo hình thức sa thải hoặc về trường hợp bị đơn phương chấm dứt hợp đồng lao động; Về bồi thường thiệt hại, trợ cấp khi chấm dứt hợp đồng lao động;",
       "global_page": 67,
-      "score": 166.79531864289703,
+      "score": 0.016393541711501397,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:219",
@@ -18,76 +18,107 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:34:11:0",
-      "article_id": "45/2019/QH14:article:34",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:32:11:0",
+      "article_id": "45/2019/QH14:article:32",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Các trường hợp chấm dứt hợp đồng lao động Hết hạn hợp đồng lao động, trừ trường hợp quy định tại khoản 4 Điều 177 của Bộ luật này. Đã hoàn thành công việc theo hợp đồng lao động. Hai bên thỏa thuận chấm dứt hợp đồng lao động. Người lao động bị kết án phạt tù nhưng không được hưởng án treo hoặc không thuộc trường hợp được trả tự do theo quy định tại khoản 5 Điều 328 của Bộ luật Tố tụng hình sự, tử hình hoặc bị cấm làm công việc ghi trong hợp đồng lao động theo bản án, quyết định của Tòa án đã có hiệu lực pháp luật. Người lao động là người nước ngoài làm việc tại Việt Nam bị trục xuất theo bản án, quyết định của Tòa án đã có hiệu lực pháp luật, quyết định của cơ quan nhà nước có thẩm quyền. Người lao động chết; bị Tòa án tuyên bố mất năng lực hành vi dân sự, mất tích hoặc đã chết. Người sử dụng lao động là cá nhân chết; bị Tòa án tuyên bố mất năng lực hành vi dân sự, mất tích hoặc đã chết. Người sử dụng lao động không phải là cá nhân chấm dứt hoạt động hoặc bị cơ quan chuyên môn về đăng ký kinh doanh thuộc Ủy ban nhân dân cấp tỉnh ra thông báo không có người đại diện theo pháp luật, người được ủy quyền thực hiện quyền và nghĩa vụ của người đại diện theo pháp luật. Người lao động bị xử lý kỷ luật sa thải. Người lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 35 của Bộ luật này. Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 36 của Bộ luật này. Người sử dụng lao động cho người lao động thôi việc theo quy định tại Điều 42 và Điều 43 của Bộ luật này.",
+      "text": "Người lao động làm việc không trọn thời gian là người lao động có thời gian làm việc ngắn hơn so với thời gian làm việc bình thường theo ngày hoặc theo tuần hoặc theo tháng được quy định trong pháp luật về lao động, thỏa ước lao động tập thể hoặc nội quy lao động. Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động. Người lao động làm việc không trọn thời gian được hưởng lương; bình đẳng trong thực hiện quyền và nghĩa vụ với người lao động làm việc trọn thời gian; bình đẳng về cơ hội, không bị phân biệt đối xử, bảo đảm an toàn, vệ sinh lao động.",
       "global_page": 11,
-      "score": 60.0114335892396,
+      "score": 0.015873094974308444,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:34",
-      "provision_path": "34",
+      "provision_id": "45/2019/QH14:article:32",
+      "provision_path": "32",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
-      "article_id": "45/2019/QH14:article:220",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:33:11:0",
+      "article_id": "45/2019/QH14:article:33",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Hiệu lực thi hành Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021. Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật này có hiệu lực. Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã giao kết có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật này được tiếp tục thực hiện, trừ trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật này. Chế độ lao động đối với cán bộ, công chức, viên chức, người thuộc lực lượng Quân đội nhân dân, Công an nhân dân, tổ chức xã hội, xã viên hợp tác xã, người làm việc không có quan hệ lao động do các văn bản pháp luật khác quy định nhưng tùy từng đối tượng mà được áp dụng một số quy định trong Bộ luật này. Bộ luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 8 thông qua ngày 20 tháng 11 năm 2019./. CHỦ TỊCH QUỐC HỘI Nguyễn Thị Kim Ngân",
-      "global_page": 68,
-      "score": 58.28957125900094,
+      "text": "Sửa đổi, bổ sung hợp đồng lao động Trong quá trình thực hiện hợp đồng lao động, nếu bên nào có yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động thì phải báo cho bên kia biết trước ít nhất 03 ngày làm việc về nội dung cần sửa đổi, bổ sung. Trường hợp hai bên thỏa thuận được thì việc sửa đổi, bổ sung nội dung hợp đồng lao động được tiến hành bằng việc ký kết phụ lục hợp đồng lao động hoặc giao kết hợp đồng lao động mới. Trường hợp hai bên không thỏa thuận được việc sửa đổi, bổ sung nội dung hợp đồng lao động thì tiếp tục thực hiện hợp đồng lao động đã giao kết. Mục 3. CHẤM DỨT HỢP ĐỒNG LAO ĐỘNG",
+      "global_page": 11,
+      "score": 0.015625074345558872,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:220",
-      "provision_path": "220",
+      "provision_id": "45/2019/QH14:article:33",
+      "provision_path": "33",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:188:57:0",
-      "article_id": "45/2019/QH14:article:188",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:199:61:0",
+      "article_id": "45/2019/QH14:article:199",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Trình tự, thủ tục hòa giải tranh chấp lao động cá nhân của hòa giải viên lao động Tranh chấp lao động cá nhân phải được giải quyết thông qua thủ tục hòa giải của hòa giải viên lao động trước khi yêu cầu Hội đồng trọng tài lao động hoặc Tòa án giải quyết, trừ các tranh chấp lao động sau đây không bắt buộc phải qua thủ tục hòa giải: Về xử lý kỷ luật lao động theo hình thức sa thải hoặc về trường hợp bị đơn phương chấm dứt hợp đồng lao động; Về bồi thường thiệt hại, trợ cấp khi chấm dứt hợp đồng lao động; Giữa người giúp việc gia đình với người sử dụng lao động; Về bảo hiểm xã hội theo quy định của pháp luật về bảo hiểm xã hội, về bảo hiểm y tế theo quy định của pháp luật về bảo hiểm y tế, về bảo hiểm thất nghiệp theo quy định của pháp luật về việc làm, về bảo hiểm tai nạn lao động, bệnh nghề nghiệp theo quy định của pháp luật về an toàn, vệ sinh lao động; đ) Về bồi thường thiệt hại giữa người lao động với doanh nghiệp, tổ chức đưa người lao động đi làm việc ở nước ngoài theo hợp đồng; Giữa người lao động thuê lại với người sử dụng lao động thuê lại. Trong thời hạn 05 ngày làm việc kể từ ngày hòa giải viên lao động nhận được yêu cầu từ bên yêu cầu giải quyết tranh chấp hoặc từ cơ quan quy định tại khoản 3 Điều 181 của Bộ luật này, hòa giải viên lao động phải kết thúc việc hòa giải. Tại phiên họp hòa giải phải có mặt hai bên tranh chấp. Các bên tranh chấp có thể ủy quyền cho người khác tham gia phiên họp hòa giải. Hòa giải viên lao động có trách nhiệm hướng dẫn, hỗ trợ các bên thương lượng để giải quyết tranh chấp. Trường hợp các bên thỏa thuận được, hòa giải viên lao động lập biên bản hòa giải thành. Biên bản hòa giải thành phải có chữ ký của các bên tranh chấp và hòa giải viên lao động. Trường hợp các bên không thỏa thuận được, hòa giải viên lao động đưa ra phương án hòa giải để các bên xem xét. Trường hợp các bên chấp nhận phương án hòa giải thì hòa giải viên lao động lập biên bản hòa giải thành. Biên bản hòa giải thành phải có chữ ký của các bên tranh chấp và hòa giải viên lao động. Trường hợp phương án hòa giải không được chấp nhận hoặc có bên tranh chấp đã được triệu tập hợp lệ đến lần thứ hai mà vẫn vắng mặt không có lý do chính đáng thì hòa giải viên lao động lập biên bản hòa giải không thành. Biên bản hòa giải không thành phải có chữ ký của bên tranh chấp có mặt và hòa giải viên lao động. Bản",
-      "global_page": 57,
-      "score": 53.85986405794456,
+      "text": "Trường hợp người lao động có quyền đình công Tổ chức đại diện người lao động là bên tranh chấp lao động tập thể về lợi ích có quyền tiến hành thủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công trong trường hợp sau đây: Hòa giải không thành hoặc hết thời hạn hòa giải quy định tại khoản 2 Điều 188 của Bộ luật này mà hòa giải viên lao động không tiến hành hòa giải; Ban trọng tài lao động không được thành lập hoặc thành lập nhưng không ra quyết định giải quyết tranh chấp hoặc người sử dụng lao động là bên tranh chấp không thực hiện quyết định giải quyết tranh chấp của Ban trọng tài lao động.",
+      "global_page": 61,
+      "score": 0.015384688225432958,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:188",
-      "provision_path": "188",
+      "provision_id": "45/2019/QH14:article:199",
+      "provision_path": "199",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:192:59:0",
-      "article_id": "45/2019/QH14:article:192",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:196:60:0",
+      "article_id": "45/2019/QH14:article:196",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Trình tự, thủ tục giải quyết tranh chấp lao động tập thể về quyền Trình tự, thủ tục hòa giải tranh chấp lao động tập thể về quyền được thực hiện theo quy định tại các khoản 2, 3, 4, 5 và 6 Điều 188 của Bộ luật này. Đối với tranh chấp quy định tại điểm b và điểm c khoản 2 Điều 179 của Bộ luật này mà xác định có hành vi vi phạm pháp luật thì hòa giải viên lao động lập biên bản và chuyển hồ sơ, tài liệu đến cơ quan có thẩm quyền xem xét, xử lý theo quy định của pháp luật. Trong trường hợp hòa giải không thành hoặc hết thời hạn hòa giải quy định tại khoản 2 Điều 188 của Bộ luật này mà hòa giải viên lao động không tiến hành hòa giải thì các bên tranh chấp có quyền lựa chọn một trong các phương thức sau để giải quyết tranh chấp: Yêu cầu Hội đồng trọng tài lao động giải quyết theo quy định tại Điều 193 của Bộ luật này; Yêu cầu Tòa án giải quyết.",
-      "global_page": 59,
-      "score": 48.22211876949782,
+      "text": "Trình tự, thủ tục giải quyết tranh chấp lao động tập thể về lợi ích Trình tự, thủ tục hòa giải tranh chấp lao động tập thể về lợi ích được thực hiện theo quy định tại các khoản 2, 3, 4 và 5 Điều 188 của Bộ luật này. Trường hợp hòa giải thành, biên bản hòa giải thành phải bao gồm đầy đủ nội dung các bên đã đạt được thỏa thuận, có chữ ký của các bên tranh chấp và hòa giải viên lao động. Biên bản hòa giải thành có giá trị pháp lý như thỏa ước lao động tập thể của doanh nghiệp. Trường hợp hòa giải không thành hoặc hết thời hạn hòa giải quy định tại khoản 2 Điều 188 của Bộ luật này mà hòa giải viên lao động không tiến hành hòa giải hoặc một trong các bên không thực hiện thỏa thuận trong biên bản hòa giải thành thì các bên tranh chấp có quyền lựa chọn một trong các phương thức sau để giải quyết tranh chấp: Yêu cầu Hội đồng trọng tài lao động giải quyết theo quy định tại Điều 197 của Bộ luật này; Tổ chức đại diện người lao động có quyền tiến hành thủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công.",
+      "global_page": 60,
+      "score": 0.01510635958142905,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:192",
-      "provision_path": "192",
+      "provision_id": "45/2019/QH14:article:196",
+      "provision_path": "196",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 sửa đổi Điều 32 của Bộ luật Tố tụng dân sự 92/2015/QH13.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:1"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:1 explicitly states 'dân sự số 92/2015/QH13 như sau: Sửa đổi, bổ sung tên điều... Điều 32', confirming the amendment of Article 32 of the Civil Procedure Code 92/2015/QH13 by the Labor Code 45/2019/QH14.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Tranh chấp về xử lý kỷ luật lao động theo hình thức sa thải hoặc về trường hợp bị đơn phương chấm dứt hợp đồng lao động không bắt buộc phải qua thủ tục hòa giải.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:1"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:1 lists 'Về xử lý kỷ luật lao động theo hình thức sa thải hoặc về trường hợp bị đơn phương chấm dứt hợp đồng lao động' as exceptions that do not require mandatory mediation ('không bắt buộc phải qua thủ tục hòa giải').",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Tranh chấp về bồi thường thiệt hại, trợ cấp khi chấm dứt hợp đồng lao động không bắt buộc phải qua thủ tục hòa giải.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:1"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:1 lists 'Về bồi thường thiệt hại, trợ cấp khi chấm dứt hợp đồng lao động' as another exception that does not require mandatory mediation.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

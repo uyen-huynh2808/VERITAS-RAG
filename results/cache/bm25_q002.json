@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Những đối tượng nào được liệt kê là đối tượng áp dụng của Bộ luật Lao động?",
-  "answer": "Không đủ thông tin trong tài liệu.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 914.3510999856517,
+  "answer": "Không đủ thông tin trong tài liệu.  \nNguồn: 124/2025/QH15",
+  "latency_ms": 4259.005600004457,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:article:2:1:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "Đối tượng áp dụng",
       "global_page": 1,
-      "score": 21.4380120402265,
+      "score": 21.43770264950491,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:article:2",
@@ -24,7 +24,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Đối tượng tham gia bảo hiểm hưu trí bổ sung Đối tượng tham gia bảo hiểm hưu trí bổ sung là người sử dụng lao động và người lao động.",
       "global_page": 56,
-      "score": 21.41507727737153,
+      "score": 21.41372816687214,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:124",
@@ -38,7 +38,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Đối tượng áp dụng Luật này áp dụng đối với cơ quan, tổ chức, cá nhân trong nước và ngoài nước tham gia hoặc có liên quan đến công nghiệp công nghệ số tại Việt Nam.",
       "global_page": 1,
-      "score": 21.183299440126248,
+      "score": 21.181578111880693,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:2",
@@ -52,7 +52,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Hưởng bảo hiểm xã hội một lần Đối tượng quy định tại khoản 1 Điều 2 của Luật này đã chấm dứt tham gia bảo hiểm xã hội mà có đề nghị thì được hưởng bảo hiểm xã hội một lần nếu thuộc một trong các trường hợp sau đây: Đủ tuổi hưởng lương hưu mà chưa đủ 15 năm đóng bảo hiểm xã hội. Trường hợp người lao động không hưởng bảo hiểm xã hội một lần thì có thể lựa chọn hưởng trợ cấp hằng tháng theo quy định tại Điều 23 của Luật này; Ra nước ngoài để định cư; Người đang mắc một trong những bệnh ung thư, bại liệt, xơ gan mất bù, lao nặng, AIDS; Người có mức suy giảm khả năng lao động từ 81% trở lên; người khuyết tật đặc biệt nặng; đ) Người lao động có thời gian đóng bảo hiểm xã hội trước ngày Luật này có hiệu lực thi hành, sau 12 tháng không thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc mà cũng không tham gia bảo hiểm xã hội tự nguyện và có thời gian đóng bảo hiểm xã hội chưa đủ 20 năm; Trường hợp quy định tại các điểm d, đ và e khoản 1 Điều 2 của Luật này khi phục viên, xuất ngũ, thôi việc không thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc mà cũng không tham gia bảo hiểm xã hội tự nguyện và không đủ điều kiện để hưởng lương hưu. Đối tượng quy định tại khoản 2 Điều 2 của Luật này đã chấm dứt tham gia bảo hiểm xã hội mà có đề nghị thì được hưởng bảo hiểm xã hội một lần nếu thuộc một trong các trường hợp sau đây: Đủ tuổi hưởng lương hưu mà chưa đủ 15 năm đóng bảo hiểm xã hội; Người đang mắc một trong những bệnh ung thư, bại liệt, xơ gan mất bù, lao nặng, AIDS; Người có mức suy giảm khả năng lao động từ 81% trở lên; người khuyết tật đặc biệt nặng; Người lao động đủ điều kiện hưởng lương hưu theo quy định nhưng không tiếp tục cư trú tại Việt Nam; đ) Người lao động khi chấm dứt hợp đồng lao động hoặc giấy phép lao động, chứng chỉ hành nghề, giấy phép hành nghề hết hiệu lực mà không được gia hạn.",
       "global_page": 36,
-      "score": 20.294757185421126,
+      "score": 20.28982171959263,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:70",
@@ -66,7 +66,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Thời điểm hưởng lương hưu Thời điểm hưởng lương hưu đối với đối tượng quy định tại các điểm a, b, c, d, đ, e, i, k và l khoản 1 và khoản 2 Điều 2 của Luật này đang tham gia bảo hiểm xã hội bắt buộc là thời điểm đủ điều kiện hưởng lương hưu theo quy định và được ghi trong văn bản của người sử dụng lao động xác định việc chấm dứt hợp đồng lao động hoặc xác định việc chấm dứt làm việc. Thời điểm hưởng lương hưu đối với đối tượng quy định tại các điểm g, h, m và n khoản 1 Điều 2 của Luật này và người đang bảo lưu thời gian đóng bảo hiểm xã hội là thời điểm đủ điều kiện hưởng lương hưu theo quy định và được ghi trong văn bản đề nghị của người lao động. Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết Điều này; quy định thời điểm hưởng lương hưu đối với trường hợp quy định tại khoản 7 Điều 33 của Luật này; quy định về việc tính, việc xác định điều kiện đối với từng trường hợp để giải quyết chế độ hưu trí.",
       "global_page": 36,
-      "score": 19.71913881028158,
+      "score": 19.715372677514697,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:69",
@@ -74,5 +74,11 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.0,
+    "claims": [],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Theo Luật Bảo hiểm xã hội, quỹ bảo hiểm xã hội có những nguồn hình thành chủ yếu nào?",
-  "answer": "Quỹ bảo hiểm xã hội hình thành từ các nguồn chính:  \n- Đóng góp của người sử dụng lao động theo quy định;  \n- Đóng góp của người lao động theo quy định;  \n- Tiền sinh lời từ hoạt động đầu tư của quỹ;  \n- Ngân sách nhà nước;  \n- Các nguồn thu hợp pháp khác.  \n\nNguồn: 41/2024/QH15.",
-  "latency_ms": 7217.91360003408,
+  "answer": "Quỹ bảo hiểm xã hội hình thành chủ yếu từ:\n\n- Đóng góp của người sử dụng lao động theo quy định;  \n- Đóng góp của người lao động theo quy định;  \n- Tiền sinh lời từ hoạt động đầu tư của quỹ;  \n- Ngân sách nhà nước;  \n- Các nguồn thu hợp pháp khác.  \n\nNguồn: 41/2024/QH15.",
+  "latency_ms": 1012.4008999991929,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:117:53:0",
@@ -74,5 +74,52 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Quỹ bảo hiểm xã hội hình thành từ đóng góp của người sử dụng lao động theo quy định.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:117:53:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'Người sử dụng lao động đóng theo quy định' là một trong các nguồn hình thành quỹ bảo hiểm xã hội.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quỹ bảo hiểm xã hội hình thành từ đóng góp của người lao động theo quy định.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:117:53:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'Người lao động đóng theo quy định' là một trong các nguồn hình thành quỹ bảo hiểm xã hội.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quỹ bảo hiểm xã hội hình thành từ tiền sinh lời của hoạt động đầu tư quỹ.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:117:53:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'Tiền sinh lời của hoạt động đầu tư quỹ' là một trong các nguồn hình thành quỹ bảo hiểm xã hội.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quỹ bảo hiểm xã hội hình thành từ ngân sách nhà nước.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:117:53:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'Ngân sách nhà nước' là một trong các nguồn hình thành quỹ bảo hiểm xã hội.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quỹ bảo hiểm xã hội hình thành từ các nguồn thu hợp pháp khác.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:117:53:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'Các nguồn thu hợp pháp khác' là một trong các nguồn hình thành quỹ bảo hiểm xã hội.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

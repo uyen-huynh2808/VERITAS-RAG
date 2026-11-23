@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Trong trường hợp mẹ chết sau khi sinh con, người cha hoặc người trực tiếp nuôi dưỡng có thể được nghỉ hưởng chế độ thai sản theo nguyên tắc nào?",
-  "answer": "Cha hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con trong thời gian còn lại của người mẹ, tính đến khi con đủ 06 tháng tuổi.  \nNguồn: 41/2024/QH15:article:53.",
-  "latency_ms": 15397.740500047803,
+  "answer": "Cha hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con trong thời gian còn lại của người mẹ theo quy định tại khoản 1 Điều này.  \nNguồn: 41/2024/QH15. Nguồn: 41/2024/QH15.",
+  "latency_ms": 1819.0495999879204,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:53:28:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "lần cuối cùng phải trong khoảng thời gian 60 ngày đầu kể từ ngày vợ sinh con và tổng thời gian nghỉ việc hưởng chế độ thai sản không quá thời gian quy định tại khoản 2 Điều này. Trường hợp lao động nữ mang thai đôi trở lên mà khi sinh nếu có thai chết trong tử cung, thai chết trong khi chuyển dạ thì thời gian nghỉ việc hưởng chế độ thai sản và trợ cấp một lần khi sinh con được tính theo số thai bao gồm cả con sống, con chết và thai chết. Trường hợp chỉ có mẹ hoặc cả cha và mẹ đều tham gia bảo hiểm xã hội bắt buộc mà mẹ chết sau khi sinh con thì cha hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con đối với thời gian còn lại của người mẹ theo quy định tại khoản 1 Điều này. Trường hợp mẹ tham gia bảo hiểm xã hội bắt buộc nhưng không đủ điều kiện quy định tại khoản 2 hoặc khoản 3 hoặc khoản 5 Điều 50 của Luật này mà chết thì cha hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản cho đến khi con đủ 06 tháng tuổi. Trường hợp cha hoặc người trực tiếp nuôi dưỡng không nghỉ việc theo quy định tại khoản 5 Điều này thì ngoài tiền lương còn được hưởng trợ cấp thai sản đối với thời gian còn lại của người mẹ kể từ ngày liền kề sau ngày người mẹ chết theo quy định tại khoản 1 Điều này. Trường hợp chỉ có cha tham gia bảo hiểm xã hội bắt buộc mà mẹ chết sau khi sinh con hoặc gặp rủi ro sau khi sinh mà không đủ sức khỏe để chăm sóc con theo xác nhận của cơ sở khám bệnh, chữa bệnh thì cha được nghỉ việc hưởng chế độ thai sản cho đến khi con đủ 06 tháng tuổi. Đối với trường hợp lao động nữ sinh con, người lao động nhận nuôi con nuôi dưới 06 tháng tuổi, lao động nữ mang thai hộ khi sinh con, lao động nữ nhờ mang thai hộ thì thời gian nghỉ việc hưởng chế độ thai sản được tính là thời gian đóng bảo hiểm xã hội bắt buộc, người lao động và người sử dụng lao động không phải đóng bảo hiểm xã hội. Đối với các trường hợp khác mà có thời gian nghỉ việc hưởng chế độ thai sản từ 14 ngày làm việc trở lên trong tháng thì thời gian này được tính là thời gian đóng bảo hiểm xã hội bắt buộc, người lao động và người sử dụng lao động không phải đóng bảo hiểm xã hội. Thời gian nghỉ việc hưởng chế độ thai sản quy định tại các khoản 1, 4, 5, 6 và 7 Điều này tính cả ngày nghỉ lễ, tết, ngày nghỉ hằng tuần.",
       "global_page": 28,
-      "score": 71.08401463535768,
+      "score": 71.07028279104837,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:53",
@@ -24,7 +24,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Đối tượng và điều kiện hưởng trợ cấp thai sản Đối tượng có thời gian đóng bảo hiểm xã hội tự nguyện hoặc vừa có thời gian đóng bảo hiểm xã hội bắt buộc vừa có thời gian đóng bảo hiểm xã hội tự nguyện từ đủ 06 tháng trở lên trong thời gian 12 tháng trước khi sinh con được hưởng trợ cấp thai sản khi thuộc một trong các trường hợp sau đây: Lao động nữ sinh con; Lao động nam có vợ sinh con. Trường hợp chỉ có mẹ tham gia bảo hiểm xã hội mà mẹ chết sau khi sinh con thì cha hoặc người trực tiếp nuôi dưỡng được hưởng trợ cấp thai sản. Trường hợp cả cha và mẹ cùng tham gia bảo hiểm xã hội đủ điều kiện hưởng trợ cấp thai sản quy định tại khoản 1 Điều này thì chỉ cha hoặc mẹ được hưởng trợ cấp thai sản. Trường hợp người quy định tại khoản 1 Điều này vừa có đủ điều kiện hưởng trợ cấp thai sản trong bảo hiểm xã hội tự nguyện và vừa có đủ điều kiện hưởng chế độ thai sản trong bảo hiểm xã hội bắt buộc thì chỉ được hưởng chế độ thai sản trong bảo hiểm xã hội bắt buộc. Trường hợp mẹ đủ điều kiện hưởng chế độ thai sản trong bảo hiểm xã hội bắt buộc, cha đủ điều kiện hưởng trợ cấp thai sản trong bảo hiểm xã hội tự nguyện thì mẹ được hưởng chế độ thai sản trong bảo hiểm xã hội bắt buộc và cha được hưởng trợ cấp thai sản trong bảo hiểm xã hội tự nguyện. Trường hợp cha đủ điều kiện hưởng chế độ thai sản trong bảo hiểm xã hội bắt buộc, mẹ đủ điều kiện hưởng trợ cấp thai sản trong bảo hiểm xã hội tự nguyện thì cha được hưởng chế độ thai sản trong bảo hiểm xã hội bắt buộc và mẹ được hưởng trợ cấp thai sản trong bảo hiểm xã hội tự nguyện.",
       "global_page": 46,
-      "score": 59.30420527489188,
+      "score": 59.293547332353874,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:94",
@@ -38,7 +38,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Nghỉ việc riêng, nghỉ không hưởng lương Người lao động được nghỉ việc riêng mà vẫn hưởng nguyên lương và phải thông báo với người sử dụng lao động trong trường hợp sau đây: Kết hôn: nghỉ 03 ngày; Con đẻ, con nuôi kết hôn: nghỉ 01 ngày; Cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi của vợ hoặc chồng; vợ hoặc chồng; con đẻ, con nuôi chết: nghỉ 03 ngày.",
       "global_page": 35,
-      "score": 55.78786675915861,
+      "score": 55.782111788364354,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:115",
@@ -52,7 +52,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Chế độ thai sản khi nhận nuôi con nuôi dưới 06 tháng tuổi Người lao động nhận nuôi con nuôi dưới 06 tháng tuổi thì được nghỉ việc hưởng chế độ thai sản kể từ ngày giao nhận con nuôi cho đến khi con đủ 06 tháng tuổi. Trường hợp cả cha và mẹ cùng tham gia bảo hiểm xã hội bắt buộc đủ điều kiện hưởng chế độ thai sản quy định tại khoản 2 Điều 50 của Luật này thì chỉ cha hoặc mẹ được nghỉ việc hưởng chế độ thai sản. Người lao động nhận nuôi con nuôi dưới 06 tháng tuổi không nghỉ việc thì chỉ được hưởng trợ cấp một lần theo quy định tại Điều 58 của Luật này.",
       "global_page": 29,
-      "score": 55.75414481524989,
+      "score": 55.7468164926169,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:56",
@@ -66,7 +66,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Chế độ thai sản của lao động nữ nhờ mang thai hộ Lao động nữ nhờ mang thai hộ đã đóng bảo hiểm xã hội bắt buộc từ đủ 06 tháng trở lên trong thời gian 12 tháng tính đến thời điểm nhận con thì được hưởng chế độ thai sản như sau: Được nghỉ việc hưởng chế độ thai sản từ thời điểm nhận con cho đến khi con đủ 06 tháng tuổi. Trường hợp sinh đôi trở lên thì được nghỉ thêm 01 tháng cho mỗi con tính từ con thứ hai trở đi. Trường hợp lao động nữ nhờ mang thai hộ không nghỉ việc thì ngoài tiền lương còn được hưởng trợ cấp thai sản theo quy định; Trường hợp lao động nữ nhờ mang thai hộ chết hoặc được cơ sở khám bệnh, chữa bệnh xác nhận không đủ sức khỏe để chăm sóc con khi con chưa đủ 06 tháng tuổi thì người chồng của lao động nữ nhờ mang thai hộ hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con đối với thời gian còn lại của lao động nữ nhờ mang thai hộ theo quy định tại khoản 1 Điều này. Trường hợp người chồng của lao động nữ nhờ mang thai hộ hoặc người trực tiếp nuôi dưỡng đang tham gia bảo hiểm xã hội bắt buộc mà không nghỉ việc thì ngoài tiền lương còn được hưởng trợ cấp thai sản đối với thời gian còn lại của lao động nữ nhờ mang thai hộ theo quy định tại khoản 1 Điều này.",
       "global_page": 29,
-      "score": 51.869443676855894,
+      "score": 51.85944766752404,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:55",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Trong trường hợp mẹ chết sau khi sinh con, người cha hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con trong thời gian còn lại của người mẹ.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:53:28:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn trực tiếp quy định: 'Trường hợp chỉ có mẹ hoặc cả cha và mẹ đều tham gia bảo hiểm xã hội bắt buộc mà mẹ chết sau khi sinh con thì cha hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con đối với thời gian còn lại của người mẹ theo quy định tại khoản 1 Điều này.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

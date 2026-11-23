@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một thỏa ước lao động tập thể được ký ngày 31/12/2020, ghi ngày hiệu lực là 02/01/2021; khi đánh giá quyền và nghĩa vụ tại 01/01/2021, cần ưu tiên mốc hiệu lực của thỏa ước hay mốc hiệu lực chung của Bộ luật Lao động?",
-  "answer": "Theo quy định, Bộ luật Lao động có hiệu lực thi hành từ ngày 01/01/2021 (Điều 220). Vì thỏa ước lao động tập thể chỉ có hiệu lực từ ngày 02/01/2021, nên tại ngày 01/01/2021 quyền và nghĩa vụ phải được xác định theo quy định của Bộ luật Lao động, chứ không áp dụng thỏa ước chưa có hiệu lực.  \n\nNguồn: 45/2019/QH14:article:220.",
-  "latency_ms": 9201.046000001952,
+  "answer": "Theo quy định, Bộ luật Lao động có hiệu lực thi hành từ ngày 01/01/2021 (Điều 220). Thỏa ước lao động tập thể chỉ có hiệu lực từ ngày 02/01/2021, vì vậy tại ngày 01/01/2021 nó chưa có hiệu lực. Do đó, khi đánh giá quyền và nghĩa vụ vào ngày 01/01/2021 phải áp dụng quy định của Bộ luật Lao động chứ không phải mốc hiệu lực của thỏa ước.  \n\nNguồn: 45/2019/QH14. Nguồn: 45/2019/QH14.",
+  "latency_ms": 843.2172999891918,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:78:26:0",
@@ -74,5 +74,40 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.5,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động có hiệu lực thi hành từ ngày 01/01/2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích dẫn trực tiếp quy định tại Điều 220: 'Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Thỏa ước lao động tập thể chỉ có hiệu lực từ ngày 02/01/2021.",
+        "evidence_chunk_ids": [],
+        "rationale": "Các đoạn trích dẫn chỉ nêu nguyên tắc chung về việc xác định ngày hiệu lực của thỏa ước (do các bên thỏa thuận hoặc từ ngày ký nếu không thỏa thuận), không chứa thông tin cụ thể về ngày 02/01/2021 cho thỏa ước trong câu hỏi.",
+        "verdict": "insufficient"
+      },
+      {
+        "claim": "Tại ngày 01/01/2021, thỏa ước lao động tập thể chưa có hiệu lực.",
+        "evidence_chunk_ids": [],
+        "rationale": "Tương tự, các đoạn trích dẫn không cung cấp dữ kiện cụ thể về ngày hiệu lực của thỏa ước trong trường hợp này để xác nhận nó chưa có hiệu lực vào ngày 01/01/2021.",
+        "verdict": "insufficient"
+      },
+      {
+        "claim": "Khi đánh giá quyền và nghĩa vụ vào ngày 01/01/2021 phải áp dụng quy định của Bộ luật Lao động chứ không phải mốc hiệu lực của thỏa ước.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Vì Bộ luật có hiệu lực từ 01/01/2021 và các thỏa ước cũ chỉ tiếp tục thực hiện nếu nội dung không trái hoặc có lợi hơn, nên tại thời điểm này, khung pháp lý áp dụng là Bộ luật Lao động mới. Tuy nhiên, kết luận cụ thể 'không phải mốc hiệu lực của thỏa ước' dựa trên giả định thỏa ước chưa hiệu lực (mà các đoạn trích không xác nhận), nhưng việc áp dụng Bộ luật là đúng theo Điều 220.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

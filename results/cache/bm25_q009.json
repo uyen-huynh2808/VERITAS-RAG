@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Điểm khác nhau giữa khái niệm “người làm việc không có quan hệ lao động” và “quan hệ lao động” trong Bộ luật Lao động là gì?",
-  "answer": "“Người làm việc không có quan hệ lao động” là người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động; còn “quan hệ lao động” là quan hệ xã hội phát sinh trong việc thuê mướn, sử dụng lao động, trả lương giữa người lao động, người sử dụng lao động, các tổ chức đại diện và cơ quan nhà nước có thẩm quyền.  \n\nNguồn: 45/2019/QH14:article:2.",
-  "latency_ms": 15128.068200021517,
+  "answer": "- “Người làm việc không có quan hệ lao động” là người thực hiện công việc nhưng không dựa trên hợp đồng thuê mướn, tức là không thuộc quan hệ lao động (được liệt kê trong đối tượng áp dụng).  \n- “Quan hệ lao động” là quan hệ xã hội phát sinh từ việc thuê mướn, sử dụng lao động, trả lương giữa người lao động, người sử dụng lao động và các tổ chức đại diện (định nghĩa quan hệ lao động).  \n\nNguồn: 45/2019/QH14:article:2; 45/2019/QH14:article:3.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 10741.38709998806,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:179:54:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Tranh chấp lao động Tranh chấp lao động là tranh chấp về quyền và nghĩa vụ, lợi ích phát sinh giữa các bên trong quá trình xác lập, thực hiện hoặc chấm dứt quan hệ lao động; tranh chấp giữa các tổ chức đại diện người lao động với nhau; tranh chấp phát sinh từ quan hệ có liên quan trực tiếp đến quan hệ lao động. Các loại tranh chấp lao động bao gồm: Tranh chấp lao động cá nhân giữa người lao động với người sử dụng lao động; giữa người lao động với doanh nghiệp, tổ chức đưa người lao động đi làm việc ở nước ngoài theo hợp đồng; giữa người lao động thuê lại với người sử dụng lao động thuê lại; Tranh chấp lao động tập thể về quyền hoặc về lợi ích giữa một hay nhiều tổ chức đại diện người lao động với người sử dụng lao động hoặc một hay nhiều tổ chức của người sử dụng lao động. Tranh chấp lao động tập thể về quyền là tranh chấp giữa một hay nhiều tổ chức đại diện người lao động với người sử dụng lao động hoặc một hay nhiều tổ chức của người sử dụng lao động phát sinh trong trường hợp sau đây: Có sự khác nhau trong việc hiểu và thực hiện quy định của thỏa ước lao động tập thể, nội quy lao động, quy chế và thỏa thuận hợp pháp khác; Có sự khác nhau trong việc hiểu và thực hiện quy định của pháp luật về lao động; Khi người sử dụng lao động có hành vi phân biệt đối xử đối với người lao động, thành viên ban lãnh đạo của tổ chức đại diện người lao động vì lý do thành lập, gia nhập, hoạt động trong tổ chức đại diện người lao động; can thiệp, thao túng tổ chức đại diện người lao động; vi phạm nghĩa vụ về thương lượng thiện chí. Tranh chấp lao động tập thể về lợi ích bao gồm: Tranh chấp lao động phát sinh trong quá trình thương lượng tập thể; Khi một bên từ chối thương lượng hoặc không tiến hành thương lượng trong thời hạn theo quy định của pháp luật.",
       "global_page": 54,
-      "score": 38.44001056698879,
+      "score": 38.43308528046801,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:179",
@@ -24,7 +24,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Tổ chức đại diện người sử dụng lao động là tổ chức được thành lập hợp pháp, đại diện và bảo vệ quyền, lợi ích hợp pháp của người sử dụng lao động trong quan hệ lao động. Quan hệ lao động là quan hệ xã hội phát sinh trong việc thuê mướn, sử dụng lao động, trả lương giữa người lao động, người sử dụng lao động, các tổ chức đại diện của các bên, cơ quan nhà nước có thẩm quyền. Quan hệ lao động bao gồm quan hệ lao động cá nhân và quan hệ lao động tập thể. Người làm việc không có quan hệ lao động là người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động. Cưỡng bức lao động là việc dùng vũ lực, đe dọa dùng vũ lực hoặc các thủ đoạn khác để ép buộc người lao động phải làm việc trái ý muốn của họ. Phân biệt đối xử trong lao động là hành vi phân biệt, loại trừ hoặc ưu tiên dựa trên chủng tộc, màu da, nguồn gốc quốc gia hoặc nguồn gốc xã hội, dân tộc, giới tính, độ tuổi, tình trạng thai sản, tình trạng hôn nhân, tôn giáo, tín ngưỡng, chính kiến, khuyết tật, trách nhiệm gia đình hoặc trên cơ sở tình trạng nhiễm HIV hoặc vì lý do thành lập, gia nhập và hoạt động công đoàn, tổ chức của người lao động tại doanh nghiệp có tác động làm ảnh hưởng đến bình đẳng về cơ hội việc làm hoặc nghề nghiệp. Việc phân biệt, loại trừ hoặc ưu tiên xuất phát từ yêu cầu đặc thù của công việc và các hành vi duy trì, bảo vệ việc làm cho người lao động dễ bị tổn thương thì không bị xem là phân biệt đối xử. Quấy rối tình dục tại nơi làm việc là hành vi có tính chất tình dục của bất kỳ người nào đối với người khác tại nơi làm việc mà không được người đó mong muốn hoặc chấp nhận. Nơi làm việc là bất kỳ nơi nào mà người lao động thực tế làm việc theo thỏa thuận hoặc phân công của người sử dụng lao động.",
       "global_page": 2,
-      "score": 37.78201815513728,
+      "score": 37.77623403437334,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:3",
@@ -38,7 +38,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Đối tượng áp dụng Người lao động, người học nghề, người tập nghề và người làm việc không có quan hệ lao động. Người sử dụng lao động. Người lao động nước ngoài làm việc tại Việt Nam. Cơ quan, tổ chức, cá nhân khác có liên quan trực tiếp đến quan hệ lao động.",
       "global_page": 1,
-      "score": 36.509049056896224,
+      "score": 36.506165165240475,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:2",
@@ -52,7 +52,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Thương lượng tập thể Thương lượng tập thể là việc đàm phán, thỏa thuận giữa một bên là một hoặc nhiều tổ chức đại diện người lao động với một bên là một hoặc nhiều người sử dụng lao động hoặc tổ chức đại diện người sử dụng lao động nhằm xác lập điều kiện lao động, quy định về mối quan hệ giữa các bên và xây dựng quan hệ lao động tiến bộ, hài hòa và ổn định.",
       "global_page": 22,
-      "score": 34.95085754546233,
+      "score": 34.94699911942326,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:65",
@@ -66,7 +66,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Xây dựng quan hệ lao động Quan hệ lao động được xác lập qua đối thoại, thương lượng, thỏa thuận theo nguyên tắc tự nguyện, thiện chí, bình đẳng, hợp tác, tôn trọng quyền và lợi ích hợp pháp của nhau. Người sử dụng lao động, tổ chức đại diện người sử dụng lao động và người lao động, tổ chức đại diện người lao động xây dựng quan hệ lao động tiến bộ, hài hòa và ổn định với sự hỗ trợ của cơ quan nhà nước có thẩm quyền. Công đoàn tham gia cùng với cơ quan nhà nước có thẩm quyền hỗ trợ xây dựng quan hệ lao động tiến bộ, hài hòa và ổn định; giám sát việc thi hành quy định của pháp luật về lao động; bảo vệ quyền và lợi ích hợp pháp, chính đáng của người lao động. Phòng Thương mại và Công nghiệp Việt Nam, Liên minh Hợp tác xã Việt Nam và các tổ chức đại diện của người sử dụng lao động khác được thành lập theo quy định của pháp luật có vai trò đại diện, bảo vệ quyền và lợi ích hợp pháp của người sử dụng lao động, tham gia xây dựng quan hệ lao động tiến bộ, hài hòa và ổn định.",
       "global_page": 4,
-      "score": 34.272648476631716,
+      "score": 34.26779910022892,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:7",
@@ -74,5 +74,44 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "“Người làm việc không có quan hệ lao động” là người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:3:2:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn định nghĩa chính xác: “Người làm việc không có quan hệ lao động là người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động.”",
+        "verdict": "supported"
+      },
+      {
+        "claim": "“Quan hệ lao động” là quan hệ xã hội phát sinh trong việc thuê mướn, sử dụng lao động, trả lương giữa người lao động, người sử dụng lao động, các tổ chức đại diện của các bên, cơ quan nhà nước có thẩm quyền.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:3:2:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: “Quan hệ lao động là quan hệ xã hội phát sinh trong việc thuê mướn, sử dụng lao động, trả lương giữa người lao động, người sử dụng lao động, các tổ chức đại diện của các bên, cơ quan nhà nước có thẩm quyền.”",
+        "verdict": "supported"
+      },
+      {
+        "claim": "“Người làm việc không có quan hệ lao động” được liệt kê trong đối tượng áp dụng của Bộ luật Lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:2:1:0"
+        ],
+        "rationale": "Điều 2 liệt kê đối tượng áp dụng bao gồm “người làm việc không có quan hệ lao động”.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "“Quan hệ lao động” bao gồm quan hệ lao động cá nhân và quan hệ lao động tập thể.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:3:2:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: “Quan hệ lao động bao gồm quan hệ lao động cá nhân và quan hệ lao động tập thể.”",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/01/2021, một thỏa ước lao động tập thể được ký trước đó nhưng ghi hiệu lực sau ngày 01/01/2021; để xác định quyền và nghĩa vụ tại ngày này, cần truy xuất đồng thời những quy định hiệu lực nào?",
-  "answer": "Cần áp dụng đồng thời:  \n\n1. Các quy định của Bộ luật Lao động có hiệu lực thi hành từ ngày 01/01/2021 (Điều 220).  \n2. Các quy định của thỏa ước lao động tập thể áp dụng kể từ ngày có hiệu lực của thỏa ước (Điều 78).  \n\nNguồn: 45/2019/QH14:article:220  \nNguồn: 45/2019/QH14:article:78.  \n\nNguồn: 45/2019/QH14.",
-  "latency_ms": 11255.060900002718,
+  "answer": "Cần áp dụng đồng thời:\n\n* Điều 220 của Bộ luật Lao động 45/2019/QH14, quy định Bộ luật này có hiệu lực thi hành từ ngày 01/01/2021.  \n* Điều 78 của Bộ luật Lao động 45/2019/QH14, quy định về ngày có hiệu lực của thỏa ước lao động tập thể (hiệu lực từ ngày ký kết nếu không thỏa thuận, và thỏa ước phải được tôn trọng sau khi có hiệu lực).\n\nNguồn: 45/2019/QH14:article:220  \nNguồn: 45/2019/QH14:article:78",
+  "latency_ms": 1101.4106000075117,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:79:27:0",
@@ -74,5 +74,44 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 có hiệu lực thi hành từ ngày 01/01/2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ: 'Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Ngày có hiệu lực của thỏa ước lao động tập thể do các bên thỏa thuận và được ghi trong thỏa ước.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ: 'Ngày có hiệu lực của thỏa ước lao động tập thể do các bên thỏa thuận và được ghi trong thỏa ước.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Trường hợp các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ: 'Trường hợp các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Thỏa ước lao động tập thể sau khi có hiệu lực phải được các bên tôn trọng thực hiện.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ: 'Thỏa ước lao động tập thể sau khi có hiệu lực phải được các bên tôn trọng thực hiện.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

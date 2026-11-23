@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Bộ luật Lao động 45/2019/QH14 sửa đổi những quy định của Luật Bảo hiểm xã hội 58/2014/QH13 về điều kiện hưởng lương hưu ở đâu trong bộ luật?",
-  "answer": "Điều 219 của Bộ luật Lao động số 45/2019/QH14 quy định sửa đổi, bổ sung các điều của Luật Bảo hiểm xã hội 58/2014/QH13 liên quan đến điều kiện hưởng lương hưu (cụ thể các khoản Điều 54, Điều 55 và khoản 1 Điều 73).  \n\nNguồn: 45/2019/QH14. Nguồn: 45/2019/QH14.",
-  "latency_ms": 979.0033000172116,
+  "answer": "Điều 219 của Bộ luật Lao động số 45/2019/QH14 quy định sửa đổi, bổ sung các điều của Luật Bảo hiểm xã hội 58/2014/QH13 liên quan đến điều kiện hưởng lương hưu (cụ thể các khoản sửa đổi Điều 54, Điều 55 và khoản 1 Điều 73).  \n\nNguồn: 45/2019/QH14.",
+  "latency_ms": 785.0222999986727,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:219:66:0",
@@ -74,5 +74,30 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 219 của Bộ luật Lao động số 45/2019/QH14 quy định việc sửa đổi, bổ sung các điều của Luật Bảo hiểm xã hội số 58/2014/QH13.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0",
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Các đoạn trích từ chunk 45/2019/QH14:45/2019/QH14:article:219:66:0 và 45/2019/QH14:45/2019/QH14:article:219:67:0 đều nằm trong phần nội dung của Điều 219, trong đó nêu rõ 'Sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội số 58/2014/QH13'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các điều khoản được sửa đổi, bổ sung liên quan đến điều kiện hưởng lương hưu bao gồm Điều 54, Điều 55 và khoản 1 Điều 73 của Luật Bảo hiểm xã hội số 58/2014/QH13.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0",
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Chunk 45/2019/QH14:45/2019/QH14:article:219:66:0 chứa nội dung 'Sửa đổi, bổ sung Điều 54 như sau: Điều 54. Điều kiện hưởng lương hưu'. Chunk 45/2019/QH14:45/2019/QH14:article:219:67:0 chứa nội dung 'Sửa đổi, bổ sung Điều 55 như sau: Điều 55. Điều kiện hưởng lương hưu khi suy giảm khả năng lao động' và 'Sửa đổi, bổ sung khoản 1 Điều 73 như sau: 1. Người lao động hưởng lương hưu khi có đủ các điều kiện sau đây...'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

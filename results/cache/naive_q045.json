@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một người lao động bị đơn phương chấm dứt hợp đồng trái pháp luật; ngoài nghĩa vụ về tiền lương và bảo hiểm, Bộ luật Lao động còn đặt ra những nghĩa vụ tài chính nào đối với người lao động?",
-  "answer": "- Không được trợ cấp thôi việc.  \n- Phải bồi thường cho người sử dụng lao động nửa tháng tiền lương theo hợp đồng lao động và một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước.  \n- Phải hoàn trả cho người sử dụng lao động chi phí đào tạo quy định tại Điều 62 của Bộ luật Lao động.  \n\nNguồn: 45/2019/QH14:article:40.",
-  "latency_ms": 13667.717000003904,
+  "answer": "- Không được nhận trợ cấp thôi việc.  \n- Phải bồi thường cho người sử dụng lao động nửa tháng tiền lương theo hợp đồng lao động và một khoản tiền tương ứng với tiền lương trong những ngày không báo trước.  \n- Phải hoàn trả cho người sử dụng lao động chi phí đào tạo quy định tại Điều 62 của Bộ luật Lao động.  \n\nNguồn: 45/2019/QH14:article:40.",
+  "latency_ms": 782.5103999930434,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:41:14:0",
@@ -74,5 +74,44 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người lao động đơn phương chấm dứt hợp đồng trái pháp luật không được nhận trợ cấp thôi việc.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:40:14:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'Không được trợ cấp thôi việc.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động phải bồi thường cho người sử dụng lao động nửa tháng tiền lương theo hợp đồng lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:40:14:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'Phải bồi thường cho người sử dụng lao động nửa tháng tiền lương theo hợp đồng lao động...'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động phải bồi thường một khoản tiền tương ứng với tiền lương trong những ngày không báo trước.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:40:14:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: '...và một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động phải hoàn trả cho người sử dụng lao động chi phí đào tạo quy định tại Điều 62 của Bộ luật Lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:40:14:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'Phải hoàn trả cho người sử dụng lao động chi phí đào tạo quy định tại Điều 62 của Bộ luật này.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

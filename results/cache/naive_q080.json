@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một doanh nghiệp muốn áp dụng các quy định chung của Luật Công nghiệp công nghệ số vào ngày 31/12/2025; theo điều khoản thi hành, mốc hiệu lực chung đã đến chưa?",
-  "answer": "Không, mốc hiệu lực chung của Luật Công nghiệp công nghệ số là ngày 01/01/2026; vào ngày 31/12/2025 luật chưa có hiệu lực thi hành chung.  \nNguồn: 71/2025/QH15. Nguồn: 71/2025/QH15.",
-  "latency_ms": 6400.470099993981,
+  "answer": "Không, mốc hiệu lực chung của Luật Công nghiệp công nghệ số là ngày 01/01/2026; vào ngày 31/12/2025 luật chưa có hiệu lực thi hành chung.  \nNguồn: 71/2025/QH15.",
+  "latency_ms": 908.1841000006534,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:51:22:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Mốc hiệu lực chung của Luật Công nghiệp công nghệ số là ngày 01/01/2026.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:50:22:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Vào ngày 31/12/2025, Luật Công nghiệp công nghệ số chưa có hiệu lực thi hành chung.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:50:22:0"
+        ],
+        "rationale": "Vì hiệu lực chung bắt đầu từ 01/01/2026, nên ngày 31/12/2025 nằm trước mốc thời gian này, do đó luật chưa có hiệu lực chung vào ngày đó.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

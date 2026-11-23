@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2021, Bộ luật Lao động 10/2012/QH13 có còn hiệu lực đối với quan hệ lao động thông thường không?",
-  "answer": "Bộ luật Lao động 10/2012/QH13 không còn hiệu lực thi hành kể từ ngày 01/01/2021, do đó tại thời điểm này không áp dụng cho quan hệ lao động thông thường.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 12272.930599981919,
+  "answer": "Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật Lao động 45/2019/QH14 có hiệu lực (01/01/2021). Vì vậy, tại ngày 01/01/2021, Bộ luật 10/2012/QH13 không còn hiệu lực đối với quan hệ lao động thông thường.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 1287.5723000033759,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
@@ -10,11 +10,45 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Hiệu lực thi hành Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021. Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật này có hiệu lực. Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã giao kết có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật này được tiếp tục thực hiện, trừ trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật này. Chế độ lao động đối với cán bộ, công chức, viên chức, người thuộc lực lượng Quân đội nhân dân, Công an nhân dân, tổ chức xã hội, xã viên hợp tác xã, người làm việc không có quan hệ lao động do các văn bản pháp luật khác quy định nhưng tùy từng đối tượng mà được áp dụng một số quy định trong Bộ luật này. Bộ luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 8 thông qua ngày 20 tháng 11 năm 2019./. CHỦ TỊCH QUỐC HỘI Nguyễn Thị Kim Ngân",
       "global_page": 68,
-      "score": 116.22438195818154,
+      "score": 0.016393486391648497,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:220",
       "provision_path": "220",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2019-11-20",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:105:33:0",
+      "article_id": "45/2019/QH14:article:105",
+      "logical_doc_id": "45/2019/QH14",
+      "text": "Thời giờ làm việc bình thường Thời giờ làm việc bình thường không quá 08 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần. Người sử dụng lao động có quyền quy định thời giờ làm việc theo ngày hoặc tuần nhưng phải thông báo cho người lao động biết; trường hợp theo tuần thì thời giờ làm việc bình thường không quá 10 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần. Nhà nước khuyến khích người sử dụng lao động thực hiện tuần làm việc 40 giờ đối với người lao động. Người sử dụng lao động có trách nhiệm bảo đảm giới hạn thời gian làm việc tiếp xúc với yếu tố nguy hiểm, yếu tố có hại đúng theo quy chuẩn kỹ thuật quốc gia và pháp luật có liên quan.",
+      "global_page": 33,
+      "score": 0.016129064046591098,
+      "effective_from": "2021-01-01",
+      "effective_to": null,
+      "provision_id": "45/2019/QH14:article:105",
+      "provision_path": "105",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2019-11-20",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:121:37:0",
+      "article_id": "45/2019/QH14:article:121",
+      "logical_doc_id": "45/2019/QH14",
+      "text": "Hiệu lực của nội quy lao động Nội quy lao động có hiệu lực sau 15 ngày kể từ ngày cơ quan nhà nước có thẩm quyền quy định tại Điều 119 của Bộ luật này nhận được đầy đủ hồ sơ đăng ký nội quy lao động. Trường hợp người sử dụng lao động sử dụng dưới 10 người lao động ban hành nội quy lao động bằng văn bản thì hiệu lực do người sử dụng lao động quyết định trong nội quy lao động.",
+      "global_page": 37,
+      "score": 0.015873040515861272,
+      "effective_from": "2021-01-01",
+      "effective_to": null,
+      "provision_id": "45/2019/QH14:article:121",
+      "provision_path": "121",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
@@ -27,7 +61,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Sửa đổi, bổ sung một số điều của các luật có liên quan đến lao động Sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội số 58/2014/QH13 đã được sửa đổi, bổ sung theo Luật số 84/2015/QH13 và Luật số 35/2018/QH14: Sửa đổi, bổ sung Điều 54 như sau: ' Điều 54. Điều kiện hưởng lương hưu Người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật này, trừ trường hợp quy định tại khoản 3 Điều này, khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên thì được hưởng lương hưu nếu thuộc một trong các trường hợp sau đây: Đủ tuổi theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động; Đủ tuổi theo quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành hoặc có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021; Người lao động có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu của người lao động quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm công việc khai thác than trong hầm lò; Người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao. Người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật này nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên được hưởng lương hưu khi thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động, trừ trường hợp Luật Sĩ quan Quân đội nhân dân Việt Nam, Luật Công an nhân dân, Luật Cơ yếu, Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng có quy định khác; Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành hoặc có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên",
       "global_page": 66,
-      "score": 50.195001476530834,
+      "score": 0.01538463969772834,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:219",
@@ -39,55 +73,52 @@
       "is_in_force_at_event": true
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:34:12:0",
-      "article_id": "45/2019/QH14:article:34",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:78:27:0",
+      "article_id": "45/2019/QH14:article:78",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Giấy phép lao động hết hiệu lực đối với người lao động là người nước ngoài làm việc tại Việt Nam theo quy định tại Điều 156 của Bộ luật này. Trường hợp thỏa thuận nội dung thử việc ghi trong hợp đồng lao động mà thử việc không đạt yêu cầu hoặc một bên hủy bỏ thỏa thuận thử việc.",
-      "global_page": 12,
-      "score": 37.763840866146175,
+      "text": "doanh nghiệp có hiệu lực áp dụng đối với toàn bộ người sử dụng lao động và người lao động của các doanh nghiệp tham gia thỏa ước lao động tập thể. Thỏa ước lao động tập thể có thời hạn từ 01 năm đến 03 năm. Thời hạn cụ thể do các bên thỏa thuận và ghi trong thỏa ước lao động tập thể. Các bên có quyền thỏa thuận thời hạn khác nhau đối với các nội dung của thỏa ước lao động tập thể.",
+      "global_page": 27,
+      "score": 0.014848509115401224,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:34",
-      "provision_path": "34",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2019-11-20",
-      "date_basis": "effective",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:174:52:0",
-      "article_id": "45/2019/QH14:article:174",
-      "logical_doc_id": "45/2019/QH14",
-      "text": "Trong một tổ chức của người lao động tại doanh nghiệp không đồng thời có thành viên là người lao động thông thường và thành viên là người lao động trực tiếp tham gia vào quá trình ra quyết định liên quan đến điều kiện lao động, tuyển dụng lao động, kỷ luật lao động, chấm dứt hợp đồng lao động hoặc chuyển người lao động làm công việc khác; Cơ cấu tổ chức, nhiệm kỳ, người đại diện của tổ chức; đ) Nguyên tắc tổ chức, hoạt động; Thể thức thông qua quyết định của tổ chức. Những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức; bầu cử, miễn nhiệm người đứng đầu và thành viên ban lãnh đạo của tổ chức; chia, tách, hợp nhất, sáp nhập, đổi tên, giải thể, liên kết tổ chức; gia nhập Công đoàn Việt Nam; Phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản, tài chính của tổ chức. Việc thu, chi tài chính của tổ chức của người lao động tại doanh nghiệp phải được theo dõi, lưu trữ và định kỳ hằng năm công khai cho thành viên của tổ chức; Kiến nghị và giải quyết kiến nghị của thành viên trong nội bộ tổ chức. Chính phủ quy định chi tiết Điều này.",
-      "global_page": 52,
-      "score": 34.57312455383152,
-      "effective_from": "2021-01-01",
-      "effective_to": null,
-      "provision_id": "45/2019/QH14:article:174",
-      "provision_path": "174",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2019-11-20",
-      "date_basis": "effective",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:1:1:0",
-      "article_id": "45/2019/QH14:article:1",
-      "logical_doc_id": "45/2019/QH14",
-      "text": "Phạm vi điều chỉnh Bộ luật Lao động quy định tiêu chuẩn lao động; quyền, nghĩa vụ, trách nhiệm của người lao động, người sử dụng lao động, tổ chức đại diện người lao động tại cơ sở, tổ chức đại diện người sử dụng lao động trong quan hệ lao động và các quan hệ khác liên quan trực tiếp đến quan hệ lao động; quản lý nhà nước về lao động.",
-      "global_page": 1,
-      "score": 34.090677882606336,
-      "effective_from": "2021-01-01",
-      "effective_to": null,
-      "provision_id": "45/2019/QH14:article:1",
-      "provision_path": "1",
+      "provision_id": "45/2019/QH14:article:78",
+      "provision_path": "78",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
       "date_basis": "effective",
       "is_in_force_at_event": true
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động số 45/2019/QH14 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật Lao động số 45/2019/QH14 có hiệu lực.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật này có hiệu lực.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Tại ngày 01/01/2021, Bộ luật Lao động số 10/2012/QH13 không còn hiệu lực đối với quan hệ lao động thông thường.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Dựa trên việc Bộ luật 45/2019/QH14 có hiệu lực từ 01/01/2021 và Bộ luật 10/2012/QH13 hết hiệu lực kể từ ngày đó, suy ra Bộ luật 10/2012/QH13 không còn hiệu lực tại thời điểm này.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

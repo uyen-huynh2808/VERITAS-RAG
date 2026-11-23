@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Bộ luật Lao động 45/2019/QH14 sửa đổi khoản nào của Luật Bảo hiểm xã hội 58/2014/QH13 về điều kiện hưởng lương hưu nói chung?",
   "answer": "Bộ luật Lao động 45/2019/QH14 sửa đổi, bổ sung Điều 54 của Luật Bảo hiểm xã hội 58/2014/QH13 về điều kiện hưởng lương hưu.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 14998.213599959854,
+  "latency_ms": 774.5349999895552,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:219:66:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 sửa đổi, bổ sung Điều 54 của Luật Bảo hiểm xã hội 58/2014/QH13.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội số 58/2014/QH13... Sửa đổi, bổ sung Điều 54 như sau'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Điều 54 của Luật Bảo hiểm xã hội 58/2014/QH13 quy định về điều kiện hưởng lương hưu.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "Đoạn trích trích dẫn nội dung sửa đổi của Điều 54 với tiêu đề 'Điều 54. Điều kiện hưởng lương hưu'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

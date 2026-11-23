@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Dân số 113/2025/QH15 bổ sung khoản 13 vào Điều 76 của Luật Nhà ở để mở rộng nhóm đối tượng nào?",
   "answer": "Luật Dân số 113/2025/QH15 bổ sung khoản 13 vào Điều 76 để mở rộng đối tượng là “Người có từ 02 con đẻ trở lên.”  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 10159.215300052892,
+  "latency_ms": 779.5891999994637,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:29.3.a:11:0",
@@ -74,5 +74,29 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Dân số 113/2025/QH15 bổ sung khoản 13 vào Điều 76 của Luật Nhà ở.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.3.a:11:0",
+          "113/2025/QH15:113/2025/QH15:provision:29.3:11:0"
+        ],
+        "rationale": "Passage 113/2025/QH15:113/2025/QH15:provision:29.3.a:11:0 explicitly states 'Bổ sung khoản 13 vào sau khoản 12 Điều 76', and passage 113/2025/QH15:113/2025/QH15:provision:29.3:11:0 confirms this is an amendment to the Housing Law (Luật Nhà ở).",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khoản 13 được bổ sung quy định về đối tượng 'Người có từ 02 con đẻ trở lên'.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.3.a:11:0"
+        ],
+        "rationale": "Passage 113/2025/QH15:113/2025/QH15:provision:29.3.a:11:0 contains the exact text: '13. Người có từ 02 con đẻ trở lên.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

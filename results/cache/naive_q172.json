@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Điều 219 của Bộ luật Lao động quy định thế nào về tranh chấp lao động cá nhân khi các bên đã chọn Hội đồng trọng tài lao động nhưng Ban trọng tài không được thành lập hoặc không ra quyết định?",
-  "answer": "Điều 219 quy định rằng nếu tranh chấp lao động cá nhân đã được hai bên thỏa thuận lựa chọn Hội đồng trọng tài lao động giải quyết, nhưng đến khi hết thời hạn quy định của pháp luật thì Ban trọng tài lao động không được thành lập hoặc không ra quyết định giải quyết tranh chấp, các bên có quyền yêu cầu Tòa án giải quyết.  \nNguồn: 45/2019/QH14.article:219",
-  "latency_ms": 1173.8238999969326,
+  "answer": "Điều 219 quy định rằng nếu tranh chấp lao động cá nhân đã được hai bên thỏa thuận lựa chọn Hội đồng trọng tài lao động giải quyết, nhưng đến khi hết thời hạn quy định của pháp luật thì Ban trọng tài lao động không được thành lập, hoặc Ban trọng tài không ra quyết định giải quyết tranh chấp, hoặc một trong các bên không thi hành quyết định của Ban trọng tài, các bên có quyền yêu cầu Tòa án giải quyết.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 1231.012100004591,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:185:56:1",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 219 quy định rằng nếu tranh chấp lao động cá nhân đã được hai bên thỏa thuận lựa chọn Hội đồng trọng tài lao động giải quyết, nhưng đến khi hết thời hạn quy định của pháp luật thì Ban trọng tài lao động không được thành lập, hoặc Ban trọng tài không ra quyết định giải quyết tranh chấp, hoặc một trong các bên không thi hành quyết định của Ban trọng tài, các bên có quyền yêu cầu Tòa án giải quyết.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:68:0"
+        ],
+        "rationale": "The retrieved passage for Article 219 explicitly states: 'Tranh chấp lao động cá nhân mà hai bên thỏa thuận lựa chọn Hội đồng trọng tài lao động giải quyết nhưng hết thời hạn theo quy định của pháp luật về lao động mà Ban trọng tài lao động không được thành lập, Ban trọng tài lao động không ra quyết định giải quyết tranh chấp hoặc một trong các bên không thi hành quyết định của Ban trọng tài lao động thì có quyền yêu cầu Tòa án giải quyết.' This directly supports the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

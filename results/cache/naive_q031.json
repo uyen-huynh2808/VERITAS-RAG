@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Điều kiện nào làm cho một sản phẩm hoặc dịch vụ công nghệ số thuộc diện trọng điểm theo tiêu chí thị trường trong nước?",
   "answer": "Sản phẩm, dịch vụ công nghệ số được coi là trọng điểm khi **thị trường trong nước có nhu cầu lớn và tạo ra giá trị gia tăng cao**.  \n\nNguồn: 71/2025/QH15. Nguồn: 71/2025/QH15.",
-  "latency_ms": 13109.933700005058,
+  "latency_ms": 780.9530999948038,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:14:6:0",
@@ -66,7 +66,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Đầu tư, thu hút nguồn lực phát triển hạ tầng công nghiệp công nghệ số Hoạt động đầu tư xây dựng hạ tầng công nghiệp công nghệ số là ngành, nghề đặc biệt ưu đãi đầu tư, được hưởng ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế; đất đai và pháp luật khác có liên quan. Nhà nước ưu tiên bố trí nguồn vốn ngân sách để đầu tư xây dựng hạ tầng công nghiệp công nghệ số thiết yếu, dùng chung như sau: Cơ sở nghiên cứu, thiết kế, sản xuất thử nghiệm sản phẩm, dịch vụ công nghệ số; Phòng thí nghiệm trọng điểm dùng chung quốc gia về công nghệ số; Cơ sở đo kiểm, thử nghiệm, đánh giá sản phẩm, dịch vụ công nghệ số; Trung tâm dữ liệu; đ) Khu công nghệ số tập trung; Hạ tầng công nghiệp công nghệ số thiết yếu, dùng chung khác. Hạ tầng công nghiệp công nghệ số được nhà nước đầu tư quy định tại khoản 2 Điều này là một loại tài sản kết cấu hạ tầng và được quản lý, khai thác, vận hành theo quy định của pháp luật về quản lý, sử dụng tài sản công. Tổ chức, doanh nghiệp được nhập khẩu dây chuyền công nghệ, thiết bị, máy móc, công cụ đã qua sử dụng phục vụ hoạt động đào tạo, nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ số đáp ứng tiêu chí do Bộ trưởng Bộ Khoa học và Công nghệ quy định. Chính phủ quy định chi tiết Điều này.",
       "global_page": 9,
-      "score": 0.610194742679596,
+      "score": 0.6101946830749512,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:21",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Sản phẩm, dịch vụ công nghệ số được coi là trọng điểm khi thị trường trong nước có nhu cầu lớn và tạo ra giá trị gia tăng cao.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:14:6:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ một trong những tiêu chí để sản phẩm, dịch vụ công nghệ số được coi là trọng điểm là 'Thị trường trong nước có nhu cầu lớn và tạo ra giá trị gia tăng cao'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

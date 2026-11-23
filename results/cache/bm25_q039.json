@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Hiệu trưởng cơ sở giáo dục nghề nghiệp công lập và tư thục được bổ nhiệm, miễn nhiệm bởi chủ thể nào?",
-  "answer": "- Hiệu trưởng cơ sở giáo dục nghề nghiệp công lập: được bổ nhiệm, miễn nhiệm bởi cơ quan quản lý trực tiếp cơ sở giáo dục nghề nghiệp công lập. (124/2025/QH15:article:12, provision 12.2.a)\n\n- Hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục: được bổ nhiệm, miễn nhiệm bởi hội đồng trường cơ sở giáo dục nghề nghiệp tư thục. (124/2025/QH15:article:12, provision 12.2.b)\n\nNguồn: 124/2025/QH15.",
-  "latency_ms": 4990.156100015156,
+  "answer": "- Hiệu trưởng cơ sở giáo dục nghề nghiệp công lập: được **cơ quan quản lý trực tiếp** của cơ sở giáo dục nghề nghiệp công lập bổ nhiệm, miễn nhiệm.  \n- Hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục: được **hội đồng trường** của cơ sở giáo dục nghề nghiệp tư thục bổ nhiệm, miễn nhiệm.  \n\nNguồn: 124/2025/QH15.",
+  "latency_ms": 1204.5987999881618,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:12.2.b:6:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "b) Hội đồng trường cơ sở giáo dục nghề nghiệp tư thục bổ nhiệm, miễn nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục.",
       "global_page": 6,
-      "score": 51.699722054777965,
+      "score": 51.76387057336864,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:12.2.b",
@@ -24,7 +24,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "a) Cơ quan quản lý trực tiếp cơ sở giáo dục nghề nghiệp công lập bổ nhiệm, miễn nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp công lập;",
       "global_page": 6,
-      "score": 45.42448863537764,
+      "score": 45.41414397639944,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:12.2.a",
@@ -38,7 +38,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "13. Hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục được công nhận trước ngày 01 tháng 01 năm 2026 được tiếp tục thực hiện nhiệm vụ, quyền hạn đến thời hạn hội đồng trường của cơ sở giáo dục nghề nghiệp tư thục bổ nhiệm hiệu trưởng theo quy định tại Luật này.",
       "global_page": 20,
-      "score": 44.924244986394186,
+      "score": 44.97976624562177,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.13",
@@ -52,7 +52,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "3. Tiêu chuẩn, nhiệm vụ và quyền hạn; thủ tục, quy trình bổ nhiệm, miễn nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp thực hiện theo quy định của Luật Giáo dục.",
       "global_page": 6,
-      "score": 37.221281930044285,
+      "score": 37.2125747598281,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:12.3",
@@ -66,7 +66,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "12. Hiệu trưởng, phó hiệu trưởng cơ sở giáo dục nghề nghiệp công lập đã được bổ nhiệm trước ngày 01 tháng 01 năm 2026 thực hiện theo quy định sau đây:",
       "global_page": 20,
-      "score": 35.9838063982557,
+      "score": 35.975049433862566,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.12",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Hiệu trưởng cơ sở giáo dục nghề nghiệp công lập được cơ quan quản lý trực tiếp của cơ sở giáo dục nghề nghiệp công lập bổ nhiệm, miễn nhiệm.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:12.2.a:6:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Cơ quan quản lý trực tiếp cơ sở giáo dục nghề nghiệp công lập bổ nhiệm, miễn nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp công lập', khớp hoàn toàn với nhận định.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục được hội đồng trường của cơ sở giáo dục nghề nghiệp tư thục bổ nhiệm, miễn nhiệm.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:12.2.b:6:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Hội đồng trường cơ sở giáo dục nghề nghiệp tư thục bổ nhiệm, miễn nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục', khớp hoàn toàn với nhận định.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

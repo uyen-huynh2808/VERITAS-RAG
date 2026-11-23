@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2025, nếu cần xác định ngày bắt đầu nghỉ của lao động nam khi vợ sinh con phải nằm trong bao nhiêu ngày kể từ ngày sinh, nên truy xuất quy định nào?",
-  "answer": "Ngày bắt đầu nghỉ việc hưởng chế độ thai sản của lao động nam phải được thực hiện trong khoảng thời gian 60 ngày kể từ ngày vợ sinh con.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 8025.259300018661,
+  "answer": "Ngày bắt đầu nghỉ việc hưởng chế độ thai sản của lao động nam phải được thực hiện trong vòng **60 ngày** kể từ ngày vợ sinh con.  \nNguồn: 41/2024/QH15.  \nNguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Nguồn: 41/2024/QH15. Ngu",
+  "latency_ms": 2891.724000000977,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:29.2:11:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Ngày bắt đầu nghỉ việc hưởng chế độ thai sản của lao động nam khi vợ sinh con phải trong khoảng thời gian 60 ngày kể từ ngày vợ sinh con.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:53:27:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:53:27:0 nêu rõ: 'Ngày bắt đầu nghỉ việc hưởng chế độ thai sản quy định tại khoản 2 Điều này phải trong khoảng thời gian 60 ngày kể từ ngày vợ sinh con'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

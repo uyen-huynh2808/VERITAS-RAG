@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một doanh nghiệp ký thỏa ước tập thể vào ngày 01/01/2021 nhưng không ghi ngày hiệu lực; theo quy định về hiệu lực thỏa ước, ngày nào là mốc bắt đầu áp dụng?",
-  "answer": "Theo quy định, nếu các bên không thỏa thuận ngày có hiệu lực, thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết. Vì doanh nghiệp ký thỏa ước vào ngày 01/01/2021 và không ghi ngày hiệu lực, nên ngày bắt đầu áp dụng là ngày ký kết 01/01/2021.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 9364.024599955883,
+  "answer": "Theo quy định, nếu các bên không thỏa thuận ngày có hiệu lực, thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.  \nNguồn: 45/2019/QH14.  \nNguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn: 45/2019/QH14. Nguồn:",
+  "latency_ms": 1573.9999000070384,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:78:27:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Nếu các bên không thỏa thuận ngày có hiệu lực, thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn trực tiếp quy định: 'Trường hợp các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

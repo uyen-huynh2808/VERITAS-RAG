@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Người sử dụng lao động có những quyền cơ bản nào trong tuyển dụng và quản lý lao động?",
-  "answer": "Người sử dụng lao động có các quyền cơ bản trong tuyển dụng và quản lý lao động bao gồm: tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động; khen thưởng và xử lý vi phạm kỷ luật; thành lập, gia nhập và hoạt động trong các tổ chức đại diện người sử dụng lao động; yêu cầu tổ chức đại diện người lao động thương lượng để ký thỏa ước lao động tập thể; tham gia giải quyết tranh chấp lao động, đình công; đối thoại, trao đổi với tổ chức đại diện người lao động; và quyền đóng cửa tạm thời nơi làm việc.  \nNguồn: 45/2019/QH14. Nguồn: 45/2019/QH14.",
-  "latency_ms": 3214.1498999553733,
+  "answer": "Người sử dụng lao động có các quyền cơ bản bao gồm: tuyển dụng, bố trí, quản lý, điều hành và giám sát lao động; khen thưởng và xử lý vi phạm kỷ luật; thành lập, gia nhập và hoạt động trong các tổ chức đại diện người sử dụng lao động; yêu cầu tổ chức đại diện người lao động thương lượng để ký thỏa ước lao động tập thể; tham gia giải quyết tranh chấp lao động, đình công; đối thoại, trao đổi với tổ chức đại diện người lao động về các vấn đề trong quan hệ lao động; và quyền đóng cửa tạm thời nơi làm việc. Ngoài ra, người sử dụng lao động có quyền tuyển dụng trực tiếp hoặc thông qua tổ chức dịch vụ việc làm, doanh nghiệp cho thuê lại lao động và người lao động không phải trả chi phí cho việc tuyển dụng.  \nNguồn: 45/2019/QH14:article:6.",
+  "latency_ms": 2369.565799992415,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:152:46:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt Nam Doanh nghiệp, cơ quan, tổ chức, cá nhân, nhà thầu chỉ được tuyển dụng người lao động nước ngoài vào làm vị trí công việc quản lý, điều hành, chuyên gia và lao động kỹ thuật mà người lao động Việt Nam chưa đáp ứng được theo nhu cầu sản xuất, kinh doanh. Doanh nghiệp, cơ quan, tổ chức, cá nhân trước khi tuyển dụng người lao động nước ngoài vào làm việc tại Việt Nam phải giải trình nhu cầu sử dụng lao động và được sự chấp thuận bằng văn bản của cơ quan nhà nước có thẩm quyền. Nhà thầu trước khi tuyển và sử dụng lao động nước ngoài làm việc tại Việt Nam phải kê khai cụ thể các vị trí công việc, trình độ chuyên môn, kỹ thuật, kinh nghiệm làm việc, thời gian làm việc cần sử dụng lao động nước ngoài để thực hiện gói thầu và được sự chấp thuận bằng văn bản của cơ quan nhà nước có thẩm quyền.",
       "global_page": 46,
-      "score": 29.51906677784051,
+      "score": 29.514552376011206,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:152",
@@ -24,7 +24,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Trách nhiệm quản lý lao động của người sử dụng lao động Lập, cập nhật, quản lý, sử dụng sổ quản lý lao động bằng bản giấy hoặc bản điện tử và xuất trình khi cơ quan nhà nước có thẩm quyền yêu cầu. Khai trình việc sử dụng lao động trong thời hạn 30 ngày kể từ ngày bắt đầu hoạt động, định kỳ báo cáo tình hình thay đổi về lao động trong quá trình hoạt động với cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh và thông báo cho cơ quan bảo hiểm xã hội. Chính phủ quy định chi tiết Điều này. Chương III HỢP ĐỒNG LAO ĐỘNG Mục 1. GIAO KẾT HỢP ĐỒNG LAO ĐỘNG",
       "global_page": 5,
-      "score": 27.964955688828113,
+      "score": 27.961200967969756,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:12",
@@ -38,7 +38,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Nơi nào sử dụng người cai thầu hoặc người có vai trò trung gian tương tự thì người sử dụng lao động là chủ chính phải có danh sách và địa chỉ của những người này kèm theo danh sách những người lao động làm việc với họ và phải bảo đảm việc họ tuân thủ quy định của pháp luật về trả lương, an toàn, vệ sinh lao động. Trường hợp người cai thầu hoặc người có vai trò trung gian tương tự không trả lương hoặc trả lương không đầy đủ và không bảo đảm các quyền lợi khác cho người lao động thì người sử dụng lao động là chủ chính phải chịu trách nhiệm trả lương và bảo đảm các quyền lợi cho người lao động. Trong trường hợp này, người sử dụng lao động là chủ chính có quyền yêu cầu người cai thầu hoặc người có vai trò trung gian tương tự đền bù hoặc yêu cầu cơ quan nhà nước có thẩm quyền giải quyết tranh chấp theo quy định của pháp luật.",
       "global_page": 32,
-      "score": 26.400699720099258,
+      "score": 26.39651242761108,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:100",
@@ -52,7 +52,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Tuyển dụng lao động Người sử dụng lao động có quyền trực tiếp hoặc thông qua tổ chức dịch vụ việc làm, doanh nghiệp hoạt động cho thuê lại lao động để tuyển dụng lao động theo nhu cầu của người sử dụng lao động. Người lao động không phải trả chi phí cho việc tuyển dụng lao động.",
       "global_page": 5,
-      "score": 24.899861672541633,
+      "score": 24.89811947042655,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:11",
@@ -66,7 +66,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Quyền và nghĩa vụ của người sử dụng lao động Người sử dụng lao động có các quyền sau đây: Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động; khen thưởng và xử lý vi phạm kỷ luật lao động; Thành lập, gia nhập, hoạt động trong tổ chức đại diện người sử dụng lao động, tổ chức nghề nghiệp và tổ chức khác theo quy định của pháp luật; Yêu cầu tổ chức đại diện người lao động thương lượng với mục đích ký kết thỏa ước lao động tập thể; tham gia giải quyết tranh chấp lao động, đình công; đối thoại, trao đổi với tổ chức đại diện người lao động về các vấn đề trong quan hệ lao động, cải thiện đời sống vật chất và tinh thần của người lao động; Đóng cửa tạm thời nơi làm việc; đ) Các quyền khác theo quy định của pháp luật. Người sử dụng lao động có các nghĩa vụ sau đây: Thực hiện hợp đồng lao động, thỏa ước lao động tập thể và thỏa thuận hợp pháp khác; tôn trọng danh dự, nhân phẩm của người lao động; Thiết lập cơ chế và thực hiện đối thoại, trao đổi với người lao động và tổ chức đại diện người lao động; thực hiện quy chế dân chủ ở cơ sở tại nơi làm việc;",
       "global_page": 3,
-      "score": 24.876781294328776,
+      "score": 24.87272844569283,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:6",
@@ -74,5 +74,84 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người sử dụng lao động có quyền tuyển dụng, bố trí, quản lý, điều hành và giám sát lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn liệt kê rõ ràng quyền 'Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động' trong danh sách các quyền của người sử dụng lao động.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền khen thưởng và xử lý vi phạm kỷ luật lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ quyền 'khen thưởng và xử lý vi phạm kỷ luật lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền thành lập, gia nhập và hoạt động trong các tổ chức đại diện người sử dụng lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn xác nhận quyền 'Thành lập, gia nhập, hoạt động trong tổ chức đại diện người sử dụng lao động...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền yêu cầu tổ chức đại diện người lao động thương lượng để ký thỏa ước lao động tập thể.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ quyền 'Yêu cầu tổ chức đại diện người lao động thương lượng với mục đích ký kết thỏa ước lao động tập thể'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền tham gia giải quyết tranh chấp lao động và đình công.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn liệt kê quyền 'tham gia giải quyết tranh chấp lao động, đình công'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền đối thoại, trao đổi với tổ chức đại diện người lao động về các vấn đề trong quan hệ lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ quyền 'đối thoại, trao đổi với tổ chức đại diện người lao động về các vấn đề trong quan hệ lao động...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền đóng cửa tạm thời nơi làm việc.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:6:3:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn liệt kê quyền 'Đóng cửa tạm thời nơi làm việc'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có quyền tuyển dụng trực tiếp hoặc thông qua tổ chức dịch vụ việc làm, doanh nghiệp cho thuê lại lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:11:5:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn nêu rõ: 'Người sử dụng lao động có quyền trực tiếp hoặc thông qua tổ chức dịch vụ việc làm, doanh nghiệp hoạt động cho thuê lại lao động để tuyển dụng lao động...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động không phải trả chi phí cho việc tuyển dụng.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:11:5:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn khẳng định: 'Người lao động không phải trả chi phí cho việc tuyển dụng lao động.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -4,12 +4,13 @@ import hashlib
 import json
 import logging
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 from src.core import load_system_config, setup_environment
 from src.contracts import ExecutableDocumentContract
 from src.database.lakehouse_manager import LakehouseManager
 from src.ingestion.pdf_parser import PDFParser
+from src.ingestion.relation_extractor import RelationExtractor
 from src.rag.chunk_builder import ChunkBuilder
 
 
@@ -98,6 +99,9 @@ class BenchmarkDatasetBuilder:
             hash_algorithm=hash_algorithm,
             header_ocr_engine=self.config.parser.header_ocr_engine,
         )
+        self.relation_extractor = RelationExtractor()
+        self._parsed_documents: Dict[str, Any] = {}
+        self._parse_errors: Dict[str, Exception] = {}
 
         self.lakehouse = LakehouseManager(
             db_path=self.config.db.duckdb_path,
@@ -112,6 +116,46 @@ class BenchmarkDatasetBuilder:
             chunk_overlap=self.config.chunking.overlap,
             hash_algorithm=hash_algorithm,
         )
+
+    def collect_contract_corpus(
+        self,
+        pdf_paths: List[Path],
+    ) -> Dict[str, Any]:
+        """Parse the incoming set once and catalog cross-document relations."""
+        corpus: Dict[str, Any] = {"documents": {}, "relations": []}
+
+        for pdf_path in pdf_paths:
+            key = str(pdf_path.resolve())
+            try:
+                parsed = self.parser.parse(
+                    parts_paths=[str(pdf_path)],
+                    logical_doc_id=None,
+                )
+            except Exception as exc:
+                self._parse_errors[key] = exc
+                logger.exception("Unable to parse corpus PDF %s", pdf_path)
+                continue
+
+            self._parsed_documents[key] = parsed
+            if not parsed.articles:
+                continue
+
+            metadata = parsed.metadata
+            doc_id = str(metadata.get("doc_id") or parsed.logical_doc_id)
+            relations, _ = self.relation_extractor.extract(
+                parsed.full_markdown, doc_id
+            )
+            corpus["relations"].extend(relations)
+            corpus["documents"][doc_id] = {
+                "doc_id": doc_id,
+                "file": str(pdf_path),
+                "issued_date": metadata.get("issued_date"),
+                "effective_from": metadata.get("effective_from"),
+                "effective_to": metadata.get("effective_to"),
+                "metadata_source": "incoming_corpus",
+            }
+
+        return corpus
 
     # ------------------------------------------------------------------
     # DOCUMENT VERSION HASH
@@ -423,6 +467,7 @@ class BenchmarkDatasetBuilder:
     def process_document(
         self,
         pdf_path: str,
+        corpus: Optional[Dict[str, Any]] = None,
     ) -> bool:
         storage_path = str(Path(pdf_path))
 
@@ -503,10 +548,15 @@ class BenchmarkDatasetBuilder:
         # No legal metadata is supplied by the ingestion caller.
         # --------------------------------------------------------------
 
-        parsed = self.parser.parse(
-            parts_paths=pdf_paths,
-            logical_doc_id=None,
-        )
+        cache_key = str(path.resolve())
+        if cache_key in self._parse_errors:
+            raise self._parse_errors[cache_key]
+        parsed = self._parsed_documents.get(cache_key)
+        if parsed is None:
+            parsed = self.parser.parse(
+                parts_paths=pdf_paths,
+                logical_doc_id=None,
+            )
 
         logical_doc_id = parsed.logical_doc_id
 
@@ -770,11 +820,41 @@ class BenchmarkDatasetBuilder:
             page_tables = page.tables or []
             tables.extend(page_tables)
 
+        own_doc_id = str(
+            metadata_for_contract.get("doc_id") or logical_doc_id
+        )
+        relations, related_documents = self.relation_extractor.extract(
+            parsed.full_markdown, own_doc_id
+        )
+        if corpus:
+            related_by_id = {
+                item["doc_id"]: item
+                for item in related_documents
+            }
+            for doc_id, item in corpus["documents"].items():
+                if doc_id != own_doc_id:
+                    related_by_id[doc_id] = dict(item)
+            related_documents = list(related_by_id.values())
+
+            relation_by_key = {
+                (item["source_doc_id"], item["target_doc_id"], item["relation_type"]): item
+                for item in relations
+            }
+            for item in corpus["relations"]:
+                relation_by_key.setdefault(
+                    (item["source_doc_id"], item["target_doc_id"], item["relation_type"]),
+                    dict(item),
+                )
+            relations = list(relation_by_key.values())
+
         silver_report = (
             self.contract.validate_silver(
                 metadata=metadata_for_contract,
                 content=parsed.full_markdown,
                 tables=tables,
+                provisions=parsed.provisions,
+                related_documents=related_documents or None,
+                relations=relations or None,
             )
         )
 
@@ -1229,12 +1309,14 @@ def main() -> None:
         )
 
     try:
+        contract_corpus = builder.collect_contract_corpus(pdf_paths)
         failed_documents: List[str] = []
 
         for pdf_path in pdf_paths:
             try:
                 success = builder.process_document(
-                    pdf_path=str(pdf_path)
+                    pdf_path=str(pdf_path),
+                    corpus=contract_corpus,
                 )
             except Exception:
                 logger.exception(

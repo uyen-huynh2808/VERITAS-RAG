@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Theo Điều 219 của Bộ luật Lao động, điều kiện hưởng lương hưu trong Luật Bảo hiểm xã hội cũ được sửa đổi theo những nhóm trường hợp nào?",
-  "answer": "Điều 219 sửa đổi, bổ sung quy định các nhóm trường hợp đặc biệt để hưởng lương hưu, bao gồm:\n\n1. Người lao động có tuổi thấp hơn tối đa 5 – 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 Bộ luật Lao động khi bị suy giảm khả năng lao động từ 61 % đến dưới 81 % (giảm 5 tuổi) hoặc từ 81 % trở lên (giảm 10 tuổi).  \n2. Người lao động có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm (hoặc làm việc ở vùng kinh tế‑xã hội khó khăn) và bị suy giảm khả năng lao động từ 61 % trở lên.  \n3. Người lao động thuộc các điểm đ, e, … của Điều 2 có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61 % trở lên, được hưởng lương hưu với mức thấp hơn so với người đủ điều kiện chung, và có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu.  \n4. Người lao động có tuổi thấp hơn tối đa 5 tuổi so với tuổi nghỉ hưu (hoặc 5 tuổi so với tuổi nghỉ hưu theo khoản 3 Điều 169) và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc làm việc ở vùng khó khăn.  \n5. Người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp khi thực hiện nhiệm vụ được giao.  \n\nNguồn: 45/2019/QH14.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 16921.605099982116,
+  "answer": "Điều 219 sửa đổi, bổ sung các nhóm trường hợp đặc biệt để hưởng lương hưu, bao gồm:\n\n1. Người lao động có tuổi thấp hơn tối đa 5 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 Bộ luật Lao động khi bị suy giảm khả năng lao động từ 61 % đến dưới 81 %;  \n2. Người lao động có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 Bộ luật Lao động khi bị suy giảm khả năng lao động từ 81 % trở lên;  \n3. Người lao động có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm (hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm) thuộc danh mục do Bộ Lao động – Thương binh và Xã hội ban hành và bị suy giảm khả năng lao động từ 61 % trở lên;  \n4. Người lao động thuộc điểm đ và e khoản 1 Điều 2 Luật Bảo hiểm xã hội, có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61 % trở lên, và:\n   - tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 Bộ luật Lao động;  \n   - hoặc có đủ 15 năm làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm (hoặc làm việc ở vùng kinh tế‑xã hội khó khăn) theo quy định của Bộ Lao động – Thương binh và Xã hội.  \n\nNguồn: 45/2019/QH14.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 3743.4261000016704,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:101:48:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Thời điểm hưởng lương hưu Thời điểm hưởng lương hưu đối với đối tượng quy định tại Điều 98 của Luật này được tính từ ngày đầu tiên của tháng liền kề sau tháng đủ điều kiện hưởng lương hưu theo quy định tại Điều 98 của Luật này. Trường hợp người tham gia bảo hiểm xã hội tiếp tục đóng bảo hiểm xã hội tự nguyện sau khi đã đủ điều kiện hưởng lương hưu thì thời điểm hưởng lương hưu là ngày đầu tiên của tháng liền kề sau tháng dừng đóng và có yêu cầu hưởng lương hưu. Trường hợp người tham gia bảo hiểm xã hội tự nguyện đóng một lần cho những năm còn thiếu theo quy định tại điểm e khoản 2 Điều 36 của Luật này thì thời điểm hưởng lương hưu là ngày đầu tiên của tháng liền kề sau tháng đóng đủ số tiền cho những năm còn thiếu. Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết Điều này; quy định về việc tính, việc xác định điều kiện đối với từng trường hợp để giải quyết chế độ hưu trí.",
       "global_page": 48,
-      "score": 39.7305403579918,
+      "score": 39.7242460001306,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:101",
@@ -24,7 +24,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Điều kiện về tuổi hưởng lương hưu đối với một số trường hợp đặc biệt theo quy định của Chính phủ.'; Sửa đổi, bổ sung Điều 55 như sau: 'Điều 55. Điều kiện hưởng lương hưu khi suy giảm khả năng lao động Người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật này khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên được hưởng lương hưu với mức thấp hơn so với người đủ điều kiện hưởng lương hưu quy định tại các điểm a, b và c khoản 1 Điều 54 của Luật này nếu thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động khi bị suy giảm khả năng lao động từ 61% đến dưới 81%; Có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động khi bị suy giảm khả năng lao động từ 81% trở lên; Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành và bị suy giảm khả năng lao động từ 61% trở lên. Người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật này khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61% trở lên được hưởng lương hưu với mức thấp hơn so với người đủ điều kiện hưởng lương hưu quy định tại điểm a và điểm b khoản 2 Điều 54 của Luật này khi thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động; Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành.'; Sửa đổi, bổ sung khoản 1 Điều 73 như sau: ' 1. Người lao động hưởng lương hưu khi có đủ các điều kiện sau đây: Đủ tuổi nghỉ hưu theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động; Đủ 20 năm đóng bảo hiểm xã hội trở lên.'. Sửa đổi, bổ sung Điều 32 của Bộ luật Tố tụng dân sự số 92/2015/QH13 như sau: Sửa đổi, bổ sung tên điều, khoản 1; bổ sung các khoản 1a, 1b và 1c vào sau khoản 1 như sau: ' Điều 32. Những tranh chấp về lao động và tranh chấp liên quan đến lao động thuộc thẩm quyền giải quyết của Tòa án Tranh chấp lao động cá nhân giữa người lao động với",
       "global_page": 67,
-      "score": 39.58536306529442,
+      "score": 39.57706724565893,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:219",
@@ -38,7 +38,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Sửa đổi, bổ sung một số điều của các luật có liên quan đến lao động Sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội số 58/2014/QH13 đã được sửa đổi, bổ sung theo Luật số 84/2015/QH13 và Luật số 35/2018/QH14: Sửa đổi, bổ sung Điều 54 như sau: ' Điều 54. Điều kiện hưởng lương hưu Người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật này, trừ trường hợp quy định tại khoản 3 Điều này, khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên thì được hưởng lương hưu nếu thuộc một trong các trường hợp sau đây: Đủ tuổi theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động; Đủ tuổi theo quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành hoặc có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021; Người lao động có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu của người lao động quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm công việc khai thác than trong hầm lò; Người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao. Người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật này nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên được hưởng lương hưu khi thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động, trừ trường hợp Luật Sĩ quan Quân đội nhân dân Việt Nam, Luật Công an nhân dân, Luật Cơ yếu, Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng có quy định khác; Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành hoặc có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên",
       "global_page": 66,
-      "score": 37.24607646880518,
+      "score": 37.23800903209069,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:219",
@@ -52,7 +52,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Thời điểm hưởng lương hưu Thời điểm hưởng lương hưu đối với đối tượng quy định tại các điểm a, b, c, d, đ, e, i, k và l khoản 1 và khoản 2 Điều 2 của Luật này đang tham gia bảo hiểm xã hội bắt buộc là thời điểm đủ điều kiện hưởng lương hưu theo quy định và được ghi trong văn bản của người sử dụng lao động xác định việc chấm dứt hợp đồng lao động hoặc xác định việc chấm dứt làm việc. Thời điểm hưởng lương hưu đối với đối tượng quy định tại các điểm g, h, m và n khoản 1 Điều 2 của Luật này và người đang bảo lưu thời gian đóng bảo hiểm xã hội là thời điểm đủ điều kiện hưởng lương hưu theo quy định và được ghi trong văn bản đề nghị của người lao động. Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết Điều này; quy định thời điểm hưởng lương hưu đối với trường hợp quy định tại khoản 7 Điều 33 của Luật này; quy định về việc tính, việc xác định điều kiện đối với từng trường hợp để giải quyết chế độ hưu trí.",
       "global_page": 36,
-      "score": 36.782848177302505,
+      "score": 36.77670760474358,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:69",
@@ -66,7 +66,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Đối tượng và điều kiện hưởng lương hưu Người tham gia bảo hiểm xã hội tự nguyện được hưởng lương hưu khi đủ tuổi nghỉ hưu theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có thời gian đóng bảo hiểm xã hội từ đủ 15 năm trở lên.",
       "global_page": 47,
-      "score": 35.46712250197683,
+      "score": 35.463330431734555,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:98",
@@ -74,5 +74,60 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 219 của Luật số 45/2019/QH14 sửa đổi, bổ sung các điều kiện hưởng lương hưu trong Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:66:0 explicitly states 'Sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội số 58/2014/QH13... Sửa đổi, bổ sung Điều 54... Sửa đổi, bổ sung Điều 55...'. This confirms Article 219 amends the Social Insurance Law.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một nhóm trường hợp được hưởng lương hưu là người lao động có tuổi thấp hơn tối đa 5 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 Bộ luật Lao động khi bị suy giảm khả năng lao động từ 61% đến dưới 81%.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:0 lists under the amendment to Article 55: 'Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động khi bị suy giảm khả năng lao động từ 61% đến dưới 81%'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một nhóm trường hợp được hưởng lương hưu là người lao động có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 Bộ luật Lao động khi bị suy giảm khả năng lao động từ 81% trở lên.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:0 lists under the amendment to Article 55: 'Có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động khi bị suy giảm khả năng lao động từ 81% trở lên'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một nhóm trường hợp được hưởng lương hưu là người lao động có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động – Thương binh và Xã hội ban hành và bị suy giảm khả năng lao động từ 61% trở lên.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:0 lists under the amendment to Article 55: 'Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành và bị suy giảm khả năng lao động từ 61% trở lên'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động thuộc điểm đ và e khoản 1 Điều 2 Luật Bảo hiểm xã hội, có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61% trở lên, được hưởng lương hưu nếu có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 Bộ luật Lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:0 states for workers in points d and e of Article 2: 'khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61% trở lên... Có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động thuộc điểm đ và e khoản 1 Điều 2 Luật Bảo hiểm xã hội, có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61% trở lên, được hưởng lương hưu nếu có đủ 15 năm làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động – Thương binh và Xã hội ban hành.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:67:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:67:0 states for workers in points d and e of Article 2: 'khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61% trở lên... Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

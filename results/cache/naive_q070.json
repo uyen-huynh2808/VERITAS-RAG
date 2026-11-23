@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một người lao động gia nhập doanh nghiệp sau khi thỏa ước lao động tập thể đã có hiệu lực; tại ngày gia nhập, họ có phải thực hiện thỏa ước đang có hiệu lực không?",
-  "answer": "Có, người lao động mới vào làm việc sau ngày thỏa ước lao động tập thể có hiệu lực cũng phải thực hiện đầy đủ thỏa ước đang có hiệu lực. Nguồn: 45/2019/QH14:article:79.",
-  "latency_ms": 9574.27069998812,
+  "answer": "Có. Người lao động, kể cả người mới vào làm việc sau ngày thỏa ước lao động tập thể có hiệu lực, có nghĩa vụ thực hiện đầy đủ thỏa ước lao động tập thể đang có hiệu lực.  \nNguồn: 45/2019/QH14.article:79.",
+  "latency_ms": 830.9020000015153,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:79:27:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người lao động, bao gồm cả người vào làm việc sau ngày thỏa ước lao động tập thể có hiệu lực, có nghĩa vụ thực hiện đầy đủ thỏa ước lao động tập thể đang có hiệu lực.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:79:27:0"
+        ],
+        "rationale": "Đoạn văn trích dẫn trực tiếp từ Điều 79 nêu rõ: 'Người sử dụng lao động, người lao động, bao gồm cả người lao động vào làm việc sau ngày thỏa ước lao động tập thể có hiệu lực, có nghĩa vụ thực hiện đầy đủ thỏa ước lao động tập thể đang có hiệu lực.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

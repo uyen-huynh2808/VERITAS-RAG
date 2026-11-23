@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2025, nếu cần xác định ưu đãi đầu tư đối với sản phẩm, dịch vụ công nghệ số, nên truy xuất điều khoản nào đang có hiệu lực riêng?",
   "answer": "Ưu đãi đầu tư đối với sản phẩm, dịch vụ công nghệ số được quy định tại Điều 28.\n\nNguồn: 71/2025/QH15.",
-  "latency_ms": 15126.73779996112,
+  "latency_ms": 770.9971000003861,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:28:12:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Ưu đãi đầu tư đối với sản phẩm, dịch vụ công nghệ số được quy định tại Điều 28.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:28:12:0"
+        ],
+        "rationale": "Passage 71/2025/QH15:71/2025/QH15:article:28:12:0 has the header 'Hỗ trợ, ưu đãi đầu tư đối với sản xuất sản phẩm, cung cấp dịch vụ công nghệ số' and the chunk ID indicates it is Article 28.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn của quy định này là văn bản 71/2025/QH15.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:28:12:0"
+        ],
+        "rationale": "The chunk ID '71/2025/QH15:71/2025/QH15:article:28:12:0' explicitly contains the document identifier '71/2025/QH15'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

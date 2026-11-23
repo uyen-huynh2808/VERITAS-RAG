@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Bộ luật Lao động quy định những hành vi nào thuộc nhóm bị nghiêm cấm trong lĩnh vực lao động?",
-  "answer": "Các hành vi bị nghiêm cấm trong lĩnh vực lao động bao gồm:  \n- Phân biệt đối xử trong lao động;  \n- Ngược đãi người lao động, cưỡng bức lao động;  \n- Quấy rối tình dục tại nơi làm việc;  \n- Lợi dụng danh nghĩa dạy nghề, tập nghề để trục lợi, bóc lột sức lao động hoặc lôi kéo, dụ dỗ, ép buộc người học nghề, người tập nghề vào hoạt động trái pháp luật;  \n- Sử dụng lao động chưa qua đào tạo hoặc chưa có chứng chỉ kỹ năng nghề quốc gia đối với các nghề, công việc phải sử dụng lao động đã được đào tạo hoặc phải có chứng chỉ kỹ năng nghề quốc gia;  \n- Lôi kéo, dụ dỗ, hứa hẹn, quảng cáo gian dối hoặc thủ đoạn khác để lừa gạt người lao động hoặc để tuyển dụng người lao động với mục đích mua bán người, bóc lột, cưỡng bức lao động hoặc lợi dụng dịch vụ việc làm, hoạt động đưa người lao động đi làm việc ở nước ngoài theo hợp đồng để thực hiện hành vi trái pháp luật;  \n- Sử dụng lao động chưa thành niên trái pháp luật.  \n\nNguồn: 45/2019/QH14.",
-  "latency_ms": 6379.062199965119,
+  "answer": "Các hành vi bị nghiêm cấm trong lĩnh vực lao động bao gồm: phân biệt đối xử trong lao động; ngược đãi người lao động; cưỡng bức lao động; quấy rối tình dục tại nơi làm việc; lợi dụng danh nghĩa dạy nghề, tập nghề để trục lợi, bóc lột hoặc lôi kéo, dụ dỗ, ép buộc người học nghề, người tập nghề vào hoạt động trái pháp luật; sử dụng lao động chưa qua đào tạo hoặc chưa có chứng chỉ kỹ năng nghề quốc gia đối với các nghề, công việc phải có đào tạo hoặc chứng chỉ; lôi kéo, dụ dỗ, hứa hẹn, quảng cáo gian dối hoặc thủ đoạn khác để lừa gạt người lao động hoặc tuyển dụng người lao động với mục đích mua bán người, bóc lột, cưỡng bức lao động hoặc lợi dụng dịch vụ việc làm, hoạt động đưa người lao động đi làm việc ở nước ngoài theo hợp đồng để thực hiện hành vi trái pháp luật; sử dụng lao động chưa thành niên trái pháp luật.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 1064.9643999931868,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:12:4:0",
@@ -74,5 +74,76 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Phân biệt đối xử trong lao động là hành vi bị nghiêm cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:8:4:0 liệt kê rõ 'Phân biệt đối xử trong lao động' trong nhóm các hành vi bị nghiêm cấm.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Ngược đãi người lao động là hành vi bị nghiêm cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:8:4:0 nêu rõ 'Ngược đãi người lao động' là hành vi bị nghiêm cấm.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cưỡng bức lao động là hành vi bị nghiêm cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:8:4:0 liệt kê 'cưỡng bức lao động' trong danh sách các hành vi bị nghiêm cấm.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quấy rối tình dục tại nơi làm việc là hành vi bị nghiêm cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:8:4:0 xác nhận 'Quấy rối tình dục tại nơi làm việc' là hành vi bị nghiêm cấm.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Lợi dụng danh nghĩa dạy nghề, tập nghề để trục lợi, bóc lột hoặc lôi kéo, dụ dỗ, ép buộc người học nghề, người tập nghề vào hoạt động trái pháp luật là hành vi bị nghiêm cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:8:4:0 mô tả chính xác hành vi này là bị nghiêm cấm.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Sử dụng lao động chưa qua đào tạo hoặc chưa có chứng chỉ kỹ năng nghề quốc gia đối với các nghề, công việc phải có đào tạo hoặc chứng chỉ là hành vi bị nghiêm cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:8:4:0 nêu rõ việc sử dụng lao động không đáp ứng yêu cầu đào tạo/chứng chỉ cho các nghề bắt buộc là hành vi bị cấm.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Lôi kéo, dụ dỗ, hứa hẹn, quảng cáo gian dối hoặc thủ đoạn khác để lừa gạt người lao động hoặc tuyển dụng người lao động với mục đích mua bán người, bóc lột, cưỡng bức lao động hoặc lợi dụng dịch vụ việc làm, hoạt động đưa người lao động đi làm việc ở nước ngoài theo hợp đồng để thực hiện hành vi trái pháp luật là hành vi bị nghiêm cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:8:4:0 liệt kê chi tiết các hành vi lừa gạt và lợi dụng dịch vụ việc làm trái pháp luật này là bị nghiêm cấm.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Sử dụng lao động chưa thành niên trái pháp luật là hành vi bị nghiêm cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:8:4:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:8:4:0 kết thúc danh sách các hành vi bị nghiêm cấm bằng việc nêu rõ 'Sử dụng lao động chưa thành niên trái pháp luật'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/01/2021, nếu cần xác định thời điểm áp dụng một thỏa ước lao động tập thể không ghi ngày hiệu lực, cần truy xuất quy định nào về hiệu lực của thỏa ước?",
-  "answer": "Theo Điều 78 của Luật Lao động 45/2019/QH14, nếu các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 925.9823999600485,
+  "answer": "Theo Điều 78, nếu các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.  \nNguồn: 45/2019/QH14:article:78.",
+  "latency_ms": 809.1155000001891,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:78:26:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Theo Điều 78, nếu các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 45/2019/QH14:45/2019/QH14:article:78:26:0 nêu rõ: 'Trường hợp các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.' Điều này trực tiếp hỗ trợ cho tuyên bố.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

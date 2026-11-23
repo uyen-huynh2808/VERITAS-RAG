@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/01/2021, nếu cần xử lý hợp đồng lao động vô hiệu từng phần, nên truy xuất điều khoản nào của Bộ luật Lao động?",
-  "answer": "Điều 51 quy định cách xử lý hợp đồng lao động bị tuyên bố vô hiệu từng phần.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 3930.182399984915,
+  "answer": "Điều 51 quy định cách xử lý khi hợp đồng lao động bị tuyên bố vô hiệu từng phần.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 5280.2789999987,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:39:13:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 51 quy định cách xử lý khi hợp đồng lao động bị tuyên bố vô hiệu từng phần.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:51:17:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:51:17:0 explicitly states: 'Xử lý hợp đồng lao động vô hiệu Khi hợp đồng lao động bị tuyên bố vô hiệu từng phần thì xử lý như sau...' which directly supports the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

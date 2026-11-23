@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Theo Điều 219 của Bộ luật Lao động, điều kiện hưởng lương hưu trong Luật Bảo hiểm xã hội cũ được sửa đổi theo những nhóm trường hợp nào?",
-  "answer": "Điều 219 quy định các nhóm trường hợp được sửa đổi, bổ sung để hưởng lương hưu như sau:\n\n1. Người lao động có đủ 20 năm đóng bảo hiểm xã hội trở lên và **đủ tuổi** theo khoản 2 hoặc khoản 3 Điều 169 Bộ luật Lao động; hoặc có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm (hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm) do Bộ Lao động‑Thương binh và Xã hội ban hành; hoặc có đủ 15 năm làm việc ở vùng kinh tế‑xã hội đặc biệt khó khăn (kèm phụ cấp khu vực ≥ 0,7) trước ngày 01/01/2021.\n\n2. Người lao động **có tuổi thấp hơn tối đa 10 tuổi** so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 và có 15 năm làm công việc khai thác than trong hầm lò.\n\n3. Người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp khi thực hiện nhiệm vụ được giao.\n\n4. Người lao động thuộc các điểm **đ và e** khoản 1 Điều 2 (các trường hợp đặc biệt) khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, được hưởng lương hưu nếu:\n   - Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 (trừ các luật quân đội, công an, …);\n   - Hoặc có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 3 Điều 169 và có 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm (hoặc làm việc ở vùng khó khăn như trên).  \n\nNguồn: 45/2019/QH14:article:219.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 24968.55819999473,
+  "answer": "Điều 219 quy định các nhóm trường hợp được sửa đổi, bổ sung để hưởng lương hưu như sau:\n\n1. Người lao động có đủ 20 năm đóng bảo hiểm xã hội trở lên và **đủ tuổi** theo khoản 2 hoặc khoản 3 Điều 169 Bộ luật Lao động; hoặc có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm (hoặc làm việc ở vùng khó khăn) theo danh mục do Bộ Lao động‑Thương binh và Xã hội ban hành.  \n2. Người lao động **tuổi thấp hơn tối đa 10 tuổi** so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 và có 15 năm làm công việc khai thác than trong hầm lò.  \n3. Người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp khi thực hiện nhiệm vụ.  \n4. Người lao động thuộc các điểm **đ và e** khoản 1 Điều 2 (cán bộ, công nhân, viên chức quốc phòng…) khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, được hưởng lương hưu nếu:  \n   - Tuổi thấp hơn tối đa 5 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 (trừ các luật đặc thù của Quân đội, Công an, …);  \n   - Hoặc tuổi thấp hơn tối đa 5 tuổi so với tuổi nghỉ hưu quy định tại khoản 3 Điều 169 và có 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc làm việc ở vùng khó khăn (trước ngày 01/01/2021).  \n\nNguồn: 45/2019/QH14, article 219.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 1700.8716999989701,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:219:66:0",
@@ -52,7 +52,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Có tuổi thấp hơn tối đa 10 tuổi so với tuổi quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có từ đủ 15 năm trở lên làm công việc khai thác than trong hầm lò theo quy định của Chính phủ; Người bị nhiễm HIV/AIDS do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao. Đối tượng quy định tại các điểm d, đ và e khoản 1 Điều 2 của Luật này khi nghỉ việc có thời gian đóng bảo hiểm xã hội bắt buộc từ đủ 15 năm trở lên thì được hưởng lương hưu nếu thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 05 tuổi so với tuổi quy định tại khoản 2 Điều 169 của Bộ luật Lao động, trừ trường hợp Luật Sĩ quan Quân đội nhân dân Việt Nam, Luật Công an nhân dân, Luật Cơ yếu, Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng có quy định khác; Có tuổi thấp hơn tối đa 10 tuổi so với tuổi quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có tổng thời gian đóng bảo hiểm xã hội bắt buộc từ đủ 15 năm trở lên khi làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành hoặc làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021; Người bị nhiễm HIV/AIDS do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao. Chính phủ quy định việc hưởng lương hưu đối với trường hợp không xác định được ngày, tháng sinh hoặc mất hồ sơ và các trường hợp đặc biệt khác.",
       "global_page": 34,
-      "score": 0.6510303020477295,
+      "score": 0.6510302424430847,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:64",
@@ -74,5 +74,100 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 219 của Luật số 45/2019/QH14 quy định việc sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội số 58/2014/QH13.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "Passage 45/2019/QH14:45/2019/QH14:article:219:66:0 explicitly states 'Sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội số 58/2014/QH13...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Điều 219 sửa đổi, bổ sung Điều 54 của Luật Bảo hiểm xã hội về điều kiện hưởng lương hưu.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage begins with 'Sửa đổi, bổ sung Điều 54 như sau: Điều 54. Điều kiện hưởng lương hưu'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật Bảo hiểm xã hội, khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, được hưởng lương hưu nếu thuộc một trong các trường hợp quy định.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage states: 'Người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật này... khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên thì được hưởng lương hưu nếu thuộc một trong các trường hợp sau đây'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trong các trường hợp được hưởng lương hưu là đủ tuổi theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage lists: 'Đủ tuổi theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trong các trường hợp được hưởng lương hưu là đủ tuổi theo quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage lists: 'Đủ tuổi theo quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trong các trường hợp được hưởng lương hưu là đủ tuổi theo quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage lists: 'hoặc có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trong các trường hợp được hưởng lương hưu là người lao động có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu của người lao động quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm công việc khai thác than trong hầm lò.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage lists: 'Người lao động có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu của người lao động quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm công việc khai thác than trong hầm lò'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trong các trường hợp được hưởng lương hưu là người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage lists: 'Người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật Bảo hiểm xã hội, khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, được hưởng lương hưu nếu thuộc một trong các trường hợp quy định.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage states: 'Người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật này nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên được hưởng lương hưu khi thuộc một trong các trường hợp sau đây'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trong các trường hợp cho đối tượng điểm đ và e khoản 1 Điều 2 là có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động, trừ trường hợp Luật Sĩ quan Quân đội nhân dân Việt Nam, Luật Công an nhân dân, Luật Cơ yếu, Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng có quy định khác.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage lists: 'Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động, trừ trường hợp Luật Sĩ quan Quân đội nhân dân Việt Nam, Luật Công an nhân dân, Luật Cơ yếu, Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng có quy định khác'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trong các trường hợp cho đối tượng điểm đ và e khoản 1 Điều 2 là có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0"
+        ],
+        "rationale": "The passage lists: 'Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

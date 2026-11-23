@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Theo Bộ luật Lao động, độ tuổi lao động tối thiểu của người lao động là bao nhiêu tuổi?",
   "answer": "Độ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 795.0313999899663,
+  "latency_ms": 531.8584000051487,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:3:1:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Độ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:3:1:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn trực tiếp định nghĩa: 'Độ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

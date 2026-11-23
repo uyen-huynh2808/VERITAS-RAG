@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Khi hợp đồng lao động chấm dứt, trong trường hợp thông thường hai bên phải thanh toán các khoản liên quan đến quyền lợi trong thời hạn bao nhiêu ngày làm việc?",
-  "answer": "Trong thời hạn **14 ngày làm việc** kể từ ngày chấm dứt hợp đồng lao động, hai bên phải thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên.  \nNguồn: 45/2019/QH14:article:48. Nguồn: 45/2019/QH14.",
-  "latency_ms": 16343.752600019798,
+  "answer": "Trong thời hạn **14 ngày làm việc** kể từ ngày chấm dứt hợp đồng lao động, hai bên phải thanh toán đầy đủ các khoản tiền liên quan đến quyền lợi của mỗi bên.  \nNguồn: 45/2019/QH14:article:48.",
+  "latency_ms": 1558.9360000012675,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:48:16:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Trách nhiệm khi chấm dứt hợp đồng lao động Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên, trừ trường hợp sau đây có thể kéo dài nhưng không được quá 30 ngày: Người sử dụng lao động không phải là cá nhân chấm dứt hoạt động; Người sử dụng lao động thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế; Chia, tách, hợp nhất, sáp nhập; bán, cho thuê, chuyển đổi loại hình doanh nghiệp; chuyển nhượng quyền sở hữu, quyền sử dụng tài sản của doanh nghiệp, hợp tác xã; Do thiên tai, hỏa hoạn, địch họa hoặc dịch bệnh nguy hiểm.",
       "global_page": 16,
-      "score": 99.85903751997664,
+      "score": 0.016393497837247663,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:48",
@@ -18,7 +18,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
@@ -27,7 +27,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Loại hợp đồng lao động Hợp đồng lao động phải được giao kết theo một trong các loại sau đây: Hợp đồng lao động không xác định thời hạn là hợp đồng mà trong đó hai bên không xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng; Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng. Khi hợp đồng lao động quy định tại điểm b khoản 1 Điều này hết hạn mà người lao động vẫn tiếp tục làm việc thì thực hiện như sau: Trong thời hạn 30 ngày kể từ ngày hợp đồng lao động hết hạn, hai bên phải ký kết hợp đồng lao động mới; trong thời gian chưa ký kết hợp đồng lao động mới thì quyền, nghĩa vụ và lợi ích của hai bên được thực hiện theo hợp đồng đã giao kết; Nếu hết thời hạn 30 ngày kể từ ngày hợp đồng lao động hết hạn mà hai bên không ký kết hợp đồng lao động mới thì hợp đồng đã giao kết theo quy định tại điểm b khoản 1 Điều này trở thành hợp đồng lao động không xác định thời hạn; Trường hợp hai bên ký kết hợp đồng lao động mới là hợp đồng lao động xác định thời hạn thì cũng chỉ được ký thêm 01 lần, sau đó nếu người lao động vẫn tiếp tục làm việc thì phải ký kết hợp đồng lao động không xác định thời hạn, trừ hợp đồng lao động đối với người được thuê làm giám đốc trong doanh nghiệp có vốn nhà nước và trường hợp quy định tại khoản 1 Điều 149, khoản 2 Điều 151 và khoản 4 Điều 177 của Bộ luật này.",
       "global_page": 7,
-      "score": 68.0448942354163,
+      "score": 0.016077875426575412,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:20",
@@ -35,59 +35,74 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:45:15:0",
-      "article_id": "45/2019/QH14:article:45",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:162:49:0",
+      "article_id": "45/2019/QH14:article:162",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Thông báo chấm dứt hợp đồng lao động Người sử dụng lao động phải thông báo bằng văn bản cho người lao động về việc chấm dứt hợp đồng lao động khi hợp đồng lao động chấm dứt theo quy định của Bộ luật này, trừ trường hợp quy định tại các khoản 4, 5, 6, 7 và 8 Điều 34 của Bộ luật này.",
-      "global_page": 15,
-      "score": 57.83795732559275,
+      "text": "Thời hạn của hợp đồng lao động đối với lao động là người giúp việc gia đình do hai bên thỏa thuận. Một bên có quyền đơn phương chấm dứt hợp đồng lao động bất kỳ khi nào nhưng phải báo trước ít nhất 15 ngày. Hai bên thỏa thuận trong hợp đồng lao động về hình thức trả lương, kỳ hạn trả lương, thời giờ làm việc hằng ngày, chỗ ở.",
+      "global_page": 49,
+      "score": 0.01592426406024232,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:45",
-      "provision_path": "45",
+      "provision_id": "45/2019/QH14:article:162",
+      "provision_path": "162",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:174:52:0",
-      "article_id": "45/2019/QH14:article:174",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:41:14:0",
+      "article_id": "45/2019/QH14:article:41",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Trong một tổ chức của người lao động tại doanh nghiệp không đồng thời có thành viên là người lao động thông thường và thành viên là người lao động trực tiếp tham gia vào quá trình ra quyết định liên quan đến điều kiện lao động, tuyển dụng lao động, kỷ luật lao động, chấm dứt hợp đồng lao động hoặc chuyển người lao động làm công việc khác; Cơ cấu tổ chức, nhiệm kỳ, người đại diện của tổ chức; đ) Nguyên tắc tổ chức, hoạt động; Thể thức thông qua quyết định của tổ chức. Những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức; bầu cử, miễn nhiệm người đứng đầu và thành viên ban lãnh đạo của tổ chức; chia, tách, hợp nhất, sáp nhập, đổi tên, giải thể, liên kết tổ chức; gia nhập Công đoàn Việt Nam; Phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản, tài chính của tổ chức. Việc thu, chi tài chính của tổ chức của người lao động tại doanh nghiệp phải được theo dõi, lưu trữ và định kỳ hằng năm công khai cho thành viên của tổ chức; Kiến nghị và giải quyết kiến nghị của thành viên trong nội bộ tổ chức. Chính phủ quy định chi tiết Điều này.",
-      "global_page": 52,
-      "score": 57.00235812731141,
+      "text": "Nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt hợp đồng lao động trái pháp luật Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động. Sau khi được nhận lại làm việc, người lao động hoàn trả cho người sử dụng lao động các khoản tiền trợ cấp thôi việc, trợ cấp mất việc làm nếu đã nhận của người sử dụng lao động. Trường hợp không còn vị trí, công việc đã giao kết trong hợp đồng lao động mà người lao động vẫn muốn làm việc thì hai bên thỏa thuận để sửa đổi, bổ sung hợp đồng lao động. Trường hợp vi phạm quy định về thời hạn báo trước quy định tại khoản 2 Điều 36 của Bộ luật này thì phải trả một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước. Trường hợp người lao động không muốn tiếp tục làm việc thì ngoài khoản tiền phải trả quy định tại khoản 1 Điều này người sử dụng lao động phải trả trợ cấp thôi việc theo quy định tại Điều 46 của Bộ luật này để chấm dứt hợp đồng lao động. Trường hợp người sử dụng lao động không muốn nhận lại người lao động và người lao động đồng ý thì ngoài khoản tiền người sử dụng lao động phải trả theo quy định tại khoản 1 Điều này và trợ cấp thôi việc theo quy định tại Điều 46 của Bộ luật này, hai bên thỏa thuận khoản tiền bồi thường thêm cho người lao động nhưng ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động để chấm dứt hợp đồng lao động.",
+      "global_page": 14,
+      "score": 0.015530342456206728,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:174",
-      "provision_path": "174",
+      "provision_id": "45/2019/QH14:article:41",
+      "provision_path": "41",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:63:21:0",
-      "article_id": "45/2019/QH14:article:63",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:38:13:0",
+      "article_id": "45/2019/QH14:article:38",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Tổ chức đối thoại tại nơi làm việc Đối thoại tại nơi làm việc là việc chia sẻ thông tin, tham khảo, thảo luận, trao đổi ý kiến giữa người sử dụng lao động với người lao động hoặc tổ chức đại diện người lao động về những vấn đề liên quan đến quyền, lợi ích và mối quan tâm của các bên tại nơi làm việc nhằm tăng cường sự hiểu biết, hợp tác, cùng nỗ lực hướng tới giải pháp các bên cùng có lợi. Người sử dụng lao động phải tổ chức đối thoại tại nơi làm việc trong trường hợp sau đây: Định kỳ ít nhất 01 năm một lần; Khi có yêu cầu của một hoặc các bên; Khi có vụ việc quy định tại điểm a khoản 1 Điều 36, các điều 42, 44, 93, 104, 118 và khoản 1 Điều 128 của Bộ luật này.",
-      "global_page": 21,
-      "score": 55.33397625787537,
+      "text": "Hủy bỏ việc đơn phương chấm dứt hợp đồng lao động Mỗi bên đều có quyền hủy bỏ việc đơn phương chấm dứt hợp đồng lao động trước khi hết thời hạn báo trước nhưng phải thông báo bằng văn bản và phải được bên kia đồng ý.",
+      "global_page": 13,
+      "score": 0.015432731349360915,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:63",
-      "provision_path": "63",
+      "provision_id": "45/2019/QH14:article:38",
+      "provision_path": "38",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:48:16:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn trực tiếp quy định: 'Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

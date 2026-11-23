@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Các nguyên tắc đầu tư quỹ bảo hiểm xã hội được đặt ra để bảo đảm những yêu cầu nào?",
-  "answer": "Nguyên tắc đầu tư quỹ bảo hiểm xã hội được đặt ra để đảm bảo **an toàn, bền vững và hiệu quả**; đồng thời **đa dạng hóa danh mục, cơ cấu và phương thức đầu tư** sao cho phù hợp với năng lực và cơ sở vật chất của tổ chức quỹ.  \n\nNguồn: 41/2024/QH15:article:121.",
-  "latency_ms": 15428.64090000512,
+  "answer": "Nguyên tắc đầu tư quỹ bảo hiểm xã hội phải bảo đảm:\n\n- An toàn, bền vững và hiệu quả;\n- Đa dạng hoá danh mục, cơ cấu và phương thức đầu tư phù hợp với năng lực và cơ sở vật chất của tổ chức;\n- Ưu tiên đầu tư vào trái phiếu Chính phủ, đặc biệt là trái phiếu Chính phủ dài hạn;\n- Thực hiện theo chiến lược đầu tư dài hạn và phương án đầu tư hằng năm.  \n\nNguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.",
+  "latency_ms": 1090.6355999904918,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:121:55:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Nguyên tắc đầu tư Hoạt động đầu tư quỹ bảo hiểm xã hội phải bảo đảm an toàn, bền vững và hiệu quả. Đa dạng hóa danh mục đầu tư, cơ cấu và phương thức đầu tư phù hợp với năng lực và cơ sở vật chất của tổ chức đầu tư quỹ bảo hiểm xã hội; ưu tiên đầu tư vào trái phiếu Chính phủ, nhất là trái phiếu Chính phủ dài hạn. Hoạt động đầu tư quỹ bảo hiểm xã hội thực hiện theo chiến lược đầu tư dài hạn và phương án đầu tư hằng năm.",
       "global_page": 55,
-      "score": 89.7986656548578,
+      "score": 0.01639347797047969,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:121",
@@ -18,7 +18,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
@@ -27,7 +27,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Danh mục đầu tư và phương thức đầu tư Danh mục đầu tư quỹ bảo hiểm xã hội tại thị trường trong nước bao gồm: Công cụ nợ của Chính phủ, bao gồm trái phiếu Chính phủ, tín phiếu Kho bạc Nhà nước, công trái xây dựng Tổ quốc; Trái phiếu chính quyền địa phương, trái phiếu được Chính phủ bảo lãnh; Tiền gửi tại các ngân hàng thương mại nhà nước và ngân hàng thương mại cổ phần có vốn nhà nước trên 50% vốn điều lệ; không thực hiện đầu tư quỹ bảo hiểm xã hội tại các ngân hàng thương mại đang được kiểm soát đặc biệt; Trái phiếu, chứng chỉ tiền gửi của các ngân hàng thương mại nhà nước và ngân hàng thương mại cổ phần có vốn nhà nước trên 50% vốn điều lệ; không thực hiện đầu tư quỹ bảo hiểm xã hội tại các ngân hàng thương mại đang được kiểm soát đặc biệt. Đầu tư quỹ bảo hiểm xã hội tại thị trường quốc tế là trái phiếu Chính phủ. Phương thức đầu tư quỹ bảo hiểm xã hội bao gồm tự đầu tư, ủy thác đầu tư tại thị trường trong nước, thị trường quốc tế. Chính phủ quy định lộ trình đa dạng hóa, tiêu chí danh mục đầu tư, cơ cấu đầu tư và phương thức đầu tư quỹ bảo hiểm xã hội, bảo đảm nguyên tắc quy định tại Điều 121 của Luật này.",
       "global_page": 55,
-      "score": 65.92403753538335,
+      "score": 0.01607786213490611,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:122",
@@ -35,24 +35,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
-      "is_in_force_at_event": false
-    },
-    {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:8:6:0",
-      "article_id": "41/2024/QH15:article:8",
-      "logical_doc_id": "41/2024/QH15",
-      "text": "Hợp tác quốc tế về bảo hiểm xã hội Hợp tác quốc tế về bảo hiểm xã hội được thực hiện theo nguyên tắc các bên cùng có lợi, phù hợp với quy định của pháp luật quốc tế và pháp luật Việt Nam. Khuyến khích hợp tác quốc tế trong việc tăng cường năng lực quản lý và tổ chức thực hiện bảo hiểm xã hội, phát triển hệ thống chính sách bảo hiểm xã hội linh hoạt, đa dạng, đa tầng, hiện đại, hội nhập quốc tế, hướng tới bao phủ toàn dân theo lộ trình phù hợp với điều kiện phát triển kinh tế - xã hội của đất nước, kết hợp hài hòa các nguyên tắc đóng - hưởng, công bằng, bình đẳng, chia sẻ và bền vững. Thúc đẩy đàm phán, ký kết các điều ước quốc tế, thỏa thuận quốc tế về bảo hiểm xã hội để bảo đảm quyền lợi cho người lao động Việt Nam đi làm việc ở nước ngoài, người lao động nước ngoài đến làm việc tại Việt Nam. Trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định về thời gian tham gia bảo hiểm xã hội của người lao động ở Việt Nam và ở nước ngoài được tính để xét điều kiện hưởng chế độ bảo hiểm xã hội thì mức hưởng chế độ bảo hiểm xã hội ở Việt Nam được tính theo thời gian người lao động đã đóng bảo hiểm xã hội tại Việt Nam.",
-      "global_page": 6,
-      "score": 61.49517278322398,
-      "effective_from": "2025-07-01",
-      "effective_to": null,
-      "provision_id": "41/2024/QH15:article:8",
-      "provision_path": "8",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
@@ -61,7 +44,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Nguyên tắc bảo hiểm hưu trí bổ sung Mức đóng bảo hiểm hưu trí bổ sung do người sử dụng lao động và người lao động tự nguyện thỏa thuận. Khoản đóng góp vào quỹ bảo hiểm hưu trí bổ sung được quản lý theo từng tài khoản hưu trí cá nhân. Hoạt động quản lý quỹ bảo hiểm hưu trí bổ sung thực hiện theo nguyên tắc công khai, minh bạch và phải bảo đảm đầu tư theo đúng quy định của pháp luật. Mức chi trả bảo hiểm hưu trí bổ sung được xác định trên cơ sở số dư tài khoản hưu trí cá nhân tại thời điểm chi trả, được tích lũy thông qua hoạt động đầu tư quỹ bảo hiểm hưu trí bổ sung theo nguyên tắc thị trường.",
       "global_page": 56,
-      "score": 61.46618550942402,
+      "score": 0.015924251457809895,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:125",
@@ -69,25 +52,81 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:123:55:0",
-      "article_id": "41/2024/QH15:article:123",
+      "chunk_id": "41/2024/QH15:41/2024/QH15:article:20:13:0",
+      "article_id": "41/2024/QH15:article:20",
       "logical_doc_id": "41/2024/QH15",
-      "text": "Quản lý hoạt động đầu tư quỹ bảo hiểm xã hội Quỹ bảo hiểm xã hội được đầu tư và hạch toán độc lập theo từng quỹ thành phần. Hoạt động đầu tư quỹ phải được kiểm soát, quản lý rủi ro và trích lập dự phòng rủi ro. Chính phủ quy định quy trình kiểm soát, quản lý rủi ro đầu tư, trích lập và sử dụng dự phòng rủi ro. Chương VIII",
-      "global_page": 55,
-      "score": 60.2007679255574,
+      "text": "Thông qua các báo cáo hằng năm về việc thực hiện chính sách, pháp luật bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế; tình hình quản lý và sử dụng các quỹ bảo hiểm xã hội, quỹ bảo hiểm thất nghiệp, quỹ bảo hiểm y tế trước khi cơ quan bảo hiểm xã hội trình cơ quan có thẩm quyền. Quyết định và chịu trách nhiệm trước Chính phủ về danh mục đầu tư, cơ cấu đầu tư và phương thức đầu tư cụ thể của các quỹ bảo hiểm xã hội, quỹ bảo hiểm thất nghiệp, quỹ bảo hiểm y tế trên cơ sở đề nghị của cơ quan bảo hiểm xã hội. Thông qua các nội dung sau đây: Đề án, phương án bảo toàn và tăng trưởng các quỹ bảo hiểm xã hội, quỹ bảo hiểm thất nghiệp, quỹ bảo hiểm y tế; Dự toán hằng năm về thu, chi các quỹ bảo hiểm xã hội, quỹ bảo hiểm thất nghiệp, quỹ bảo hiểm y tế; mức chi tổ chức và hoạt động bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế; báo cáo quyết toán về chi tổ chức và hoạt động bảo hiểm xã hội; chiến lược đầu tư dài hạn trước khi cơ quan bảo hiểm xã hội trình cơ quan có thẩm quyền; Phương án đầu tư hằng năm. Kiến nghị cơ quan nhà nước có thẩm quyền xây dựng, sửa đổi, bổ sung chính sách, pháp luật về bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế, chiến lược phát triển bảo hiểm xã hội, kiện toàn hệ thống tổ chức cơ quan bảo hiểm xã hội, cơ chế quản lý và sử dụng quỹ bảo hiểm xã hội, quỹ bảo hiểm thất nghiệp, quỹ bảo hiểm y tế. Hằng năm, báo cáo Chính phủ, Thủ tướng Chính phủ về kết quả hoạt động, tình hình thực hiện các nhiệm vụ, quyền hạn theo quy định của Luật này. Thực hiện nhiệm vụ, quyền hạn khác do Chính phủ, Thủ tướng Chính phủ giao. Chương III TRỢ CẤP HƯU TRÍ XÃ HỘI",
+      "global_page": 13,
+      "score": 0.015530330023363698,
       "effective_from": "2025-07-01",
       "effective_to": null,
-      "provision_id": "41/2024/QH15:article:123",
-      "provision_path": "123",
+      "provision_id": "41/2024/QH15:article:20",
+      "provision_path": "20",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "41/2024/QH15:41/2024/QH15:article:116:53:0",
+      "article_id": "41/2024/QH15:article:116",
+      "logical_doc_id": "41/2024/QH15",
+      "text": "Quỹ bảo hiểm xã hội Quỹ bảo hiểm xã hội là quỹ tài chính độc lập với ngân sách nhà nước; được hạch toán, kế toán, lập báo cáo tài chính, kiểm toán nội bộ theo quy định của pháp luật về kế toán và các quy định khác của pháp luật có liên quan. Định kỳ 03 năm, Kiểm toán nhà nước thực hiện kiểm toán quỹ bảo hiểm xã hội, hoạt động đầu tư quỹ và báo cáo kết quả với Quốc hội. Theo yêu cầu của Quốc hội, Ủy ban Thường vụ Quốc hội và Chính phủ, quỹ bảo hiểm xã hội được kiểm toán đột xuất. Trường hợp tiến hành hoạt động thanh tra, hoạt động kiểm toán nhà nước về bảo hiểm xã hội, nếu phát hiện chồng chéo, trùng lặp, cơ quan thanh tra phối hợp với cơ quan kiểm toán nhà nước xử lý theo quy định của Luật Thanh tra và Luật Kiểm toán nhà nước, bảo đảm một nội dung hoạt động của tổ chức, cá nhân chỉ là đối tượng của một cơ quan thanh tra hoặc một cơ quan kiểm toán nhà nước; bảo đảm phòng ngừa, phát hiện và xử lý hành vi vi phạm pháp luật về bảo hiểm xã hội.",
+      "global_page": 53,
+      "score": 0.015384642249727565,
+      "effective_from": "2025-07-01",
+      "effective_to": null,
+      "provision_id": "41/2024/QH15:article:116",
+      "provision_path": "116",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2024-06-29",
+      "date_basis": null,
       "is_in_force_at_event": false
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Hoạt động đầu tư quỹ bảo hiểm xã hội phải bảo đảm an toàn, bền vững và hiệu quả.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:121:55:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Hoạt động đầu tư quỹ bảo hiểm xã hội phải bảo đảm an toàn, bền vững và hiệu quả.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hoạt động đầu tư quỹ bảo hiểm xã hội phải đa dạng hóa danh mục đầu tư, cơ cấu và phương thức đầu tư phù hợp với năng lực và cơ sở vật chất của tổ chức đầu tư.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:121:55:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đa dạng hóa danh mục đầu tư, cơ cấu và phương thức đầu tư phù hợp với năng lực và cơ sở vật chất của tổ chức đầu tư quỹ bảo hiểm xã hội'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hoạt động đầu tư quỹ bảo hiểm xã hội ưu tiên đầu tư vào trái phiếu Chính phủ, nhất là trái phiếu Chính phủ dài hạn.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:121:55:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'ưu tiên đầu tư vào trái phiếu Chính phủ, nhất là trái phiếu Chính phủ dài hạn.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hoạt động đầu tư quỹ bảo hiểm xã hội thực hiện theo chiến lược đầu tư dài hạn và phương án đầu tư hằng năm.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:121:55:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Hoạt động đầu tư quỹ bảo hiểm xã hội thực hiện theo chiến lược đầu tư dài hạn và phương án đầu tư hằng năm.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

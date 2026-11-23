@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Theo Luật Giáo dục nghề nghiệp, người học hoàn thành chương trình trung học nghề nhưng không dự thi tốt nghiệp hoặc thi không đạt được cấp loại giấy tờ nào?",
-  "answer": "Người học hoàn thành chương trình trung học nghề nhưng không dự thi tốt nghiệp hoặc thi không đạt yêu cầu sẽ được cấp “giấy chứng nhận hoàn thành chương trình”.  \nNguồn: 124/2025/QH15:article:6.",
-  "latency_ms": 9371.97840004228,
+  "answer": "Người học hoàn thành chương trình trung học nghề nhưng không dự thi tốt nghiệp hoặc thi không đạt yêu cầu sẽ được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp **giấy chứng nhận hoàn thành chương trình**.  \nNguồn: 124/2025/QH15:article:6.",
+  "latency_ms": 803.4129000006942,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:6.3.c:3:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người học hoàn thành chương trình trung học nghề nhưng không dự thi tốt nghiệp hoặc thi không đạt yêu cầu sẽ được cấp giấy chứng nhận hoàn thành chương trình.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:6.3.c:3:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'trường hợp người học không dự thi tốt nghiệp hoặc thi tốt nghiệp không đạt yêu cầu thì được người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp cấp giấy chứng nhận hoàn thành chương trình.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Giấy chứng nhận hoàn thành chương trình được cấp bởi người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:6.3.c:3:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn xác nhận chủ thể cấp giấy tờ là 'người đứng đầu cơ sở hoạt động giáo dục nghề nghiệp'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

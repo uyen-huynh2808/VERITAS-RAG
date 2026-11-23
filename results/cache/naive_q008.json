@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Trong thời hạn bao lâu kể từ ngày thỏa ước lao động tập thể được ký kết, người sử dụng lao động phải gửi một bản đến cơ quan chuyên môn về lao động?",
-  "answer": "Trong thời hạn 10 ngày kể từ ngày thỏa ước lao động tập thể được ký kết, người sử dụng lao động phải gửi 01 bản thỏa ước lao động tập thể đến cơ quan chuyên môn về lao động.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 6989.755199989304,
+  "answer": "Trong thời hạn 10 ngày kể từ ngày thỏa ước lao động tập thể được ký kết, người sử dụng lao động phải gửi một bản thỏa ước lao động tập thể đến cơ quan chuyên môn về lao động.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 662.3353000031784,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:77:26:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Trong thời hạn 10 ngày kể từ ngày thỏa ước lao động tập thể được ký kết, người sử dụng lao động phải gửi một bản thỏa ước lao động tập thể đến cơ quan chuyên môn về lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:77:26:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Trong thời hạn 10 ngày kể từ ngày thỏa ước lao động tập thể được ký kết, người sử dụng lao động tham gia thỏa ước phải gửi 01 bản thỏa ước lao động tập thể đến cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh nơi đặt trụ sở chính.' Điều này khớp hoàn toàn với nội dung câu hỏi và câu trả lời.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

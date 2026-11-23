@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Khi người lao động nữ trở lại làm việc trước khi hết thời gian nghỉ thai sản, tiền lương và trợ cấp thai sản được xử lý thế nào?",
-  "answer": "Khi người lao động nữ trở lại làm việc trước khi hết thời gian nghỉ thai sản, người sử dụng lao động phải trả tiền lương cho những ngày làm việc và người lao động vẫn được tiếp tục hưởng trợ cấp thai sản theo mức quy định.  \n\nNguồn: 45/2019/QH14.",
-  "latency_ms": 19357.54779999843,
+  "answer": "Khi người lao động nữ trở lại làm việc trước khi hết thời gian nghỉ thai sản, người sử dụng lao động phải trả tiền lương cho những ngày làm việc và người lao động vẫn tiếp tục được hưởng trợ cấp thai sản theo mức quy định.  \n\nNguồn: 41/2024/QH15:article:53.",
+  "latency_ms": 4062.2586000099545,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:139:42:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Nghỉ thai sản Lao động nữ được nghỉ thai sản trước và sau khi sinh con là 06 tháng; thời gian nghỉ trước khi sinh không quá 02 tháng. Trường hợp lao động nữ sinh đôi trở lên thì tính từ con thứ 02 trở đi, cứ mỗi con, người mẹ được nghỉ thêm 01 tháng. Trong thời gian nghỉ thai sản, lao động nữ được hưởng chế độ thai sản theo quy định của pháp luật về bảo hiểm xã hội. Hết thời gian nghỉ thai sản theo quy định tại khoản 1 Điều này, nếu có nhu cầu, lao động nữ có thể nghỉ thêm một thời gian không hưởng lương sau khi thỏa thuận với người sử dụng lao động. Trước khi hết thời gian nghỉ thai sản theo quy định tại khoản 1 Điều này, lao động nữ có thể trở lại làm việc khi đã nghỉ ít nhất được 04 tháng nhưng người lao động phải báo trước, được người sử dụng lao động đồng ý và có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền về việc đi làm sớm không có hại cho sức khỏe của người lao động. Trong trường hợp này, ngoài tiền lương của những ngày làm việc do người sử",
       "global_page": 42,
-      "score": 61.34715315329235,
+      "score": 61.337676259745294,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:139",
@@ -24,7 +24,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Bảo đảm việc làm cho lao động nghỉ thai sản Lao động được bảo đảm việc làm cũ khi trở lại làm việc sau khi nghỉ hết thời gian theo quy định tại các khoản 1, 3 và 5 Điều 139 của Bộ luật này mà không bị cắt giảm tiền lương và quyền, lợi ích so với trước khi nghỉ thai sản; trường hợp việc làm cũ không còn thì người sử dụng lao động phải bố trí việc làm khác cho họ với mức lương không thấp hơn mức lương trước khi nghỉ thai sản.",
       "global_page": 43,
-      "score": 57.32437998888151,
+      "score": 57.316754809999345,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:140",
@@ -38,7 +38,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Thời gian nghỉ việc hưởng chế độ thai sản khi sinh con Thời gian nghỉ việc hưởng chế độ thai sản của lao động nữ khi sinh con được thực hiện theo quy định tại khoản 1 Điều 139 của Bộ luật Lao động. Trường hợp lao động nữ trở lại làm việc trước khi hết thời gian nghỉ việc hưởng chế độ thai sản khi sinh con theo quy định tại khoản 4 Điều 139 của Bộ luật Lao động thì được hưởng tiền lương của những ngày làm việc do người sử dụng lao động trả và tiếp tục được hưởng trợ cấp thai sản theo mức quy định tại Điều 59 của Luật này; người sử dụng lao động và người lao động có trách nhiệm đóng bảo hiểm xã hội bắt buộc cho thời gian người lao động trở lại làm việc. Lao động nam đang tham gia bảo hiểm xã hội bắt buộc khi vợ sinh con được nghỉ việc hưởng chế độ thai sản với thời gian như sau: 05 ngày làm việc; 07 ngày làm việc khi vợ sinh con phải phẫu thuật hoặc sinh con dưới 32 tuần tuổi; Trường hợp vợ sinh đôi thì được nghỉ 10 ngày làm việc. Trường hợp sinh ba trở lên thì được nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi; Trường hợp vợ sinh đôi phải phẫu thuật thì được nghỉ 14 ngày làm việc. Trường hợp sinh ba trở lên phải phẫu thuật thì được nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi. Ngày bắt đầu nghỉ việc hưởng chế độ thai sản quy định tại khoản 2 Điều này phải trong khoảng thời gian 60 ngày kể từ ngày vợ sinh con, trường hợp người lao động nghỉ nhiều lần thì ngày bắt đầu nghỉ việc của",
       "global_page": 27,
-      "score": 54.53476051460187,
+      "score": 54.52473807358634,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:53",
@@ -52,7 +52,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Chế độ thai sản của lao động nữ nhờ mang thai hộ Lao động nữ nhờ mang thai hộ đã đóng bảo hiểm xã hội bắt buộc từ đủ 06 tháng trở lên trong thời gian 12 tháng tính đến thời điểm nhận con thì được hưởng chế độ thai sản như sau: Được nghỉ việc hưởng chế độ thai sản từ thời điểm nhận con cho đến khi con đủ 06 tháng tuổi. Trường hợp sinh đôi trở lên thì được nghỉ thêm 01 tháng cho mỗi con tính từ con thứ hai trở đi. Trường hợp lao động nữ nhờ mang thai hộ không nghỉ việc thì ngoài tiền lương còn được hưởng trợ cấp thai sản theo quy định; Trường hợp lao động nữ nhờ mang thai hộ chết hoặc được cơ sở khám bệnh, chữa bệnh xác nhận không đủ sức khỏe để chăm sóc con khi con chưa đủ 06 tháng tuổi thì người chồng của lao động nữ nhờ mang thai hộ hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con đối với thời gian còn lại của lao động nữ nhờ mang thai hộ theo quy định tại khoản 1 Điều này. Trường hợp người chồng của lao động nữ nhờ mang thai hộ hoặc người trực tiếp nuôi dưỡng đang tham gia bảo hiểm xã hội bắt buộc mà không nghỉ việc thì ngoài tiền lương còn được hưởng trợ cấp thai sản đối với thời gian còn lại của lao động nữ nhờ mang thai hộ theo quy định tại khoản 1 Điều này.",
       "global_page": 29,
-      "score": 53.342699264969816,
+      "score": 53.333872937604184,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:55",
@@ -66,7 +66,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "lần cuối cùng phải trong khoảng thời gian 60 ngày đầu kể từ ngày vợ sinh con và tổng thời gian nghỉ việc hưởng chế độ thai sản không quá thời gian quy định tại khoản 2 Điều này. Trường hợp lao động nữ mang thai đôi trở lên mà khi sinh nếu có thai chết trong tử cung, thai chết trong khi chuyển dạ thì thời gian nghỉ việc hưởng chế độ thai sản và trợ cấp một lần khi sinh con được tính theo số thai bao gồm cả con sống, con chết và thai chết. Trường hợp chỉ có mẹ hoặc cả cha và mẹ đều tham gia bảo hiểm xã hội bắt buộc mà mẹ chết sau khi sinh con thì cha hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con đối với thời gian còn lại của người mẹ theo quy định tại khoản 1 Điều này. Trường hợp mẹ tham gia bảo hiểm xã hội bắt buộc nhưng không đủ điều kiện quy định tại khoản 2 hoặc khoản 3 hoặc khoản 5 Điều 50 của Luật này mà chết thì cha hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản cho đến khi con đủ 06 tháng tuổi. Trường hợp cha hoặc người trực tiếp nuôi dưỡng không nghỉ việc theo quy định tại khoản 5 Điều này thì ngoài tiền lương còn được hưởng trợ cấp thai sản đối với thời gian còn lại của người mẹ kể từ ngày liền kề sau ngày người mẹ chết theo quy định tại khoản 1 Điều này. Trường hợp chỉ có cha tham gia bảo hiểm xã hội bắt buộc mà mẹ chết sau khi sinh con hoặc gặp rủi ro sau khi sinh mà không đủ sức khỏe để chăm sóc con theo xác nhận của cơ sở khám bệnh, chữa bệnh thì cha được nghỉ việc hưởng chế độ thai sản cho đến khi con đủ 06 tháng tuổi. Đối với trường hợp lao động nữ sinh con, người lao động nhận nuôi con nuôi dưới 06 tháng tuổi, lao động nữ mang thai hộ khi sinh con, lao động nữ nhờ mang thai hộ thì thời gian nghỉ việc hưởng chế độ thai sản được tính là thời gian đóng bảo hiểm xã hội bắt buộc, người lao động và người sử dụng lao động không phải đóng bảo hiểm xã hội. Đối với các trường hợp khác mà có thời gian nghỉ việc hưởng chế độ thai sản từ 14 ngày làm việc trở lên trong tháng thì thời gian này được tính là thời gian đóng bảo hiểm xã hội bắt buộc, người lao động và người sử dụng lao động không phải đóng bảo hiểm xã hội. Thời gian nghỉ việc hưởng chế độ thai sản quy định tại các khoản 1, 4, 5, 6 và 7 Điều này tính cả ngày nghỉ lễ, tết, ngày nghỉ hằng tuần.",
       "global_page": 28,
-      "score": 48.16151071900325,
+      "score": 48.152533392366315,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:53",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Khi người lao động nữ trở lại làm việc trước khi hết thời gian nghỉ thai sản, người sử dụng lao động phải trả tiền lương cho những ngày làm việc.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:53:27:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:53:27:0 nêu rõ: 'Trường hợp lao động nữ trở lại làm việc trước khi hết thời gian nghỉ việc hưởng chế độ thai sản... thì được hưởng tiền lương của những ngày làm việc do người sử dụng lao động trả'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khi người lao động nữ trở lại làm việc trước khi hết thời gian nghỉ thai sản, người lao động vẫn tiếp tục được hưởng trợ cấp thai sản theo mức quy định.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:53:27:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:53:27:0 nêu rõ: '...và tiếp tục được hưởng trợ cấp thai sản theo mức quy định tại Điều 59 của Luật này'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

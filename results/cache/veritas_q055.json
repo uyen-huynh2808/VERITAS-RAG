@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/01/2026, thẩm quyền bổ nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp công lập và tư thục được xác định theo quy định nào của Luật Giáo dục nghề nghiệp?",
-  "answer": "Theo quy định tại Điều 12, Khoản 2, Điểm a của Luật Giáo dục nghề nghiệp, cơ quan quản lý trực tiếp của cơ sở giáo dục nghề nghiệp công lập có thẩm quyền bổ nhiệm, miễn nhiệm hiệu trưởng; tương tự, thẩm quyền bổ nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục được quy định tại Điều 45, Khoản 13 của cùng Luật.\n\nNguồn: 124/2025/QH15.",
-  "latency_ms": 8947.015699988697,
+  "answer": "Theo Luật Giáo dục nghề nghiệp, thẩm quyền bổ nhiệm hiệu trưởng:\n\n- Đối với cơ sở giáo dục nghề nghiệp công lập được bổ nhiệm trước ngày 01/01/2026: quy định tại Điều 45, khoản 45.12.  \n- Đối với cơ sở giáo dục nghề nghiệp tư thục được công nhận trước ngày 01/01/2026: quy định tại Điều 45, khoản 45.13.  \n\nNguồn: 124/2025/QH15.  \nNguồn: 124/2025/QH15.  \nNguồn: DOCUMENT_ID.",
+  "latency_ms": 1431.5021999937017,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.13:20:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "13. Hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục được công nhận trước ngày 01 tháng 01 năm 2026 được tiếp tục thực hiện nhiệm vụ, quyền hạn đến thời hạn hội đồng trường của cơ sở giáo dục nghề nghiệp tư thục bổ nhiệm hiệu trưởng theo quy định tại Luật này.",
       "global_page": 20,
-      "score": 157.0972237515086,
+      "score": 0.01639351726902051,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.13",
@@ -27,11 +27,28 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "12. Hiệu trưởng, phó hiệu trưởng cơ sở giáo dục nghề nghiệp công lập đã được bổ nhiệm trước ngày 01 tháng 01 năm 2026 thực hiện theo quy định sau đây:",
       "global_page": 20,
-      "score": 126.59862313195701,
+      "score": 0.016129094411063503,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.12",
       "provision_path": "45.12",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.10:19:0",
+      "article_id": "124/2025/QH15:article:45",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "10. Hội đồng quản trị cơ sở giáo dục nghề nghiệp tư thục được công nhận trước ngày 01 tháng 01 năm 2026 được tiếp tục thực hiện nhiệm vụ, quyền hạn đến khi nhà đầu tư của cơ sở giáo dục nghề nghiệp tư thục 07/10/2026, 22:15 about:blank about:blank 19/21",
+      "global_page": 19,
+      "score": 0.015873073157354742,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:45.10",
+      "provision_path": "45.10",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
@@ -44,7 +61,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "a) Đối với trường hợp quyết định công nhận hoặc bổ nhiệm có thời hạn kết thúc từ ngày 01 tháng 01 năm 2026, hiệu trưởng và phó hiệu trưởng tiếp tục thực hiện nhiệm vụ, quyền hạn cho đến khi cơ quan quản lý trực tiếp có quyết định về nhân sự. Trong thời hạn 06 tháng kể từ ngày 01 tháng 01 năm 2026, cơ quan quản lý trực tiếp hoàn thành việc bổ nhiệm hiệu trưởng, phó hiệu trưởng cơ sở giáo dục nghề nghiệp theo quy định của pháp luật;",
       "global_page": 20,
-      "score": 123.49273450406133,
+      "score": 0.015468805991249633,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.12.a",
@@ -56,38 +73,44 @@
       "is_in_force_at_event": true
     },
     {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:12.3:6:0",
-      "article_id": "124/2025/QH15:article:12",
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.14:20:0",
+      "article_id": "124/2025/QH15:article:45",
       "logical_doc_id": "124/2025/QH15",
-      "text": "3. Tiêu chuẩn, nhiệm vụ và quyền hạn; thủ tục, quy trình bổ nhiệm, miễn nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp thực hiện theo quy định của Luật Giáo dục.",
-      "global_page": 6,
-      "score": 117.2283190281672,
+      "text": "14. Hồ sơ đề nghị giải quyết thủ tục hành chính đã được nộp hợp lệ trước ngày 01 tháng 01 năm 2026 và thuộc thẩm quyền của cơ quan được quy định tại Luật số 74/2014/QH13, thì cơ quan có thẩm quyền đó tiếp tục thụ lý, giải quyết theo quy định của pháp luật tại thời điểm nộp hồ sơ, kể cả trong trường hợp thẩm quyền giải quyết thủ tục hành chính đó đã điều chỉnh theo quy định của Luật này. Các cơ sở giáo dục nghề nghiệp đã có quyết định về việc thành lập, cho phép thành lập, chia, tách, sáp nhập cơ sở giáo dục nghề nghiệp, phân hiệu của cơ sở giáo dục nghề nghiệp trước ngày 01 tháng 01 năm 2026 phải đáp ứng quy định chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn 60 tháng kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.",
+      "global_page": 20,
+      "score": 0.015459337317940575,
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:12.3",
-      "provision_path": "12.3",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "effective",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:12.2.a:6:0",
-      "article_id": "124/2025/QH15:article:12",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "a) Cơ quan quản lý trực tiếp cơ sở giáo dục nghề nghiệp công lập bổ nhiệm, miễn nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp công lập;",
-      "global_page": 6,
-      "score": 115.34954656643816,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:12.2.a",
-      "provision_path": "12.2.a",
+      "provision_id": "124/2025/QH15:provision:45.14",
+      "provision_path": "45.14",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
       "date_basis": "effective",
       "is_in_force_at_event": true
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Thẩm quyền bổ nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp công lập được bổ nhiệm trước ngày 01/01/2026 được quy định tại Điều 45, khoản 45.12 của Luật Giáo dục nghề nghiệp.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:45.12:20:0"
+        ],
+        "rationale": "Passage 45.12 explicitly states that the principal and vice-principals of public vocational education institutions appointed before January 1, 2026, are implemented according to the following regulations, confirming the provision's relevance to the appointment authority for public institutions.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Thẩm quyền bổ nhiệm hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục được công nhận trước ngày 01/01/2026 được quy định tại Điều 45, khoản 45.13 của Luật Giáo dục nghề nghiệp.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:45.13:20:0"
+        ],
+        "rationale": "Passage 45.13 explicitly addresses the principal of private vocational education institutions recognized before January 1, 2026, stating they continue to perform duties until the school council appoints a new principal according to the Law, confirming the provision's relevance to the appointment authority for private institutions.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

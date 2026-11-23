@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Thời hạn cho thuê lại lao động đối với một người lao động tối đa là bao lâu?",
-  "answer": "Thời hạn cho thuê lại lao động đối với một người lao động tối đa là 12 tháng.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 9950.994899962097,
+  "answer": "Thời hạn cho thuê lại lao động đối với một người lao động tối đa là 12 tháng.  \nNguồn: 45/2019/QH14:article:53",
+  "latency_ms": 576.4914000028512,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:53:18:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Nguyên tắc hoạt động cho thuê lại lao động Thời hạn cho thuê lại lao động đối với người lao động tối đa là 12 tháng. Bên thuê lại lao động được sử dụng lao động thuê lại trong trường hợp sau đây: Đáp ứng tạm thời sự gia tăng đột ngột về nhu cầu sử dụng lao động trong khoảng thời gian nhất định; Thay thế người lao động trong thời gian nghỉ thai sản, bị tai nạn lao động, bệnh nghề nghiệp hoặc phải thực hiện các nghĩa vụ công dân; Có nhu cầu sử dụng lao động trình độ chuyên môn, kỹ thuật cao. Bên thuê lại lao động không được sử dụng lao động thuê lại trong trường hợp sau đây: Để thay thế người lao động đang trong thời gian thực hiện quyền đình công, giải quyết tranh chấp lao động; Không có thỏa thuận cụ thể về trách nhiệm bồi thường tai nạn lao động, bệnh nghề nghiệp của người lao động thuê lại với doanh nghiệp cho thuê lại lao động; Thay thế người lao động bị cho thôi việc do thay đổi cơ cấu, công nghệ, vì lý do kinh tế hoặc chia, tách, hợp nhất, sáp nhập. Bên thuê lại lao động không được chuyển người lao động thuê lại cho người sử dụng lao động khác; không được sử dụng người lao động thuê lại được cung cấp bởi doanh nghiệp không có Giấy phép hoạt động cho thuê lại lao động.",
       "global_page": 18,
-      "score": 33.591286884267284,
+      "score": 33.61683313192265,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:53",
@@ -24,7 +24,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Thời hạn của giấy phép lao động Thời hạn của giấy phép lao động tối đa là 02 năm, trường hợp gia hạn thì chỉ được gia hạn một lần với thời hạn tối đa là 02 năm.",
       "global_page": 47,
-      "score": 31.460099016033443,
+      "score": 31.548403960308846,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:155",
@@ -38,7 +38,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Hợp đồng cho thuê lại lao động Doanh nghiệp cho thuê lại lao động và bên thuê lại lao động phải ký kết hợp đồng cho thuê lại lao động bằng văn bản và được làm thành 02 bản, mỗi bên giữ 01 bản. Hợp đồng cho thuê lại lao động gồm các nội dung chủ yếu sau đây: Địa điểm làm việc, vị trí việc làm cần sử dụng lao động thuê lại, nội dung cụ thể của công việc, yêu cầu cụ thể đối với người lao động thuê lại; Thời hạn thuê lại lao động; thời gian bắt đầu làm việc của người lao động thuê lại; Thời giờ làm việc, thời giờ nghỉ ngơi, điều kiện an toàn, vệ sinh lao động tại nơi làm việc; Trách nhiệm bồi thường tai nạn lao động, bệnh nghề nghiệp; đ) Nghĩa vụ của mỗi bên đối với người lao động.",
       "global_page": 18,
-      "score": 30.392000569645116,
+      "score": 30.388929509492048,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:55",
@@ -52,7 +52,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Cho thuê lại lao động Cho thuê lại lao động là việc người lao động giao kết hợp đồng lao động với một người sử dụng lao động là doanh nghiệp cho thuê lại lao động, sau đó người lao động được chuyển sang làm việc và chịu sự điều hành của người sử dụng lao động khác mà vẫn duy trì quan hệ lao động với người sử dụng lao động đã giao kết hợp đồng lao động.",
       "global_page": 17,
-      "score": 28.735916672271326,
+      "score": 28.733379845616206,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:52",
@@ -66,7 +66,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Quyền và nghĩa vụ của bên thuê lại lao động Thông báo, hướng dẫn cho người lao động thuê lại biết nội quy lao động và các quy chế khác của mình. Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình. Thỏa thuận với người lao động thuê lại về làm việc vào ban đêm, làm thêm giờ theo quy định của Bộ luật này. Thỏa thuận với người lao động thuê lại và doanh nghiệp cho thuê lại lao động để tuyển dụng chính thức người lao động thuê lại làm việc cho mình trong trường hợp hợp đồng lao động của người lao động thuê lại với doanh nghiệp cho thuê lại lao động chưa chấm dứt. Trả lại người lao động thuê lại không đáp ứng yêu cầu như đã thỏa thuận hoặc vi phạm kỷ luật lao động cho doanh nghiệp cho thuê lại lao động. Cung cấp cho doanh nghiệp cho thuê lại lao động chứng cứ về hành vi vi phạm kỷ luật lao động của người lao động thuê lại để xem xét xử lý kỷ luật lao động.",
       "global_page": 19,
-      "score": 28.034824756442003,
+      "score": 28.032660708591553,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:57",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Thời hạn cho thuê lại lao động đối với một người lao động tối đa là 12 tháng.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:53:18:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn trực tiếp quy định: 'Thời hạn cho thuê lại lao động đối với người lao động tối đa là 12 tháng.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

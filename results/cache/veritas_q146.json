@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2026, nếu cần xác định Pháp lệnh Dân số cũ còn hiệu lực không, cần truy xuất điều khoản nào?",
-  "answer": "Cần tra cứu Điều 30 khoản 3 của Luật (Pháp lệnh Dân số) để xác định việc pháp lệnh Dân số cũ còn hiệu lực hay không.  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 7593.853599973954,
+  "answer": "Cần tra cứu Điều 30 Khoản 3 của Luật 113/2025/QH15 để xác định việc Pháp lệnh Dân số cũ còn hiệu lực hay không.  \nNguồn: 113/2025/QH15.",
+  "latency_ms": 1326.468200000818,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:30.3:12:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "3. Pháp lệnh Dân số số 06/2003/PL-UBTVQH11 đã được sửa đổi, bổ sung theo Pháp lệnh số 07/2025/UBTVQH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành. Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025. CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn 07/10/2026, 22:15 about:blank about:blank 12/12",
       "global_page": 12,
-      "score": 70.01756920276321,
+      "score": 0.016393475365945327,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:30.3",
@@ -18,7 +18,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     },
     {
@@ -27,7 +27,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "1. Luật này có hiệu lực kể từ ngày 01 tháng 7 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.",
       "global_page": 12,
-      "score": 52.317665209740575,
+      "score": 0.016039451891519577,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:30.1",
@@ -35,24 +35,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.2:19:0",
-      "article_id": "124/2025/QH15:article:44",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "2. Khoản 4 và khoản 5 Điều 24, các điều 26, 32, 35, 36, 39 và 42 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
-      "global_page": 19,
-      "score": 49.48684830616722,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:44.2",
-      "provision_path": "44.2",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     },
     {
@@ -61,7 +44,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. Luật Giáo dục nghề nghiệp số 74/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 97/2015/QH13, Luật số 21/2017/QH14, Luật số 43/2019/QH14 và Luật số 84/2025/QH15 (sau đây gọi là Luật Giáo dục nghề nghiệp số 74/2014/QH13) hết hiệu lực từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 2 Điều này và các nội dung liên quan trong Điều 45 Luật này.",
       "global_page": 19,
-      "score": 32.25803337284266,
+      "score": 0.015962646907503365,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:44.1",
@@ -69,7 +52,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     },
     {
@@ -78,7 +61,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Hiệu lực thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này. Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Luật này. Trừ trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Luật này thì đối tượng được ưu đãi được áp dụng mức ưu đãi có lợi nhất.",
       "global_page": 22,
-      "score": 30.240181129523105,
+      "score": 0.015540888673487097,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:50",
@@ -86,8 +69,56 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-06-14",
-      "date_basis": "status",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.2:19:0",
+      "article_id": "124/2025/QH15:article:44",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "2. Khoản 4 và khoản 5 Điều 24, các điều 26, 32, 35, 36, 39 và 42 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
+      "global_page": 19,
+      "score": 0.01531725738580832,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:44.2",
+      "provision_path": "44.2",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cần tra cứu Điều 30 Khoản 3 của Luật 113/2025/QH15 để xác định việc Pháp lệnh Dân số cũ còn hiệu lực hay không.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.3:12:0"
+        ],
+        "rationale": "Passage 113/2025/QH15:113/2025/QH15:provision:30.3:12:0 explicitly states that the old Population Ordinance (Pháp lệnh Dân số) ceases to be effective from the date this Law takes effect, which is the provision needed to determine its status.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Pháp lệnh Dân số số 06/2003/PL-UBTVQH11 đã được sửa đổi, bổ sung theo Pháp lệnh số 07/2025/UBTVQH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.3:12:0"
+        ],
+        "rationale": "The text of the provision directly states that the Population Ordinance No. 06/2003/PL-UBTVQH11, as amended by Ordinance No. 07/2025/UBTVQH15, ceases to be effective from the date this Law takes effect.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật 113/2025/QH15 có hiệu lực kể từ ngày 01 tháng 7 năm 2026.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.1:12:0"
+        ],
+        "rationale": "Passage 113/2025/QH15:113/2025/QH15:provision:30.1:12:0 states that the Law takes effect from July 1, 2026.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Bộ luật Lao động điều chỉnh những nhóm vấn đề chính nào?",
-  "answer": "Bộ luật Lao động quy định các tiêu chuẩn lao động; quyền, nghĩa vụ và trách nhiệm của người lao động, người sử dụng lao động; quyền, nghĩa vụ và trách nhiệm của tổ chức đại diện người lao động tại cơ sở và tổ chức đại diện người sử dụng lao động; cùng với quản lý nhà nước về lao động.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 1211.0797999775968,
+  "answer": "Bộ luật Lao động quy định các tiêu chuẩn lao động; quyền, nghĩa vụ, trách nhiệm của người lao động, người sử dụng lao động; tổ chức đại diện người lao động tại cơ sở và tổ chức đại diện người sử dụng lao động trong quan hệ lao động; các quan hệ khác liên quan trực tiếp đến quan hệ lao động; và quản lý nhà nước về lao động.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 2047.8127999958815,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:1:1:0",
@@ -52,7 +52,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Chính sách của Nhà nước về lao động Bảo đảm quyền và lợi ích hợp pháp, chính đáng của người lao động, người làm việc không có quan hệ lao động; khuyến khích những thỏa thuận bảo đảm cho người lao động có điều kiện thuận lợi hơn so với quy định của pháp luật về lao động. Bảo đảm quyền và lợi ích hợp pháp của người sử dụng lao động, quản lý lao động đúng pháp luật, dân chủ, công bằng, văn minh và nâng cao trách nhiệm xã hội. Tạo điều kiện thuận lợi đối với hoạt động tạo việc làm, tự tạo việc làm, dạy nghề và học nghề để có việc làm; hoạt động sản xuất, kinh doanh thu hút nhiều lao động; áp dụng một số quy định của Bộ luật này đối với người làm việc không có quan hệ lao động. Có chính sách phát triển, phân bố nguồn nhân lực; nâng cao năng suất lao động; đào tạo, bồi dưỡng và nâng cao trình độ, kỹ năng nghề cho người lao động; hỗ trợ duy trì, chuyển đổi nghề nghiệp, việc làm cho người lao động; ưu đãi đối với người lao động có trình độ chuyên môn, kỹ thuật cao đáp ứng yêu cầu của cách mạng công nghiệp, sự nghiệp công nghiệp hóa, hiện đại hóa đất nước. Có chính sách phát triển thị trường lao động, đa dạng các hình thức kết nối cung, cầu lao động. Thúc đẩy người lao động và người sử dụng lao động đối thoại, thương lượng tập thể, xây dựng quan hệ lao động tiến bộ, hài hòa và ổn định. Bảo đảm bình đẳng giới; quy định chế độ lao động và chính sách xã hội nhằm bảo vệ lao động nữ, lao động là người khuyết tật, người lao động cao tuổi, lao động chưa thành niên.",
       "global_page": 2,
-      "score": 0.5811996459960938,
+      "score": 0.5811997652053833,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:4",
@@ -74,5 +74,68 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động quy định tiêu chuẩn lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:1:1:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Bộ luật Lao động quy định tiêu chuẩn lao động...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động quy định quyền, nghĩa vụ, trách nhiệm của người lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:1:1:0"
+        ],
+        "rationale": "Đoạn trích liệt kê 'quyền, nghĩa vụ, trách nhiệm của người lao động...' là một trong các nội dung được quy định.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động quy định quyền, nghĩa vụ, trách nhiệm của người sử dụng lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:1:1:0"
+        ],
+        "rationale": "Đoạn trích liệt kê 'quyền, nghĩa vụ, trách nhiệm của... người sử dụng lao động...' là một trong các nội dung được quy định.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động quy định về tổ chức đại diện người lao động tại cơ sở trong quan hệ lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:1:1:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ phạm vi điều chỉnh bao gồm 'tổ chức đại diện người lao động tại cơ sở... trong quan hệ lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động quy định về tổ chức đại diện người sử dụng lao động trong quan hệ lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:1:1:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ phạm vi điều chỉnh bao gồm 'tổ chức đại diện người sử dụng lao động trong quan hệ lao động'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động quy định các quan hệ khác liên quan trực tiếp đến quan hệ lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:1:1:0"
+        ],
+        "rationale": "Đoạn trích liệt kê 'các quan hệ khác liên quan trực tiếp đến quan hệ lao động' là một nội dung được quy định.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động quy định về quản lý nhà nước về lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:1:1:0"
+        ],
+        "rationale": "Đoạn trích kết thúc bằng việc liệt kê 'quản lý nhà nước về lao động' là một nội dung được quy định.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2021, nếu doanh nghiệp chấm dứt hợp đồng lao động, thời hạn thanh toán các khoản liên quan được tính từ ngày chấm dứt như thế nào?",
-  "answer": "Trong vòng 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên phải thanh toán đầy đủ các khoản tiền liên quan; trong một số trường hợp ngoại lệ (doanh nghiệp không phải là cá nhân chấm dứt hoạt động, thay đổi cơ cấu, thiên tai, dịch bệnh, …) thời hạn có thể kéo dài nhưng không vượt quá 30 ngày.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 11439.911399967968,
+  "answer": "Trong vòng 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên phải thanh toán đầy đủ các khoản tiền liên quan; chỉ trong các trường hợp ngoại lệ (doanh nghiệp không phải là cá nhân chấm dứt hoạt động, thay đổi cơ cấu, thiên tai, dịch bệnh, …) thời hạn có thể kéo dài nhưng không quá 30 ngày.  \n\nNguồn: 45/2019/QH14:article:48.",
+  "latency_ms": 1056.0598000010941,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:48:16:0",
@@ -74,5 +74,52 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:48:16:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:48:16:0 nêu rõ: 'Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Trong các trường hợp ngoại lệ, thời hạn thanh toán có thể kéo dài nhưng không được quá 30 ngày.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:48:16:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:48:16:0 nêu rõ: 'trừ trường hợp sau đây có thể kéo dài nhưng không được quá 30 ngày'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trường hợp ngoại lệ là khi người sử dụng lao động không phải là cá nhân chấm dứt hoạt động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:48:16:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:48:16:0 liệt kê: 'Người sử dụng lao động không phải là cá nhân chấm dứt hoạt động' là một trong các trường hợp ngoại lệ.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trường hợp ngoại lệ là khi người sử dụng lao động thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:48:16:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:48:16:0 liệt kê: 'Người sử dụng lao động thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế' là một trong các trường hợp ngoại lệ.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Một trường hợp ngoại lệ là do thiên tai, hỏa hoạn, địch họa hoặc dịch bệnh nguy hiểm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:48:16:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:48:16:0 liệt kê: 'Do thiên tai, hỏa hoạn, địch họa hoặc dịch bệnh nguy hiểm' là một trong các trường hợp ngoại lệ.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Ngày 01/07/2025, Luật Bảo hiểm xã hội 41/2024/QH15 bắt đầu có hiệu lực từ ngày nào?",
   "answer": "Luật Bảo hiểm xã hội 41/2024/QH15 có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 8380.900299991481,
+  "latency_ms": 886.8934999918565,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:140:62:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Bảo hiểm xã hội 41/2024/QH15 có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:140:62:0"
+        ],
+        "rationale": "The retrieved passage explicitly states: 'Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.' (This Law takes effect from July 1, 2025). This directly supports the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

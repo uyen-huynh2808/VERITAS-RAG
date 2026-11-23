@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Điều 219 sửa điều kiện hưởng lương hưu khi người lao động bị nhiễm HIV do tai nạn rủi ro nghề nghiệp như thế nào?",
-  "answer": "Điều 219 bổ sung người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao vào danh sách các đối tượng được hưởng lương hưu khi nghỉ việc có đủ thời gian đóng bảo hiểm xã hội.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 1600.1487000030465,
+  "answer": "Điều 219 bổ sung rằng người lao động bị nhiễm HIV do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao được coi là một trong các đối tượng đủ điều kiện hưởng lương hưu.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 8440.156600001501,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:219:66:1",
@@ -74,5 +74,21 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 219 bổ sung rằng người lao động bị nhiễm HIV do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao được coi là một trong các đối tượng đủ điều kiện hưởng lương hưu.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:219:66:0",
+          "45/2019/QH14:45/2019/QH14:article:219:66:1"
+        ],
+        "rationale": "Các đoạn trích từ Luật số 45/2019/QH14 (Điều 219) nêu rõ việc sửa đổi, bổ sung Điều 54 của Luật Bảo hiểm xã hội, trong đó liệt kê 'Người bị nhiễm HIV do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao' là một trong các trường hợp đủ điều kiện hưởng lương hưu.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

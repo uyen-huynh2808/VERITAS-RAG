@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Ngày 31/12/2020, Bộ luật Lao động 45/2019/QH14 đã có hiệu lực thi hành chưa?",
-  "answer": "Không, vào ngày 31/12/2020 Bộ luật Lao động 45/2019/QH14 chưa có hiệu lực thi hành (hiệu lực bắt đầu từ ngày 01/01/2021).  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 8032.573100004811,
+  "answer": "Không, vào ngày 31/12/2020 Bộ luật Lao động 45/2019/QH14 chưa có hiệu lực thi hành; hiệu lực bắt đầu từ ngày 01/01/2021.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 705.185500002699,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Vào ngày 31/12/2020, Bộ luật Lao động 45/2019/QH14 chưa có hiệu lực thi hành.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Vì hiệu lực bắt đầu từ 01/01/2021, nên vào ngày 31/12/2020 (trước đó một ngày) văn bản này chưa có hiệu lực.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2021, nếu hợp đồng lao động đã ký trước đó có điều kiện thuận lợi hơn cho người lao động nhưng không trái Bộ luật mới, nguyên tắc tiếp tục thực hiện được áp dụng thế nào?",
-  "answer": "Các hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã ký trước ngày Bộ luật mới có hiệu lực, nếu nội dung không trái quy định của Bộ luật và có quyền lợi, điều kiện thuận lợi hơn cho người lao động, sẽ được tiếp tục thực hiện, trừ khi các bên thỏa thuận sửa đổi, bổ sung để phù hợp với quy định mới.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 15099.73000001628,
+  "answer": "Các hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã ký trước ngày Bộ luật có hiệu lực, nếu có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật mới, sẽ được tiếp tục thực hiện, trừ khi các bên có thỏa thuận sửa đổi, bổ sung để phù hợp với quy định của Bộ luật mới.  \nNguồn: 45/2019/QH14:article:220.",
+  "latency_ms": 840.7955000002403,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động số 45/2019/QH14 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Hiệu lực thi hành Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các hợp đồng lao động, thỏa ước lao động tập thể, và các thỏa thuận hợp pháp đã giao kết trước ngày Bộ luật có hiệu lực sẽ được tiếp tục thực hiện nếu có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật mới.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích quy định: 'Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã giao kết có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật này được tiếp tục thực hiện...'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Việc tiếp tục thực hiện các văn bản nêu trên bị loại trừ trong trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật mới.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu ngoại lệ: '...trừ trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật này.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

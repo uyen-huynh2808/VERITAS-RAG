@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Nếu vợ sinh ba trở lên, thời gian nghỉ của lao động nam được tính thêm như thế nào từ con thứ ba trở đi?",
   "answer": "Nếu vợ sinh ba trở lên, lao động nam được nghỉ thêm 03 ngày làm việc cho mỗi đứa con, tính từ con thứ ba trở đi.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 20197.166099969763,
+  "latency_ms": 992.6271000003908,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:53:27:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Thời gian nghỉ việc hưởng chế độ thai sản khi sinh con Thời gian nghỉ việc hưởng chế độ thai sản của lao động nữ khi sinh con được thực hiện theo quy định tại khoản 1 Điều 139 của Bộ luật Lao động. Trường hợp lao động nữ trở lại làm việc trước khi hết thời gian nghỉ việc hưởng chế độ thai sản khi sinh con theo quy định tại khoản 4 Điều 139 của Bộ luật Lao động thì được hưởng tiền lương của những ngày làm việc do người sử dụng lao động trả và tiếp tục được hưởng trợ cấp thai sản theo mức quy định tại Điều 59 của Luật này; người sử dụng lao động và người lao động có trách nhiệm đóng bảo hiểm xã hội bắt buộc cho thời gian người lao động trở lại làm việc. Lao động nam đang tham gia bảo hiểm xã hội bắt buộc khi vợ sinh con được nghỉ việc hưởng chế độ thai sản với thời gian như sau: 05 ngày làm việc; 07 ngày làm việc khi vợ sinh con phải phẫu thuật hoặc sinh con dưới 32 tuần tuổi; Trường hợp vợ sinh đôi thì được nghỉ 10 ngày làm việc. Trường hợp sinh ba trở lên thì được nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi; Trường hợp vợ sinh đôi phải phẫu thuật thì được nghỉ 14 ngày làm việc. Trường hợp sinh ba trở lên phải phẫu thuật thì được nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi. Ngày bắt đầu nghỉ việc hưởng chế độ thai sản quy định tại khoản 2 Điều này phải trong khoảng thời gian 60 ngày kể từ ngày vợ sinh con, trường hợp người lao động nghỉ nhiều lần thì ngày bắt đầu nghỉ việc của",
       "global_page": 27,
-      "score": 172.25795579480112,
+      "score": 0.01639351102950426,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:53",
@@ -18,7 +18,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
@@ -27,7 +27,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Nghỉ thai sản Lao động nữ được nghỉ thai sản trước và sau khi sinh con là 06 tháng; thời gian nghỉ trước khi sinh không quá 02 tháng. Trường hợp lao động nữ sinh đôi trở lên thì tính từ con thứ 02 trở đi, cứ mỗi con, người mẹ được nghỉ thêm 01 tháng. Trong thời gian nghỉ thai sản, lao động nữ được hưởng chế độ thai sản theo quy định của pháp luật về bảo hiểm xã hội. Hết thời gian nghỉ thai sản theo quy định tại khoản 1 Điều này, nếu có nhu cầu, lao động nữ có thể nghỉ thêm một thời gian không hưởng lương sau khi thỏa thuận với người sử dụng lao động. Trước khi hết thời gian nghỉ thai sản theo quy định tại khoản 1 Điều này, lao động nữ có thể trở lại làm việc khi đã nghỉ ít nhất được 04 tháng nhưng người lao động phải báo trước, được người sử dụng lao động đồng ý và có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền về việc đi làm sớm không có hại cho sức khỏe của người lao động. Trong trường hợp này, ngoài tiền lương của những ngày làm việc do người sử",
       "global_page": 42,
-      "score": 70.12260728780606,
+      "score": 0.016129076573146384,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:139",
@@ -35,7 +35,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": true
     },
     {
@@ -44,7 +44,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Chế độ thai sản của lao động nữ nhờ mang thai hộ Lao động nữ nhờ mang thai hộ đã đóng bảo hiểm xã hội bắt buộc từ đủ 06 tháng trở lên trong thời gian 12 tháng tính đến thời điểm nhận con thì được hưởng chế độ thai sản như sau: Được nghỉ việc hưởng chế độ thai sản từ thời điểm nhận con cho đến khi con đủ 06 tháng tuổi. Trường hợp sinh đôi trở lên thì được nghỉ thêm 01 tháng cho mỗi con tính từ con thứ hai trở đi. Trường hợp lao động nữ nhờ mang thai hộ không nghỉ việc thì ngoài tiền lương còn được hưởng trợ cấp thai sản theo quy định; Trường hợp lao động nữ nhờ mang thai hộ chết hoặc được cơ sở khám bệnh, chữa bệnh xác nhận không đủ sức khỏe để chăm sóc con khi con chưa đủ 06 tháng tuổi thì người chồng của lao động nữ nhờ mang thai hộ hoặc người trực tiếp nuôi dưỡng được nghỉ việc hưởng chế độ thai sản để chăm sóc con đối với thời gian còn lại của lao động nữ nhờ mang thai hộ theo quy định tại khoản 1 Điều này. Trường hợp người chồng của lao động nữ nhờ mang thai hộ hoặc người trực tiếp nuôi dưỡng đang tham gia bảo hiểm xã hội bắt buộc mà không nghỉ việc thì ngoài tiền lương còn được hưởng trợ cấp thai sản đối với thời gian còn lại của lao động nữ nhờ mang thai hộ theo quy định tại khoản 1 Điều này.",
       "global_page": 29,
-      "score": 67.61099283534213,
+      "score": 0.01587305528806477,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:55",
@@ -52,42 +52,57 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:110:51:0",
-      "article_id": "41/2024/QH15:article:110",
+      "chunk_id": "41/2024/QH15:41/2024/QH15:article:50:26:0",
+      "article_id": "41/2024/QH15:article:50",
       "logical_doc_id": "41/2024/QH15",
-      "text": "Trợ cấp tuất một lần Người đang tham gia bảo hiểm xã hội tự nguyện hoặc đang bảo lưu thời gian đóng bảo hiểm xã hội hoặc đang hưởng lương hưu hoặc đang tạm dừng hưởng lương hưu khi chết thì thân nhân được hưởng trợ cấp tuất một lần. Mức trợ cấp tuất một lần đối với thân nhân của người đang tham gia bảo hiểm xã hội tự nguyện hoặc đang bảo lưu thời gian đóng bảo hiểm xã hội được tính theo số năm đã đóng bảo hiểm xã hội, cứ mỗi năm tính như sau: Bằng 1,5 lần của mức bình quân thu nhập làm căn cứ đóng bảo hiểm xã hội cho những năm đóng bảo hiểm xã hội trước năm 2014. Trường hợp thời gian đóng bảo hiểm xã hội có cả trước và sau năm 2014 mà thời gian đóng trước năm 2014 có tháng lẻ thì những tháng lẻ đó được chuyển sang giai đoạn đóng bảo hiểm xã hội từ năm 2014 trở đi; Bằng 02 lần của mức bình quân thu nhập làm căn cứ đóng bảo hiểm xã hội cho các năm đóng bảo hiểm xã hội từ năm 2014 trở đi; Bằng số tiền đã đóng đối với trường hợp người lao động có thời gian đóng chưa đủ 60 tháng. Trường hợp người có cả thời gian đóng bảo hiểm xã hội bắt buộc và bảo hiểm xã hội tự nguyện thì mức hưởng trợ cấp tuất một lần tối thiểu bằng 03 lần của mức bình quân tiền lương và thu nhập làm căn cứ đóng bảo hiểm xã hội. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng lương hưu hoặc đang tạm dừng hưởng lương hưu chết được tính theo thời gian đã hưởng lương hưu và được quy định như sau: Trường hợp chết trong 02 tháng đầu thì mức trợ cấp tuất một lần bằng 48 tháng lương hưu của tháng đang hưởng; Trường hợp chết từ tháng thứ ba trở đi thì cứ mỗi tháng mức trợ cấp tuất một lần giảm 0,5 tháng lương hưu so với mức trợ cấp quy định tại điểm a khoản này nhưng không thấp hơn 03 tháng lương hưu của tháng đang hưởng.",
-      "global_page": 51,
-      "score": 57.559782032509204,
+      "text": "Đối tượng và điều kiện hưởng chế độ thai sản Đối tượng quy định tại các điểm a, b, c, d, i, k, l, m và n khoản 1 và khoản 2 Điều 2 của Luật này được hưởng chế độ thai sản khi thuộc một trong các trường hợp sau đây: Lao động nữ mang thai; Lao động nữ sinh con; Lao động nữ mang thai hộ; Lao động nữ nhờ mang thai hộ; đ) Người lao động nhận nuôi con nuôi dưới 06 tháng tuổi; Người lao động sử dụng các biện pháp tránh thai mà các biện pháp đó phải được thực hiện tại cơ sở khám bệnh, chữa bệnh; Lao động nam đang tham gia bảo hiểm xã hội bắt buộc có vợ sinh con, vợ mang thai hộ sinh con. Đối tượng quy định tại các điểm b, c, d và đ khoản 1 Điều này phải đóng bảo hiểm xã hội bắt buộc từ đủ 06 tháng trở lên trong thời gian 12 tháng liền kề trước khi sinh con hoặc nhận con khi nhờ mang thai hộ hoặc nhận nuôi con nuôi dưới 06 tháng tuổi. Đối tượng quy định tại điểm b và điểm c khoản 1 Điều này đã đóng bảo hiểm xã hội bắt buộc từ đủ 12 tháng trở lên mà khi mang thai phải nghỉ việc để dưỡng thai theo chỉ định của người hành nghề khám bệnh, chữa bệnh thuộc cơ sở khám bệnh, chữa bệnh thì phải đóng bảo hiểm xã hội bắt buộc từ đủ 03 tháng trở lên trong thời gian 12 tháng liền kề trước khi sinh con. Đối tượng đủ điều kiện quy định tại khoản 2 hoặc khoản 3 hoặc khoản 5 Điều này mà chấm dứt hợp đồng lao động, hợp đồng làm việc hoặc thôi việc trước thời điểm sinh con hoặc nhận con khi nhờ mang thai hộ hoặc nhận nuôi con nuôi dưới 06 tháng tuổi thì vẫn được hưởng chế độ thai sản theo quy định tại các điều 53, 54, 55 và 56 và các khoản 1, 2 và 3 Điều 58 của Luật này. Thời gian hưởng chế độ thai sản không được tính là thời gian đóng bảo hiểm xã hội. Đối tượng quy định tại điểm b khoản 1 Điều này đã đóng bảo hiểm xã hội bắt buộc từ đủ 06 tháng trở lên trong thời gian 24 tháng liền kề trước khi sinh con đối với trường hợp phải nghỉ việc để điều trị vô sinh.",
+      "global_page": 26,
+      "score": 0.015625033106475537,
       "effective_from": "2025-07-01",
       "effective_to": null,
-      "provision_id": "41/2024/QH15:article:110",
-      "provision_path": "110",
+      "provision_id": "41/2024/QH15:article:50",
+      "provision_path": "50",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:89:44:0",
-      "article_id": "41/2024/QH15:article:89",
+      "chunk_id": "41/2024/QH15:41/2024/QH15:article:52:27:0",
+      "article_id": "41/2024/QH15:article:52",
       "logical_doc_id": "41/2024/QH15",
-      "text": "Mức trợ cấp tuất một lần Mức trợ cấp tuất một lần đối với thân nhân của đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này bằng mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội nhân với số năm đóng bảo hiểm xã hội nhưng không thấp hơn 03 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội. Mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội để tính trợ cấp tuất một lần thực hiện theo quy định tại Điều 72 của Luật này tính đến thời điểm dừng đóng. Mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội được quy định như sau: Bằng 1,5 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho những năm đóng bảo hiểm xã hội trước năm 2014. Trường hợp thời gian đóng bảo hiểm xã hội có cả trước và sau năm 2014 mà thời gian đóng trước năm 2014 có tháng lẻ thì những tháng lẻ đó được chuyển sang giai đoạn đóng bảo hiểm xã hội từ năm 2014 trở đi; Bằng 02 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho các năm đóng bảo hiểm xã hội từ năm 2014 trở đi. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng lương hưu hoặc đang tạm dừng hưởng lương hưu chết được tính theo thời gian đã hưởng lương hưu và được quy định như sau: Trường hợp chết trong 02 tháng đầu thì mức trợ cấp tuất một lần bằng 48 tháng lương hưu của tháng đang hưởng; Trường hợp chết từ tháng thứ ba trở đi thì cứ mỗi tháng mức trợ cấp tuất một lần giảm 0,5 tháng lương hưu so với mức trợ cấp quy định tại điểm a khoản này nhưng không thấp hơn 03 tháng lương hưu của tháng đang hưởng. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đã nghỉ việc hưởng bảo hiểm xã hội một lần trước khi chết bằng 03 tháng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng của tháng đang hưởng. Mức tham chiếu dùng để tính trợ cấp tuất một lần là mức tham chiếu tại tháng mà đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này chết. Chính phủ quy định việc giải quyết chế độ tử tuất đối với trường hợp người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng chưa nghỉ việc hoặc còn bảo lưu thời gian đóng bảo hiểm xã hội và người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đồng thời là người đang hưởng lương hưu.",
-      "global_page": 44,
-      "score": 55.83186033773843,
+      "text": "Thời gian nghỉ việc hưởng chế độ thai sản khi sảy thai, phá thai, thai chết trong tử cung, thai chết trong khi chuyển dạ, thai ngoài tử cung Thời gian nghỉ việc hưởng chế độ thai sản khi sảy thai, phá thai, thai chết trong tử cung, thai chết trong khi chuyển dạ, thai ngoài tử cung do người hành nghề khám bệnh, chữa bệnh thuộc cơ sở khám bệnh, chữa bệnh chỉ định nhưng tối đa theo quy định sau đây: 10 ngày nếu thai dưới 05 tuần tuổi; 20 ngày nếu thai từ đủ 05 tuần tuổi đến dưới 13 tuần tuổi; 40 ngày nếu thai từ đủ 13 tuần tuổi đến dưới 22 tuần tuổi; 50 ngày nếu thai từ đủ 22 tuần tuổi trở lên. Trường hợp lao động nữ mang thai từ đủ 22 tuần tuổi trở lên đủ điều kiện quy định tại khoản 2 hoặc khoản 3 hoặc khoản 5 Điều 50 của Luật này mà bị sảy thai, phá thai, thai chết trong tử cung, thai chết trong khi chuyển dạ thì lao động nữ và người chồng được nghỉ việc hưởng chế độ thai sản như trường hợp lao động nữ sinh con. Thời gian nghỉ việc hưởng chế độ thai sản quy định tại khoản 1 Điều này tính cả ngày nghỉ lễ, tết, ngày nghỉ hằng tuần.",
+      "global_page": 27,
+      "score": 0.014978386746991984,
       "effective_from": "2025-07-01",
       "effective_to": null,
-      "provision_id": "41/2024/QH15:article:89",
-      "provision_path": "89",
+      "provision_id": "41/2024/QH15:article:52",
+      "provision_path": "52",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Nếu vợ sinh ba trở lên, lao động nam được nghỉ thêm 03 ngày làm việc cho mỗi đứa con, tính từ con thứ ba trở đi.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:53:27:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:53:27:0 nêu rõ: 'Trường hợp sinh ba trở lên thì được nghỉ thêm 03 ngày làm việc cho mỗi con tính từ con thứ ba trở đi'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

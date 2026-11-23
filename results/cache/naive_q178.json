@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Bảo hiểm xã hội 41/2024/QH15 sửa Luật An toàn, vệ sinh lao động về tiền sinh lời từ hoạt động đầu tư của quỹ bằng cách dẫn chiếu đến những điều nào của Luật Bảo hiểm xã hội?",
-  "answer": "Tiền sinh lời của hoạt động đầu tư từ quỹ được quy định tại Điều 120 và Điều 121 của Luật Bảo hiểm xã hội.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 880.6117000058293,
+  "answer": "Luật Bảo hiểm xã hội được dẫn chiếu tới Điều 120 và Điều 121 để quy định tiền sinh lời từ hoạt động đầu tư của quỹ.  \nNguồn: 41/2024/QH15.",
+  "latency_ms": 683.6257000104524,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:139:61:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Bảo hiểm xã hội được dẫn chiếu tới Điều 120 và Điều 121 để quy định tiền sinh lời từ hoạt động đầu tư của quỹ.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "The retrieved passage explicitly states: 'b) Tiền sinh lời của hoạt động đầu tư từ quỹ theo quy định tại Điều 120 và Điều 121 của Luật Bảo hiểm xã hội;' which directly supports the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

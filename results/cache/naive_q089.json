@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một thỏa ước lao động tập thể được ký ngày 01/01/2021 nhưng các bên thỏa thuận ngày hiệu lực là 10/01/2021; tại 05/01/2021 thỏa ước đã có hiệu lực chưa?",
-  "answer": "Theo Điều 78, ngày có hiệu lực của thỏa ước lao động tập thể do các bên thỏa thuận; nếu không thỏa thuận thì có hiệu lực kể từ ngày ký kết. Vì các bên đã thỏa thuận ngày hiệu lực là 10/01/2021, nên vào ngày 05/01/2021 thỏa ước chưa có hiệu lực.  \nNguồn: 45/2019/QH14:article:78",
-  "latency_ms": 10435.12679997366,
+  "answer": "Không, thỏa ước lao động tập thể chưa có hiệu lực vào ngày 05/01/2021 vì các bên đã thỏa thuận ngày hiệu lực là 10/01/2021; theo quy định, thỏa ước có hiệu lực kể từ ngày các bên thỏa thuận nếu có thỏa thuận ngày hiệu lực.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 912.5821000052383,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:78:26:0",
@@ -74,5 +74,42 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.75,
+    "claims": [
+      {
+        "claim": "Thỏa ước lao động tập thể chưa có hiệu lực vào ngày 05/01/2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Passage states the effective date is as agreed by the parties. Since the agreement is 10/01/2021, it is not effective on 05/01/2021.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các bên đã thỏa thuận ngày hiệu lực là 10/01/2021.",
+        "evidence_chunk_ids": [],
+        "rationale": "The specific date 10/01/2021 is part of the question's premise, not found in the retrieved legal text.",
+        "verdict": "insufficient"
+      },
+      {
+        "claim": "Theo quy định, ngày có hiệu lực của thỏa ước lao động tập thể do các bên thỏa thuận và được ghi trong thỏa ước.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "The passage explicitly states: 'Ngày có hiệu lực của thỏa ước lao động tập thể do các bên thỏa thuận và được ghi trong thỏa ước.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Trường hợp các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "The passage explicitly states: 'Trường hợp các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

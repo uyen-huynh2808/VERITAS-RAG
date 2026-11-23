@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2026, một cơ sở giáo dục nghề nghiệp đã có quyết định thành lập trước ngày này phải đáp ứng chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn chuyển tiếp bao lâu?",
-  "answer": "Cơ sở giáo dục nghề nghiệp phải đáp ứng chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn **60 tháng** kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 7148.981699952856,
+  "answer": "Cơ sở giáo dục nghề nghiệp phải đáp ứng chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn **60 tháng** kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành (từ 01/01/2026).  \n\nNguồn: 124/2025/QH15.",
+  "latency_ms": 1652.6002000027802,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.14:20:0",
@@ -10,62 +10,11 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "14. Hồ sơ đề nghị giải quyết thủ tục hành chính đã được nộp hợp lệ trước ngày 01 tháng 01 năm 2026 và thuộc thẩm quyền của cơ quan được quy định tại Luật số 74/2014/QH13, thì cơ quan có thẩm quyền đó tiếp tục thụ lý, giải quyết theo quy định của pháp luật tại thời điểm nộp hồ sơ, kể cả trong trường hợp thẩm quyền giải quyết thủ tục hành chính đó đã điều chỉnh theo quy định của Luật này. Các cơ sở giáo dục nghề nghiệp đã có quyết định về việc thành lập, cho phép thành lập, chia, tách, sáp nhập cơ sở giáo dục nghề nghiệp, phân hiệu của cơ sở giáo dục nghề nghiệp trước ngày 01 tháng 01 năm 2026 phải đáp ứng quy định chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn 60 tháng kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.",
       "global_page": 20,
-      "score": 195.24209070970278,
+      "score": 0.016393515877393978,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.14",
       "provision_path": "45.14",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "effective",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:16.3:7:0",
-      "article_id": "124/2025/QH15:article:16",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "3. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành chuẩn cơ sở giáo dục nghề nghiệp; hướng dẫn việc áp dụng, đánh giá mức độ đáp ứng chuẩn cơ sở giáo dục nghề nghiệp. Chương III 07/10/2026, 22:15 about:blank about:blank 7/21",
-      "global_page": 7,
-      "score": 97.34816246137581,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:16.3",
-      "provision_path": "16.3",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "effective",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.12.a:20:0",
-      "article_id": "124/2025/QH15:article:45",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "a) Đối với trường hợp quyết định công nhận hoặc bổ nhiệm có thời hạn kết thúc từ ngày 01 tháng 01 năm 2026, hiệu trưởng và phó hiệu trưởng tiếp tục thực hiện nhiệm vụ, quyền hạn cho đến khi cơ quan quản lý trực tiếp có quyết định về nhân sự. Trong thời hạn 06 tháng kể từ ngày 01 tháng 01 năm 2026, cơ quan quản lý trực tiếp hoàn thành việc bổ nhiệm hiệu trưởng, phó hiệu trưởng cơ sở giáo dục nghề nghiệp theo quy định của pháp luật;",
-      "global_page": 20,
-      "score": 89.35728860680968,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:45.12.a",
-      "provision_path": "45.12.a",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "effective",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:7.4:4:0",
-      "article_id": "124/2025/QH15:article:7",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "4. Loại hình cơ sở giáo dục nghề nghiệp, việc chuyển đổi, công nhận cơ sở giáo dục nghề nghiệp, điều kiện, thủ tục, thẩm quyền thành lập hoặc cho phép thành lập, thu hồi quyết định thành lập hoặc cho phép thành lập, thay đổi địa điểm đào tạo, sáp nhập, chia, tách, giải thể cơ sở giáo dục nghề nghiệp thực hiện theo quy định của Luật Giáo dục.",
-      "global_page": 4,
-      "score": 83.33065094749355,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:7.4",
-      "provision_path": "7.4",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
@@ -78,7 +27,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "13. Hiệu trưởng cơ sở giáo dục nghề nghiệp tư thục được công nhận trước ngày 01 tháng 01 năm 2026 được tiếp tục thực hiện nhiệm vụ, quyền hạn đến thời hạn hội đồng trường của cơ sở giáo dục nghề nghiệp tư thục bổ nhiệm hiệu trưởng theo quy định tại Luật này.",
       "global_page": 20,
-      "score": 75.64309328437339,
+      "score": 0.016039482011785344,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.13",
@@ -88,6 +37,72 @@
       "issued_date": "2025-12-10",
       "date_basis": "effective",
       "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.12.a:20:0",
+      "article_id": "124/2025/QH15:article:45",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "a) Đối với trường hợp quyết định công nhận hoặc bổ nhiệm có thời hạn kết thúc từ ngày 01 tháng 01 năm 2026, hiệu trưởng và phó hiệu trưởng tiếp tục thực hiện nhiệm vụ, quyền hạn cho đến khi cơ quan quản lý trực tiếp có quyết định về nhân sự. Trong thời hạn 06 tháng kể từ ngày 01 tháng 01 năm 2026, cơ quan quản lý trực tiếp hoàn thành việc bổ nhiệm hiệu trưởng, phó hiệu trưởng cơ sở giáo dục nghề nghiệp theo quy định của pháp luật;",
+      "global_page": 20,
+      "score": 0.015962673341518362,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:45.12.a",
+      "provision_path": "45.12.a",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.9:19:0",
+      "article_id": "124/2025/QH15:article:45",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "9. Hội đồng trường của cơ sở giáo dục nghề nghiệp công lập kết thúc hoạt động, có trách nhiệm bàn giao toàn bộ hồ sơ, tài liệu có liên quan cho hiệu trưởng và hiệu trưởng báo cáo cơ quan quản lý trực tiếp (báo cáo Bộ Giáo dục và Đào tạo đối với các cơ sở giáo dục nghề nghiệp không có cơ quan quản lý trực tiếp) trong thời hạn 06 tháng kể từ ngày 01 tháng 01 năm 2026.",
+      "global_page": 19,
+      "score": 0.015540916697867797,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:45.9",
+      "provision_path": "45.9",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.12:20:0",
+      "article_id": "124/2025/QH15:article:45",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "12. Hiệu trưởng, phó hiệu trưởng cơ sở giáo dục nghề nghiệp công lập đã được bổ nhiệm trước ngày 01 tháng 01 năm 2026 thực hiện theo quy định sau đây:",
+      "global_page": 20,
+      "score": 0.015317284881156693,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:45.12",
+      "provision_path": "45.12",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cơ sở giáo dục nghề nghiệp đã có quyết định thành lập trước ngày 01/01/2026 phải đáp ứng chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn 60 tháng kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:45.14:20:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ các cơ sở giáo dục nghề nghiệp đã có quyết định thành lập trước ngày 01/01/2026 phải đáp ứng quy định chuẩn trong thời hạn 60 tháng kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

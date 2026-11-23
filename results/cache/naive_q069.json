@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Nếu thỏa ước lao động tập thể ghi rõ ngày hiệu lực muộn hơn ngày ký, tại ngày ký có thể coi toàn bộ nội dung thỏa ước đã có hiệu lực chưa?",
-  "answer": "Không, nếu thỏa ước lao động tập thể ghi rõ ngày hiệu lực muộn hơn ngày ký thì nội dung thỏa ước chỉ có hiệu lực kể từ ngày đã thỏa thuận, không có hiệu lực tại ngày ký. Nguồn: 45/2019/QH14:article:78.",
-  "latency_ms": 9340.40530002676,
+  "answer": "Không, nếu thỏa ước lao động tập thể ghi rõ ngày hiệu lực muộn hơn ngày ký, thì nội dung thỏa ước chỉ có hiệu lực kể từ ngày đã thỏa thuận, không có hiệu lực tại ngày ký.  \nNguồn: 45/2019/QH14:article:78.",
+  "latency_ms": 632.5131000048714,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:78:26:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Ngày có hiệu lực của thỏa ước lao động tập thể do các bên thỏa thuận và được ghi trong thỏa ước.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Ngày có hiệu lực của thỏa ước lao động tập thể do các bên thỏa thuận và được ghi trong thỏa ước.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Trường hợp các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Trường hợp các bên không thỏa thuận ngày có hiệu lực thì thỏa ước lao động tập thể có hiệu lực kể từ ngày ký kết.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nếu thỏa ước lao động tập thể ghi rõ ngày hiệu lực muộn hơn ngày ký, thì nội dung thỏa ước chỉ có hiệu lực kể từ ngày đã thỏa thuận, không có hiệu lực tại ngày ký.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:78:26:0"
+        ],
+        "rationale": "Đoạn trích quy định ngày hiệu lực do các bên thỏa thuận và ghi trong thỏa ước; chỉ khi không có thỏa thuận thì mới có hiệu lực từ ngày ký. Do đó, nếu có thỏa thuận ngày hiệu lực khác (muộn hơn), hiệu lực bắt đầu từ ngày đó, không phải ngày ký.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

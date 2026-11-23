@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Cung cấp dịch vụ công nghệ số bao gồm những hoạt động tiêu biểu nào được liệt kê trong Luật?",
   "answer": "Cung cấp dịch vụ công nghệ số bao gồm các hoạt động tiêu biểu: tư vấn, thiết kế, cài đặt, tích hợp, quản lý, vận hành, đào tạo, số hóa, xử lý dữ liệu, bảo hành, bảo trì, sửa chữa, tân trang, xuất bản, phân phối sản phẩm công nghệ số; cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ và các dịch vụ công nghệ số khác.  \n\nNguồn: 71/2025/QH15.",
-  "latency_ms": 16012.630400015041,
+  "latency_ms": 1395.3539000067394,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:30:13:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Hoạt động phát triển thị trường cho doanh nghiệp công nghệ số Hoạt động phát triển thị trường cho doanh nghiệp công nghệ số: Cung cấp thông tin thị trường, nhu cầu, xu hướng phát triển của công nghệ, tiêu chuẩn và các chuỗi cung ứng quốc tế về sản phẩm, dịch vụ công nghệ số; Nâng cao năng lực tổ chức sản xuất, chất lượng sản phẩm, dịch vụ công nghệ số đáp ứng tiêu chuẩn, quy chuẩn, yêu cầu kỹ thuật trong nước và quốc tế; Tuyên truyền quảng bá các sản phẩm, dịch vụ công nghệ số Việt Nam trên các phương tiện truyền thông; Thúc đẩy chuyển đổi số trong hoạt động công nghiệp công nghệ số; đ) Tổ chức các hoạt động kết nối cung cầu cho doanh nghiệp công nghệ số với các tổ chức, cá nhân trong và ngoài nước, ưu tiên các sản phẩm, dịch vụ có lợi thế cạnh tranh mà trong nước sản xuất được; Thúc đẩy hợp tác, liên kết giữa các doanh nghiệp công nghệ số, viện, trường để hình thành hệ sinh thái sản xuất sản phẩm, cung cấp dịch vụ công nghệ số; Hỗ trợ người dân tiếp cận, sử dụng sản phẩm, dịch vụ công nghệ số sản xuất trong nước; Hỗ trợ doanh nghiệp, cá nhân cung cấp thông tin, quảng bá, giới thiệu, trao đổi, giao dịch sản phẩm, dịch vụ công nghệ số; Các biện pháp khác nhằm phát triển thị trường cho doanh nghiệp công nghệ số. Các hoạt động phát triển thị trường cho doanh nghiệp công nghệ số quy định tại khoản 1 Điều này được thực hiện từ nguồn tài chính cho phát triển công nghiệp công nghệ số quy định tại Điều 11 của Luật này.",
       "global_page": 13,
-      "score": 31.621803358354953,
+      "score": 31.61001386923021,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:30",
@@ -24,7 +24,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "12. Dịch vụ dân số là các hoạt động phục vụ công tác dân số, bao gồm cung cấp thông tin, dữ liệu dân số; truyền thông, vận động, giáo dục về dân số; cung cấp dịch vụ chăm sóc sức khỏe sinh sản, kế hoạch hóa gia đình, dịch vụ nâng cao chất lượng dân số, dịch vụ chăm sóc người cao tuổi và các hoạt động khác theo quy định của pháp luật.",
       "global_page": 2,
-      "score": 29.663233494876543,
+      "score": 29.65284530344203,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:2.12",
@@ -38,7 +38,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Hoạt động công nghiệp công nghệ số Hoạt động công nghiệp công nghệ số bao gồm sản xuất sản phẩm công nghệ số và cung cấp dịch vụ công nghệ số. Sản xuất sản phẩm công nghệ số là việc thực hiện một hoặc một số công việc nghiên cứu và phát triển, thiết kế, lắp ráp, chế tạo, thử nghiệm, kiểm thử sản phẩm công nghệ số và các công việc khác để sản xuất ra các sản phẩm công nghệ số sau: Sản phẩm phần cứng là sản phẩm thiết bị công nghệ số, bộ phận của thiết bị công nghệ số, bao gồm: máy tính, thiết bị mạng, thiết bị ngoại vi; thiết bị viễn thông; thiết bị đa phương tiện; thiết bị truyền dẫn; thiết bị điện tử; thiết bị điện tử tích hợp công nghệ số; bộ phận và cụm linh kiện, linh kiện điện tử, chip bán dẫn và các sản phẩm phần cứng khác; Sản phẩm phần mềm là tập hợp các hướng dẫn, lệnh, dữ liệu số được thiết kế để điều khiển thiết bị công nghệ số thực hiện chức năng nhất định, bao gồm: phần mềm hệ thống; phần mềm ứng dụng; phần mềm tiện ích; phần mềm công cụ; phần mềm nền tảng số và các phần mềm khác; Sản phẩm nội dung số là thông tin được tạo ra, xử lý, lưu trữ và phân phối dưới dạng dữ liệu số, phục vụ mục đích giải trí, giáo dục, truyền thông, thương mại hoặc các nhu cầu xã hội khác. Sản phẩm nội dung số bao gồm: văn bản, dữ liệu số, hình ảnh, bản ghi âm, bản ghi hình hoặc các định dạng số khác. Cung cấp dịch vụ công nghệ số là việc thực hiện một hoặc một số hoạt động: tư vấn, thiết kế, cài đặt, tích hợp, quản lý, vận hành, đào tạo, số hóa, xử lý dữ liệu, bảo hành, bảo trì, sửa chữa, tân trang, xuất bản, phân phối sản phẩm công nghệ số; cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ và dịch vụ công nghệ số khác. Chính phủ quy định chi tiết Điều này.",
       "global_page": 5,
-      "score": 28.228856916064625,
+      "score": 28.216328847819792,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:13",
@@ -52,7 +52,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Giải thích từ ngữ Công nghệ số là tập hợp các phương pháp khoa học, quy trình công nghệ, công cụ kỹ thuật để sản xuất, truyền đưa, thu thập, xử lý, lưu trữ, trao đổi thông tin, dữ liệu số và số hóa thế giới thực. Công nghiệp công nghệ số là ngành kinh tế - kỹ thuật dựa trên sự kết hợp của khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số nhằm tạo ra các sản phẩm, dịch vụ công nghệ số; là bước phát triển tiếp theo của công nghiệp công nghệ thông tin. Thiết bị công nghệ số là thiết bị được sử dụng để sản xuất, truyền đưa, thu thập, xử lý, lưu trữ, trao đổi thông tin, dữ liệu số, số hóa thế giới thực. Nhân lực công nghiệp công nghệ số là người có trình độ, kỹ năng, kiến thức chuyên môn công nghệ số tham gia hoạt động sản xuất sản phẩm công nghệ số, cung cấp dịch vụ công nghệ số, quản lý hoạt động công nghiệp công nghệ số. Doanh nghiệp công nghệ số là doanh nghiệp sản xuất sản phẩm công nghệ số, cung cấp dịch vụ công nghệ số. Khu công nghệ số tập trung là khu chức năng, tập trung các hoạt động nghiên cứu và phát triển, hỗ trợ, đào tạo, thúc đẩy đổi mới sáng tạo, ươm tạo công nghệ số và doanh nghiệp công nghệ số, sản xuất và kinh doanh sản phẩm, dịch vụ công nghệ số, cung cấp hạ tầng, cung ứng dịch vụ cho các tổ chức, doanh nghiệp, cá nhân và các hoạt động khác trong khu. picture NHỮNG QUY ĐỊNH CHUNG",
       "global_page": 1,
-      "score": 28.196939033475946,
+      "score": 28.18514158694714,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:3",
@@ -66,7 +66,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Quản lý, thúc đẩy phát triển dữ liệu số trong hoạt động công nghiệp công nghệ số Nhà nước có chính sách quản lý, thúc đẩy phát triển dữ liệu số trong hoạt động công nghiệp công nghệ số. Tổ chức, doanh nghiệp, cá nhân cung cấp sản phẩm, dịch vụ công nghệ số không được áp đặt, gây trở ngại thương mại, kỹ thuật và biện pháp khác nhằm ngăn cản khách hàng thực hiện lưu trữ dữ liệu số được",
       "global_page": 11,
-      "score": 25.397031300566127,
+      "score": 25.386498883181492,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:26",
@@ -74,5 +74,148 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động tư vấn.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'tư vấn' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động thiết kế.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'thiết kế' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động cài đặt.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'cài đặt' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động tích hợp.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'tích hợp' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động quản lý.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'quản lý' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động vận hành.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'vận hành' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động đào tạo.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'đào tạo' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động số hóa.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'số hóa' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động xử lý dữ liệu.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'xử lý dữ liệu' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động bảo hành.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'bảo hành' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động bảo trì.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'bảo trì' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động sửa chữa.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'sửa chữa' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động tân trang.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'tân trang' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động xuất bản sản phẩm công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'xuất bản' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động phân phối sản phẩm công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê 'phân phối sản phẩm công nghệ số' là một trong các hoạt động của việc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm việc cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ 'cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ' là một hoạt động của cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm các dịch vụ công nghệ số khác.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản kết thúc danh sách bằng 'và dịch vụ công nghệ số khác'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

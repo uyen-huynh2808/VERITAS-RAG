@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Hợp đồng lao động bị coi là vô hiệu toàn bộ trong những trường hợp nào?",
-  "answer": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi:\n\n- Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật;  \n- Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này;  \n- Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm.  \n\nNguồn: 45/2019/QH14.",
-  "latency_ms": 1300.0850999960676,
+  "answer": "- Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật;  \n- Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này;  \n- Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm.  \n\nNguồn: 45/2019/QH14.",
+  "latency_ms": 1178.6466000048677,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:49:17:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Hợp đồng lao động vô hiệu Hợp đồng lao động vô hiệu toàn bộ trong trường hợp sau đây: Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật; Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này; Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm. Hợp đồng lao động vô hiệu từng phần khi nội dung của phần đó vi phạm pháp luật nhưng không ảnh hưởng đến các phần còn lại của hợp đồng.",
       "global_page": 17,
-      "score": 63.67282609419856,
+      "score": 0.016340592476535975,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:49",
@@ -18,41 +18,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
-      "is_in_force_at_event": false
-    },
-    {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:51:17:0",
-      "article_id": "45/2019/QH14:article:51",
-      "logical_doc_id": "45/2019/QH14",
-      "text": "Xử lý hợp đồng lao động vô hiệu Khi hợp đồng lao động bị tuyên bố vô hiệu từng phần thì xử lý như sau: Quyền, nghĩa vụ và lợi ích của hai bên được giải quyết theo thỏa ước lao động tập thể đang áp dụng; trường hợp không có thỏa ước lao động tập thể thì thực hiện theo quy định của pháp luật; Hai bên tiến hành sửa đổi, bổ sung phần của hợp đồng lao động bị tuyên bố vô hiệu để phù hợp với thỏa ước lao động tập thể hoặc pháp luật về lao động. Khi hợp đồng lao động bị tuyên bố vô hiệu toàn bộ thì quyền, nghĩa vụ và lợi ích của người lao động được giải quyết theo quy định của pháp luật; trường hợp do ký sai thẩm quyền thì hai bên ký lại. Chính phủ quy định chi tiết Điều này. Mục 5. CHO THUÊ LẠI LAO ĐỘNG",
-      "global_page": 17,
-      "score": 57.14458542384216,
-      "effective_from": "2021-01-01",
-      "effective_to": null,
-      "provision_id": "45/2019/QH14:article:51",
-      "provision_path": "51",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2019-11-20",
-      "date_basis": "issued",
-      "is_in_force_at_event": false
-    },
-    {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:86:28:0",
-      "article_id": "45/2019/QH14:article:86",
-      "logical_doc_id": "45/2019/QH14",
-      "text": "Thỏa ước lao động tập thể vô hiệu Thỏa ước lao động tập thể vô hiệu từng phần khi một hoặc một số nội dung trong thỏa ước lao động tập thể vi phạm pháp luật. Thỏa ước lao động tập thể vô hiệu toàn bộ thuộc một trong các trường hợp sau đây: Toàn bộ nội dung thỏa ước lao động tập thể vi phạm pháp luật; Người ký kết không đúng thẩm quyền;",
-      "global_page": 28,
-      "score": 43.277421178640395,
-      "effective_from": "2021-01-01",
-      "effective_to": null,
-      "provision_id": "45/2019/QH14:article:86",
-      "provision_path": "86",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
@@ -61,7 +27,7 @@
       "logical_doc_id": "45/2019/QH14",
       "text": "Xử lý thỏa ước lao động tập thể vô hiệu Khi thỏa ước lao động tập thể bị tuyên bố vô hiệu thì quyền, nghĩa vụ và lợi ích của các bên ghi trong thỏa ước lao động tập thể tương ứng với toàn bộ hoặc phần bị tuyên bố vô hiệu được giải quyết theo quy định của pháp luật và các thỏa thuận hợp pháp trong hợp đồng lao động.",
       "global_page": 29,
-      "score": 33.439038050114306,
+      "score": 0.01618194448481401,
       "effective_from": "2021-01-01",
       "effective_to": null,
       "provision_id": "45/2019/QH14:article:88",
@@ -69,25 +35,98 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:42:14:0",
-      "article_id": "45/2019/QH14:article:42",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:51:17:0",
+      "article_id": "45/2019/QH14:article:51",
       "logical_doc_id": "45/2019/QH14",
-      "text": "Nghĩa vụ của người sử dụng lao động trong trường hợp thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế Những trường hợp sau đây được coi là thay đổi cơ cấu, công nghệ: Thay đổi cơ cấu tổ chức, tổ chức lại lao động; Thay đổi quy trình, công nghệ, máy móc, thiết bị sản xuất, kinh doanh gắn với ngành, nghề sản xuất, kinh doanh của người sử dụng lao động; Thay đổi sản phẩm hoặc cơ cấu sản phẩm. Những trường hợp sau đây được coi là vì lý do kinh tế: Khủng hoảng hoặc suy thoái kinh tế; Thực hiện chính sách, pháp luật của Nhà nước khi cơ cấu lại nền kinh tế hoặc thực hiện cam kết quốc tế.",
-      "global_page": 14,
-      "score": 32.293641796057265,
+      "text": "Xử lý hợp đồng lao động vô hiệu Khi hợp đồng lao động bị tuyên bố vô hiệu từng phần thì xử lý như sau: Quyền, nghĩa vụ và lợi ích của hai bên được giải quyết theo thỏa ước lao động tập thể đang áp dụng; trường hợp không có thỏa ước lao động tập thể thì thực hiện theo quy định của pháp luật; Hai bên tiến hành sửa đổi, bổ sung phần của hợp đồng lao động bị tuyên bố vô hiệu để phù hợp với thỏa ước lao động tập thể hoặc pháp luật về lao động. Khi hợp đồng lao động bị tuyên bố vô hiệu toàn bộ thì quyền, nghĩa vụ và lợi ích của người lao động được giải quyết theo quy định của pháp luật; trường hợp do ký sai thẩm quyền thì hai bên ký lại. Chính phủ quy định chi tiết Điều này. Mục 5. CHO THUÊ LẠI LAO ĐỘNG",
+      "global_page": 17,
+      "score": 0.01587304456504533,
       "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "45/2019/QH14:article:42",
-      "provision_path": "42",
+      "provision_id": "45/2019/QH14:article:51",
+      "provision_path": "51",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2019-11-20",
-      "date_basis": "issued",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:86:28:0",
+      "article_id": "45/2019/QH14:article:86",
+      "logical_doc_id": "45/2019/QH14",
+      "text": "Thỏa ước lao động tập thể vô hiệu Thỏa ước lao động tập thể vô hiệu từng phần khi một hoặc một số nội dung trong thỏa ước lao động tập thể vi phạm pháp luật. Thỏa ước lao động tập thể vô hiệu toàn bộ thuộc một trong các trường hợp sau đây: Toàn bộ nội dung thỏa ước lao động tập thể vi phạm pháp luật; Người ký kết không đúng thẩm quyền;",
+      "global_page": 28,
+      "score": 0.015625027127861166,
+      "effective_from": "2021-01-01",
+      "effective_to": null,
+      "provision_id": "45/2019/QH14:article:86",
+      "provision_path": "86",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2019-11-20",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:50:17:0",
+      "article_id": "45/2019/QH14:article:50",
+      "logical_doc_id": "45/2019/QH14",
+      "text": "Thẩm quyền tuyên bố hợp đồng lao động vô hiệu Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu.",
+      "global_page": 17,
+      "score": 0.015198157738431693,
+      "effective_from": "2021-01-01",
+      "effective_to": null,
+      "provision_id": "45/2019/QH14:article:50",
+      "provision_path": "50",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2019-11-20",
+      "date_basis": null,
       "is_in_force_at_event": false
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:49:17:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ một trong các trường hợp hợp đồng lao động vô hiệu toàn bộ là 'Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi người giao kết hợp đồng lao động không đúng thẩm quyền.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:49:17:0"
+        ],
+        "rationale": "Đoạn văn liệt kê trường hợp 'Người giao kết hợp đồng lao động không đúng thẩm quyền' là một trong các trường hợp hợp đồng lao động vô hiệu toàn bộ.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi người giao kết hợp đồng lao động vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:49:17:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ trường hợp 'vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này' là một trong các trường hợp hợp đồng lao động vô hiệu toàn bộ.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:49:17:0"
+        ],
+        "rationale": "Đoạn văn liệt kê trường hợp 'Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm' là một trong các trường hợp hợp đồng lao động vô hiệu toàn bộ.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

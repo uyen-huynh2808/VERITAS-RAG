@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Bảo hiểm xã hội 41/2024/QH15 sửa Luật An toàn, vệ sinh lao động về đối tượng áp dụng chế độ tai nạn lao động, bệnh nghề nghiệp dựa trên nhóm đối tượng nào của Điều 2 Luật Bảo hiểm xã hội?",
-  "answer": "Đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp được quy định là **người lao động tham gia bảo hiểm xã hội bắt buộc theo các điểm a, b, c, d, đ, e, i và l khoản 1 Điều 2** của Luật Bảo hiểm xã hội.  \n\nNguồn: 41/2024/QH15:article:139.",
-  "latency_ms": 1411.1695000319742,
+  "answer": "Nhóm “người lao động tham gia bảo hiểm xã hội bắt buộc” được quy định làm đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp.  \nNguồn: 41/2024/QH15:article:139.",
+  "latency_ms": 780.3696999908425,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:139:61:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Bảo hiểm xã hội 41/2024/QH15 sửa đổi, bổ sung Luật An toàn, vệ sinh lao động số 84/2015/QH13.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động số 84/2015/QH13 như sau'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp là người lao động tham gia bảo hiểm xã hội bắt buộc theo quy định tại các điểm a, b, c, d, đ, e, i và l khoản 1 Điều 2 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp theo quy định tại Mục này là người lao động tham gia bảo hiểm xã hội bắt buộc theo quy định tại các điểm a, b, c, d, đ, e, i và l khoản 1 Điều 2... của Luật Bảo hiểm xã hội.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp bao gồm người sử dụng lao động quy định tại khoản 3 Điều 2 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: '...và người sử dụng lao động quy định tại khoản 3 Điều 2 của Luật Bảo hiểm xã hội.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

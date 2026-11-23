@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Nguồn tài chính cho phát triển công nghiệp công nghệ số gồm những nhóm nguồn nào?",
-  "answer": "Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm:\n\n1. Ngân sách nhà nước cho khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số theo quy định của pháp luật về ngân sách nhà nước;  \n2. Ngân sách nhà nước chi đầu tư phát triển và chi thường xuyên cho các hoạt động kinh tế theo quy định của pháp luật về ngân sách nhà nước;  \n3. Quỹ hỗ trợ đầu tư theo quy định của pháp luật về đầu tư;  \n4. Vốn vay, đóng góp, tài trợ, đầu tư của doanh nghiệp, tổ chức, cá nhân trong và ngoài nước, bao gồm Quỹ phát triển khoa học và công nghệ của doanh nghiệp và các quỹ, nguồn tài chính hợp pháp khác theo quy định của pháp luật.  \n\nNguồn: 71/2025/QH15.Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm:\n\n1. Ngân sách nhà nước cho khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số theo quy định của pháp luật về ngân sách nhà nước;  \n2. Ngân sách nhà nước chi đầu tư phát triển và chi thường xuyên cho các hoạt động kinh tế theo quy định của pháp luật về ngân sách nhà nước;  \n3. Quỹ hỗ trợ đầu tư theo quy định của pháp luật về đầu tư;  \n4. Vốn vay, đóng góp, tài trợ, đầu tư của doanh nghiệp, tổ chức, cá nhân trong và ngoài nước, bao gồm Quỹ phát triển khoa học và công nghệ của doanh nghiệp và các quỹ, nguồn tài chính hợp pháp khác theo quy định của pháp luật.  \n\nNguồn: 71/2025/QH15.",
-  "latency_ms": 14320.671999943443,
+  "answer": "Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm:\n\n1. Ngân sách nhà nước cho khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số theo quy định của pháp luật về ngân sách nhà nước; khoa học, công nghệ và đổi mới sáng tạo; chuyển đổi số.  \n2. Ngân sách nhà nước chi đầu tư phát triển và chi thường xuyên cho các hoạt động kinh tế theo quy định của pháp luật về ngân sách nhà nước; Quỹ hỗ trợ đầu tư theo quy định của pháp luật về đầu tư.  \n3. Vốn vay, đóng góp, tài trợ, đầu tư của doanh nghiệp, tổ chức, cá nhân trong và ngoài nước, bao gồm Quỹ phát triển khoa học và công nghệ của doanh nghiệp và các quỹ, nguồn tài chính hợp pháp khác theo quy định của pháp luật.  \n\nNguồn: 71/2025/QH15.",
+  "latency_ms": 860.0077999872155,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:11:4:0",
@@ -24,7 +24,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Đầu tư, thu hút nguồn lực phát triển hạ tầng công nghiệp công nghệ số Hoạt động đầu tư xây dựng hạ tầng công nghiệp công nghệ số là ngành, nghề đặc biệt ưu đãi đầu tư, được hưởng ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế; đất đai và pháp luật khác có liên quan. Nhà nước ưu tiên bố trí nguồn vốn ngân sách để đầu tư xây dựng hạ tầng công nghiệp công nghệ số thiết yếu, dùng chung như sau: Cơ sở nghiên cứu, thiết kế, sản xuất thử nghiệm sản phẩm, dịch vụ công nghệ số; Phòng thí nghiệm trọng điểm dùng chung quốc gia về công nghệ số; Cơ sở đo kiểm, thử nghiệm, đánh giá sản phẩm, dịch vụ công nghệ số; Trung tâm dữ liệu; đ) Khu công nghệ số tập trung; Hạ tầng công nghiệp công nghệ số thiết yếu, dùng chung khác. Hạ tầng công nghiệp công nghệ số được nhà nước đầu tư quy định tại khoản 2 Điều này là một loại tài sản kết cấu hạ tầng và được quản lý, khai thác, vận hành theo quy định của pháp luật về quản lý, sử dụng tài sản công. Tổ chức, doanh nghiệp được nhập khẩu dây chuyền công nghệ, thiết bị, máy móc, công cụ đã qua sử dụng phục vụ hoạt động đào tạo, nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ số đáp ứng tiêu chí do Bộ trưởng Bộ Khoa học và Công nghệ quy định. Chính phủ quy định chi tiết Điều này.",
       "global_page": 9,
-      "score": 0.6545101404190063,
+      "score": 0.6545102000236511,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:21",
@@ -66,7 +66,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Hệ thống thông tin quốc gia, cơ sở dữ liệu công nghiệp công nghệ số Hệ thống thông tin quốc gia về công nghiệp công nghệ số do Bộ Khoa học và Công nghệ xây dựng, duy trì, nâng cấp và quản lý phục vụ công tác quản lý nhà nước về công nghiệp công nghệ số; kết nối, chia sẻ dữ liệu với các cơ sở dữ liệu quốc gia, cơ sở dữ liệu của Bộ, cơ quan ngang Bộ, địa phương. Cơ sở dữ liệu công nghiệp công nghệ số thuộc Hệ thống thông tin quốc gia về công nghiệp công nghệ số, bao gồm các thông tin sau: Thông tin chung, thông tin về nhân lực, sản phẩm, dịch vụ công nghệ số, báo cáo tài chính công khai của doanh nghiệp công nghệ số; Cơ quan, tổ chức, cá nhân, cơ sở nghiên cứu, cơ sở giáo dục đại học, cơ sở giáo dục nghề nghiệp có hoạt động, liên quan đến công nghiệp công nghệ số, doanh nghiệp công nghệ số; Sản phẩm, dịch vụ công nghệ số; sản phẩm, dịch vụ công nghệ số trọng điểm; sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao; sản phẩm công nghệ số đã qua sử dụng thuộc Danh mục hàng hóa cấm nhập khẩu; nguyên liệu, vật liệu, thiết bị, máy móc, công cụ cho công nghiệp bán dẫn được khuyến khích đầu tư phát triển; sản phẩm, dịch vụ ứng dụng công nghệ số được cấp phép thử nghiệm có kiểm soát; Thông tin về khu công nghệ số tập trung; đ) Hệ thống trí tuệ nhân tạo rủi ro cao; hệ thống trí tuệ nhân tạo tác động lớn; sản phẩm công nghệ số tạo ra bởi trí tuệ nhân tạo phải có dấu hiệu nhận dạng; Thông tin về các dự án đầu tư, thuê, mua sắm sản phẩm, dịch vụ công nghệ số của cơ quan nhà nước đã triển khai; nhu cầu, kế hoạch đầu tư, thuê, mua sắm sản phẩm, dịch vụ công nghệ số của cơ quan nhà nước",
       "global_page": 14,
-      "score": 0.6221866607666016,
+      "score": 0.6221867799758911,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:34",
@@ -74,5 +74,60 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm ngân sách nhà nước cho khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số theo quy định của pháp luật về ngân sách nhà nước; khoa học, công nghệ và đổi mới sáng tạo; chuyển đổi số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:11:4:0"
+        ],
+        "rationale": "Đoạn trích 71/2025/QH15:71/2025/QH15:article:11:4:0 nêu rõ: 'Nguồn ngân sách nhà nước cho khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số theo quy định của pháp luật về ngân sách nhà nước; khoa học, công nghệ và đổi mới sáng tạo; chuyển đổi số;'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm ngân sách nhà nước chi đầu tư phát triển và chi thường xuyên cho các hoạt động kinh tế theo quy định của pháp luật về ngân sách nhà nước.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:11:4:0"
+        ],
+        "rationale": "Đoạn trích 71/2025/QH15:71/2025/QH15:article:11:4:0 nêu rõ: 'Nguồn ngân sách nhà nước chi đầu tư phát triển và chi thường xuyên cho các hoạt động kinh tế theo quy định của pháp luật về ngân sách nhà nước;'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm Quỹ hỗ trợ đầu tư theo quy định của pháp luật về đầu tư.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:11:4:0"
+        ],
+        "rationale": "Đoạn trích 71/2025/QH15:71/2025/QH15:article:11:4:0 nêu rõ: 'Quỹ hỗ trợ đầu tư theo quy định của pháp luật về đầu tư;'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm vốn vay, đóng góp, tài trợ, đầu tư của doanh nghiệp, tổ chức, cá nhân trong và ngoài nước.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:11:4:0"
+        ],
+        "rationale": "Đoạn trích 71/2025/QH15:71/2025/QH15:article:11:4:0 nêu rõ: 'Nguồn vốn vay, đóng góp, tài trợ, đầu tư của các doanh nghiệp, tổ chức, cá nhân trong và ngoài nước...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm Quỹ phát triển khoa học và công nghệ của doanh nghiệp.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:11:4:0"
+        ],
+        "rationale": "Đoạn trích 71/2025/QH15:71/2025/QH15:article:11:4:0 nêu rõ: '...bao gồm Quỹ phát triển khoa học và công nghệ của doanh nghiệp...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn tài chính cho phát triển công nghiệp công nghệ số bao gồm các quỹ, nguồn tài chính hợp pháp khác theo quy định của pháp luật.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:11:4:0"
+        ],
+        "rationale": "Đoạn trích 71/2025/QH15:71/2025/QH15:article:11:4:0 nêu rõ: '...và các quỹ, nguồn tài chính hợp pháp khác theo quy định của pháp luật.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

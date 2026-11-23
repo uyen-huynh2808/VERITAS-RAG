@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một người sử dụng lao động tuyển người vào học nghề để làm việc cho mình sau khi Luật Giáo dục nghề nghiệp mới có hiệu lực; để xác định nghĩa vụ về học phí và quyền thành lập cơ sở hoặc mở lớp đào tạo, cần kết hợp hai sửa đổi nào trong Điều 43?",
-  "answer": "Cần kết hợp sửa đổi a) khoản 2 Điều 59 (điều 43.1.a) và sửa đổi b) khoản 3 Điều 61 (điều 43.1.b).  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 1084.4199999701232,
+  "answer": "Cần kết hợp sửa đổi a) điều 59 khoản 2 (theo điều 43 phần a) và b) điều 61 khoản 3 (theo điều 43 phần b).  \nNguồn: 124/2025/QH15.",
+  "latency_ms": 769.3881000013789,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:43.1.a:18:0",
@@ -74,5 +74,37 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Sửa đổi a) tại Điều 43 bổ sung điểm a khoản 2 Điều 59, cho phép người sử dụng lao động thành lập cơ sở giáo dục nghề nghiệp hoặc mở lớp đào tạo nghề tại nơi làm việc.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1.a:18:0"
+        ],
+        "rationale": "Passage 43.1.a explicitly states the amendment to Article 59, clause 2, point a, allowing employers to establish vocational education facilities or open training classes at the workplace.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Sửa đổi b) tại Điều 43 bổ sung khoản 3 Điều 61, quy định người sử dụng lao động tuyển người vào học nghề, tập nghề để làm việc cho mình thì không được thu học phí.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1.b:18:0"
+        ],
+        "rationale": "Passage 43.1.b explicitly states the amendment to Article 61, clause 3, prohibiting employers from charging tuition fees when hiring people for vocational training/apprenticeship to work for themselves.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn của các sửa đổi này là Luật số 124/2025/QH15.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1.a:18:0",
+          "124/2025/QH15:124/2025/QH15:provision:43.1.b:18:0"
+        ],
+        "rationale": "The chunk IDs and context indicate the source is Law No. 124/2025/QH15.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

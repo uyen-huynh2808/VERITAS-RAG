@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Hợp đồng lao động bị coi là vô hiệu toàn bộ trong những trường hợp nào?",
-  "answer": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi:\n\n- Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật;  \n- Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này;  \n- Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm.  \n\nNguồn: 45/2019/QH14.",
-  "latency_ms": 9067.019300011452,
+  "answer": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi:\n\n- Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật;  \n- Người giao kết hợp đồng không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này;  \n- Công việc được giao trong hợp đồng là công việc mà pháp luật cấm.  \n\nNguồn: 45/2019/QH14. Nguồn: 45/2019/QH14.",
+  "latency_ms": 916.5991000045324,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:49:17:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:49:17:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ một trong các trường hợp hợp đồng lao động vô hiệu toàn bộ là 'Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi người giao kết hợp đồng không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:49:17:0"
+        ],
+        "rationale": "Đoạn trích liệt kê trường hợp 'Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này' là căn cứ để hợp đồng vô hiệu toàn bộ.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hợp đồng lao động bị coi là vô hiệu toàn bộ khi công việc được giao trong hợp đồng là công việc mà pháp luật cấm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:49:17:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ trường hợp 'Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm' dẫn đến hợp đồng vô hiệu toàn bộ.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

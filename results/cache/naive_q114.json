@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một văn bản quy phạm pháp luật khác quy định cùng vấn đề với Luật Công nghiệp công nghệ số nhưng cho cơ chế ưu đãi thuận lợi hơn; tại 01/01/2026, quy tắc ưu tiên của Điều 50 dẫn đến lựa chọn quy định nào?",
   "answer": "Không đủ thông tin trong tài liệu.  \nNguồn: 71/2025/QH15.",
-  "latency_ms": 14030.376600043382,
+  "latency_ms": 645.466200003284,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:4:2:0",
@@ -74,5 +74,11 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.0,
+    "claims": [],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

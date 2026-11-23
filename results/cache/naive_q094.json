@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2021, một bên muốn hủy bỏ việc đơn phương chấm dứt hợp đồng trước khi hết thời hạn báo trước; điều kiện về thời điểm và sự đồng ý của bên kia được xác định thế nào?",
   "answer": "Cả hai bên đều có quyền hủy bỏ việc đơn phương chấm dứt hợp đồng lao động trước khi hết thời hạn báo trước, nhưng phải thông báo bằng văn bản và phải được bên kia đồng ý.  \n\nNguồn: 45/2019/QH14.",
-  "latency_ms": 11232.686000003014,
+  "latency_ms": 858.3050000015646,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:38:13:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cả hai bên đều có quyền hủy bỏ việc đơn phương chấm dứt hợp đồng lao động trước khi hết thời hạn báo trước.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:38:13:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ: 'Mỗi bên đều có quyền hủy bỏ việc đơn phương chấm dứt hợp đồng lao động trước khi hết thời hạn báo trước'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Việc hủy bỏ phải được thông báo bằng văn bản.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:38:13:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ điều kiện: 'nhưng phải thông báo bằng văn bản'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Việc hủy bỏ phải được bên kia đồng ý.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:38:13:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ điều kiện: 'và phải được bên kia đồng ý'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

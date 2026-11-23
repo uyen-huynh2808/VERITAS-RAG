@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/07/2026, các khoản 4 và 5 Điều 24 cùng các điều 26, 32, 35, 36, 39 và 42 của Luật Giáo dục nghề nghiệp đã có hiệu lực chưa?",
-  "answer": "Có, các khoản 4 và 5 Điều 24, các điều 26, 32, 35, 36, 39 và 42 của Luật Giáo dục nghề nghiệp có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 8170.33499997342,
+  "answer": "Có, các khoản 4 và 5 Điều 24 cùng các điều 26, 32, 35, 36, 39 và 42 của Luật Giáo dục nghề nghiệp có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.  \nNguồn: 124/2025/QH15.",
+  "latency_ms": 1164.179299987154,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.2:19:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "2. Khoản 4 và khoản 5 Điều 24, các điều 26, 32, 35, 36, 39 và 42 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
       "global_page": 19,
-      "score": 299.8669444883133,
+      "score": 0.01639352995932281,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:44.2",
@@ -18,76 +18,99 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     },
     {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.14:20:0",
-      "article_id": "124/2025/QH15:article:45",
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:24.6:11:0",
+      "article_id": "124/2025/QH15:article:24",
       "logical_doc_id": "124/2025/QH15",
-      "text": "14. Hồ sơ đề nghị giải quyết thủ tục hành chính đã được nộp hợp lệ trước ngày 01 tháng 01 năm 2026 và thuộc thẩm quyền của cơ quan được quy định tại Luật số 74/2014/QH13, thì cơ quan có thẩm quyền đó tiếp tục thụ lý, giải quyết theo quy định của pháp luật tại thời điểm nộp hồ sơ, kể cả trong trường hợp thẩm quyền giải quyết thủ tục hành chính đó đã điều chỉnh theo quy định của Luật này. Các cơ sở giáo dục nghề nghiệp đã có quyết định về việc thành lập, cho phép thành lập, chia, tách, sáp nhập cơ sở giáo dục nghề nghiệp, phân hiệu của cơ sở giáo dục nghề nghiệp trước ngày 01 tháng 01 năm 2026 phải đáp ứng quy định chuẩn cơ sở giáo dục nghề nghiệp trong thời hạn 60 tháng kể từ ngày văn bản quy phạm pháp luật mới có hiệu lực thi hành.",
-      "global_page": 20,
-      "score": 84.90276593013436,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:45.14",
-      "provision_path": "45.14",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.1:19:0",
-      "article_id": "124/2025/QH15:article:44",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. Luật Giáo dục nghề nghiệp số 74/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 97/2015/QH13, Luật số 21/2017/QH14, Luật số 43/2019/QH14 và Luật số 84/2025/QH15 (sau đây gọi là Luật Giáo dục nghề nghiệp số 74/2014/QH13) hết hiệu lực từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 2 Điều này và các nội dung liên quan trong Điều 45 Luật này.",
-      "global_page": 19,
-      "score": 69.16195481839921,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:44.1",
-      "provision_path": "44.1",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:34:11:0",
-      "article_id": "45/2019/QH14:article:34",
-      "logical_doc_id": "45/2019/QH14",
-      "text": "Các trường hợp chấm dứt hợp đồng lao động Hết hạn hợp đồng lao động, trừ trường hợp quy định tại khoản 4 Điều 177 của Bộ luật này. Đã hoàn thành công việc theo hợp đồng lao động. Hai bên thỏa thuận chấm dứt hợp đồng lao động. Người lao động bị kết án phạt tù nhưng không được hưởng án treo hoặc không thuộc trường hợp được trả tự do theo quy định tại khoản 5 Điều 328 của Bộ luật Tố tụng hình sự, tử hình hoặc bị cấm làm công việc ghi trong hợp đồng lao động theo bản án, quyết định của Tòa án đã có hiệu lực pháp luật. Người lao động là người nước ngoài làm việc tại Việt Nam bị trục xuất theo bản án, quyết định của Tòa án đã có hiệu lực pháp luật, quyết định của cơ quan nhà nước có thẩm quyền. Người lao động chết; bị Tòa án tuyên bố mất năng lực hành vi dân sự, mất tích hoặc đã chết. Người sử dụng lao động là cá nhân chết; bị Tòa án tuyên bố mất năng lực hành vi dân sự, mất tích hoặc đã chết. Người sử dụng lao động không phải là cá nhân chấm dứt hoạt động hoặc bị cơ quan chuyên môn về đăng ký kinh doanh thuộc Ủy ban nhân dân cấp tỉnh ra thông báo không có người đại diện theo pháp luật, người được ủy quyền thực hiện quyền và nghĩa vụ của người đại diện theo pháp luật. Người lao động bị xử lý kỷ luật sa thải. Người lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 35 của Bộ luật này. Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 36 của Bộ luật này. Người sử dụng lao động cho người lao động thôi việc theo quy định tại Điều 42 và Điều 43 của Bộ luật này.",
+      "text": "6. Chính phủ quy định chi tiết các khoản 2, 3, 4 và 5 Điều này.",
       "global_page": 11,
-      "score": 62.46369738570536,
-      "effective_from": "2021-01-01",
-      "effective_to": null,
-      "provision_id": "45/2019/QH14:article:34",
-      "provision_path": "34",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2019-11-20",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:45.5:19:0",
-      "article_id": "124/2025/QH15:article:45",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "5. Người học trình độ trung cấp theo quy định tại khoản 1 Điều này hoặc người học các trình độ của giáo dục nghề nghiệp trước ngày 01 tháng 01 năm 2026 tiếp tục được hưởng các chính sách theo quy định của Luật Giáo dục nghề nghiệp số 74/2014/QH13 cho đến khi kết thúc khóa học.",
-      "global_page": 19,
-      "score": 58.84851486068368,
+      "score": 0.015952683249124112,
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:45.5",
-      "provision_path": "45.5",
+      "provision_id": "124/2025/QH15:provision:24.6",
+      "provision_path": "24.6",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:26.1.a:11:0",
+      "article_id": "124/2025/QH15:article:26",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "a) Miễn, hỗ trợ học phí đối với người học chương trình giáo dục trung học nghề; người học chương trình đào tạo trình độ trung cấp, cao đẳng ngành, nghề đào tạo khó tuyển sinh nhưng xã hội có nhu cầu; các ngành, nghề đặc thù; một số ngành, lĩnh vực kinh tế trọng điểm, quốc phòng và an ninh; 07/10/2026, 22:15 about:blank about:blank 11/21",
+      "global_page": 11,
+      "score": 0.01571186597438103,
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:26.1.a",
+      "provision_path": "26.1.a",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:24.2:11:0",
+      "article_id": "124/2025/QH15:article:24",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "2. Ngoài các chính sách quy định tại khoản 1 Điều này, giảng viên, giáo viên cơ hữu trong các cơ sở giáo dục nghề nghiệp công lập còn được hưởng chế độ phụ cấp khi thuộc một trong các trường hợp sau:",
+      "global_page": 11,
+      "score": 0.01570213645987296,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:24.2",
+      "provision_path": "24.2",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:24.4:11:0",
+      "article_id": "124/2025/QH15:article:24",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "4. Nhà nước có chính sách hỗ trợ đào tạo, bồi dưỡng cho đội ngũ giảng viên, giáo viên đang công tác tại cơ sở giáo dục nghề nghiệp để giảng dạy chương trình giáo dục trung học nghề.",
+      "global_page": 11,
+      "score": 0.015645220451783397,
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:24.4",
+      "provision_path": "24.4",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Khoản 4 và khoản 5 Điều 24 của Luật Giáo dục nghề nghiệp có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:44.2:19:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Khoản 4 và khoản 5 Điều 24... có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các điều 26, 32, 35, 36, 39 và 42 của Luật Giáo dục nghề nghiệp có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:44.2:19:0"
+        ],
+        "rationale": "Đoạn trích liệt kê các điều này cùng với khoản 4, 5 Điều 24 và xác nhận hiệu lực từ ngày 01/07/2026.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

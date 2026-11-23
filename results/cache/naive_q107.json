@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/01/2021, một người lao động thuộc nhóm chịu sự điều chỉnh của văn bản pháp luật khác nhưng được áp dụng một số quy định của Bộ luật Lao động; điều khoản thi hành xử lý mối quan hệ này như thế nào?",
-  "answer": "Theo Điều 220 của Bộ luật Lao động 45/2019/QH14, đối với người làm việc không có quan hệ lao động nhưng được quy định bởi các văn bản pháp luật khác, một số quy định của Bộ luật Lao động vẫn được áp dụng cho họ. Nội dung này quy định cách thức áp dụng các quy định của Bộ luật Lao động cho những đối tượng này kể từ ngày Bộ luật có hiệu lực thi hành.  \n\nNguồn: 45/2019/QH14:article:220.",
-  "latency_ms": 13426.963599980809,
+  "answer": "Theo Điều 220 của Bộ luật Lao động 45/2019/QH14, đối với người làm việc không có quan hệ lao động do các văn bản pháp luật khác quy định, tùy từng đối tượng mà được áp dụng một số quy định của Bộ luật Lao động. \n\nNguồn: 45/2019/QH14.",
+  "latency_ms": 813.9798999909544,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:1:1:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối với người làm việc không có quan hệ lao động do các văn bản pháp luật khác quy định, tùy từng đối tượng mà được áp dụng một số quy định trong Bộ luật Lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Chế độ lao động đối với... người làm việc không có quan hệ lao động do các văn bản pháp luật khác quy định nhưng tùy từng đối tượng mà được áp dụng một số quy định trong Bộ luật này.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quy định này nằm trong Điều 220 của Bộ luật Lao động 45/2019/QH14.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Chunk ID chứa 'article:220' và nội dung văn bản là 'Hiệu lực thi hành' (thường là điều cuối cùng, ở đây là Điều 220) của Bộ luật 45/2019/QH14.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

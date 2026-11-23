@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/01/2027, nếu cần xác định các điểm c và d khoản 1 Điều 14 đã có hiệu lực hay chưa, cần truy xuất điều khoản hiệu lực nào?",
-  "answer": "Điều 30, khoản 2 (điểm c và điểm d khoản 1 Điều 14) quy định hiệu lực thi hành từ ngày 01/01/2027.  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 7008.197600021958,
+  "answer": "Các điểm c và d khoản 1 Điều 14 có hiệu lực thi hành từ ngày 01 /01/2027. Nguồn: 113/2025/QH15.  \nNguồn: 113/2025/QH15.",
+  "latency_ms": 825.7252000039443,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:30.2:12:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Các điểm c và d khoản 1 Điều 14 của Luật số 113/2025/QH15 có hiệu lực thi hành từ ngày 01/01/2027.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.2:12:0"
+        ],
+        "rationale": "Đoạn trích dẫn trực tiếp quy định: 'Quy định tại điểm c và điểm d khoản 1 Điều 14 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

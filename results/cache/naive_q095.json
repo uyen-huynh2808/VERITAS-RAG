@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/07/2025, người đang hưởng phụ cấp khu vực hằng tháng và đồng thời hưởng lương hưu có được tiếp tục hưởng theo mức đang hưởng hay không?",
-  "answer": "Có. Người đang hưởng lương hưu và đồng thời hưởng phụ cấp khu vực hằng tháng tại nơi thường trú có phụ cấp khu vực được tiếp tục hưởng phụ cấp khu vực theo mức đang hưởng.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 18121.884700027294,
+  "answer": "Có. Người đang hưởng lương hưu đồng thời hưởng phụ cấp khu vực hằng tháng tại nơi thường trú có phụ cấp khu vực sẽ được tiếp tục hưởng phụ cấp khu vực theo mức đang hưởng.  \nNguồn: 41/2024/QH15.",
+  "latency_ms": 975.0777000008384,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:141:62:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người đang hưởng lương hưu đồng thời hưởng phụ cấp khu vực hằng tháng tại nơi thường trú có phụ cấp khu vực sẽ được tiếp tục hưởng phụ cấp khu vực theo mức đang hưởng.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:141:62:0 nêu rõ: 'Người đang hưởng lương hưu... mà đồng thời đang hưởng phụ cấp khu vực hằng tháng tại nơi thường trú có phụ cấp khu vực thì được tiếp tục hưởng phụ cấp khu vực theo mức đang hưởng.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

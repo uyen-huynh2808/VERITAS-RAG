@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2025,nếu cần xác định xử lý số tiền bảo hiểm xã hội bắt buộc chưa đóng đủ đến hết 30/06/2025, nên truy xuất điều khoản chuyển tiếp nào?",
-  "answer": "Điều 38 quy định về “Chậm đóng bảo hiểm xã hội bắt buộc, bảo hiểm thất nghiệp”, trong đó nêu rõ các trường hợp xử lý khi người sử dụng lao động chưa đóng hoặc đóng chưa đầy đủ số tiền phải đóng theo hồ sơ tham gia bảo hiểm xã hội bắt buộc.\n\nNguồn: 41/2024/QH15. Nguồn: 41/2024/QH15.",
-  "latency_ms": 11120.76680001337,
+  "answer": "Điều 38 quy định về chậm đóng bảo hiểm xã hội bắt buộc.  \nNguồn: 41/2024/QH15.",
+  "latency_ms": 8193.574699995224,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:33:19:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 38 quy định về chậm đóng bảo hiểm xã hội bắt buộc.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:38:21:0"
+        ],
+        "rationale": "Passage 41/2024/QH15:41/2024/QH15:article:38:21:0 explicitly states 'Chậm đóng bảo hiểm xã hội bắt buộc, bảo hiểm thất nghiệp' and defines the behavior, supporting the claim that Article 38 regulates late payment of mandatory social insurance.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn của thông tin là văn bản 41/2024/QH15.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:38:21:0"
+        ],
+        "rationale": "The chunk_id itself contains the document identifier '41/2024/QH15', and the text refers to 'Luật này' (this Law), confirming the source is the law with that code.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

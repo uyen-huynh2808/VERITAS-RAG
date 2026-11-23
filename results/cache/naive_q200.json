@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Bảo hiểm xã hội 41/2024/QH15 sửa khoản 3 Điều 49 của Luật An toàn, vệ sinh lao động theo hướng dẫn chiếu đến những điều nào của Luật Bảo hiểm xã hội?",
-  "answer": "Khoản 3 Điều 49 của Luật An toàn, vệ sinh lao động được sửa đổi, bổ sung để chiếu đến Điều 75, Điều 80 và Điều 81 của Luật Bảo hiểm xã hội.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 1029.998500016518,
+  "answer": "Khoản 3 Điều 49 của Luật An toàn, vệ sinh lao động được sửa đổi, bổ sung để thực hiện theo:\n\n- Điều 75 của Luật Bảo hiểm xã hội;  \n- Điều 80 của Luật Bảo hiểm xã hội;  \n- Điều 81 của Luật Bảo hiểm xã hội.  \n\nNguồn: 41/2024/QH15.",
+  "latency_ms": 1235.5005999997957,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:139:61:0",
@@ -74,5 +74,44 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Khoản 3 Điều 49 của Luật An toàn, vệ sinh lao động được sửa đổi, bổ sung bởi Luật Bảo hiểm xã hội 41/2024/QH15.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Passage 41/2024/QH15:41/2024/QH15:article:139:61:0 explicitly states 'Sửa đổi, bổ sung khoản 3 Điều 49 như sau' under the section amending the Law on Occupational Safety and Health.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Việc tạm dừng, hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng, trợ cấp phục vụ thực hiện theo quy định tại Điều 75 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "The text in the passage quotes the amended clause: 'Việc tạm dừng, hưởng tiếp trợ cấp... thực hiện theo quy định tại Điều 75 của Luật Bảo hiểm xã hội'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hồ sơ, trình tự giải quyết hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng thực hiện theo quy định tại Điều 80 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "The text in the passage quotes the amended clause: 'hồ sơ, trình tự giải quyết hưởng tiếp trợ cấp... thực hiện theo quy định tại Điều 80... của Luật Bảo hiểm xã hội'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hồ sơ, trình tự giải quyết hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng thực hiện theo quy định tại Điều 81 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "The text in the passage quotes the amended clause: 'hồ sơ, trình tự giải quyết hưởng tiếp trợ cấp... thực hiện theo quy định tại... Điều 81 của Luật Bảo hiểm xã hội'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

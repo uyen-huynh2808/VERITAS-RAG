@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/07/2026, Luật Dân số có hiệu lực nhưng các điểm c và d khoản 1 Điều 14 chưa có hiệu lực; tình huống này được giải thích bằng sự khác nhau giữa hiệu lực chung và hiệu lực riêng như thế nào?",
-  "answer": "Luật Dân số có hiệu lực chung từ ngày 01 tháng 7 năm 2026 (trừ trường hợp quy định tại khoản 2 Điều này)【113/2025/QH15:article:30:Provision 30.1】, trong khi các quy định tại điểm c và điểm d khoản 1 Điều 14 chỉ có hiệu lực thi hành từ ngày 01 tháng 1 năm 2027【113/2025/QH15:article:30:Provision 30.2】. Vì vậy, vào ngày 01/07/2026, luật đã có hiệu lực nhưng những điểm c và d của khoản 1 Điều 14 vẫn chưa có hiệu lực do có hiệu lực riêng riêng biệt, muộn hơn hiệu lực chung của toàn bộ luật.  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 4236.5705000120215,
+  "answer": "Luật có hiệu lực chung từ ngày 01/07/2026 (theo Điều 30.1), nhưng các quy định tại điểm c và điểm d khoản 1 Điều 14 chỉ có hiệu lực thi hành từ ngày 01/01/2027 (theo Điều 30.2). Do đó, vào ngày 01/07/2026 luật đã có hiệu lực, nhưng những nội dung cụ thể ở điểm c, d Điều 14 vẫn chưa có hiệu lực vì chúng được quy định có hiệu lực riêng vào thời điểm sau. Nguồn: 113/2025/QH15.",
+  "latency_ms": 1056.5929000003962,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:30.2:12:0",
@@ -74,5 +74,37 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Dân số (Luật 113/2025/QH15) có hiệu lực chung từ ngày 01/07/2026.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.1:12:0"
+        ],
+        "rationale": "Khoản 1 Điều 30 của Luật 113/2025/QH15 quy định rõ: 'Luật này có hiệu lực kể từ ngày 01 tháng 7 năm 2026'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các quy định tại điểm c và điểm d khoản 1 Điều 14 của Luật Dân số có hiệu lực thi hành từ ngày 01/01/2027.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.2:12:0"
+        ],
+        "rationale": "Khoản 2 Điều 30 của Luật 113/2025/QH15 quy định: 'Quy định tại điểm c và điểm d khoản 1 Điều 14 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Vào ngày 01/07/2026, Luật Dân số đã có hiệu lực nhưng các nội dung tại điểm c, d khoản 1 Điều 14 chưa có hiệu lực.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.1:12:0",
+          "113/2025/QH15:113/2025/QH15:provision:30.2:12:0"
+        ],
+        "rationale": "Dựa trên hai điều khoản trên, ngày 01/07/2026 là ngày hiệu lực chung của luật, trong khi các điểm c, d khoản 1 Điều 14 chỉ có hiệu lực từ 01/01/2027, do đó tại thời điểm 01/07/2026 chúng chưa có hiệu lực.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

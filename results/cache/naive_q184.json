@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Công nghiệp công nghệ số 71/2025/QH15 bổ sung quy định miễn thuế thu nhập cá nhân cho nhân lực công nghiệp công nghệ số chất lượng cao trong thời hạn bao lâu và từ mốc nào?",
   "answer": "Miễn thuế thu nhập cá nhân cho nhân lực công nghiệp công nghệ số chất lượng cao được áp dụng trong thời hạn 05 năm, tính từ ngày ký hợp đồng đầu tiên với cơ quan, tổ chức, cá nhân Việt Nam.  \nNguồn: 71/2025/QH15.",
-  "latency_ms": 1103.738899983,
+  "latency_ms": 934.4899999996414,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:49:21:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Công nghiệp công nghệ số 71/2025/QH15 quy định miễn thuế thu nhập cá nhân cho nhân lực công nghiệp công nghệ số chất lượng cao.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ việc bổ sung khoản 17 vào Luật Thuế thu nhập cá nhân, trong đó các khoản thu nhập của nhân lực công nghiệp công nghệ số chất lượng cao là các khoản thu nhập miễn thuế thu nhập cá nhân.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Thời hạn miễn thuế thu nhập cá nhân là 05 năm.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "Đoạn trích ghi nhận: '...miễn thuế thu nhập cá nhân trong thời hạn 05 năm...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Thời hạn miễn thuế được tính từ ngày ký hợp đồng đầu tiên với cơ quan, tổ chức, cá nhân Việt Nam.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "Đoạn trích ghi nhận: '...kể từ ngày ký hợp đồng đầu tiên với cơ quan, tổ chức, cá nhân Việt Nam...'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

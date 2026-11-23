@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Giáo dục nghề nghiệp 124/2025/QH15 sửa điểm a khoản 2 Điều 59 của Bộ luật Lao động để bổ sung hoạt động nào cho người sử dụng lao động?",
-  "answer": "Luật Giáo dục nghề nghiệp 124/2025/QH15 sửa điểm a khoản 2 Điều 59 của Bộ luật Lao động để bổ sung hoạt động “thành lập cơ sở giáo dục nghề nghiệp hoặc mở lớp đào tạo nghề tại nơi làm việc để đào tạo, đào tạo lại, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho người lao động”.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 8326.541399990674,
+  "answer": "Thành lập cơ sở giáo dục nghề nghiệp hoặc mở lớp đào tạo nghề tại nơi làm việc để đào tạo, đào tạo lại, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho người lao động.\n\nNguồn: 124/2025/QH15.",
+  "latency_ms": 1071.2516000057803,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:43.1.a:18:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Giáo dục nghề nghiệp 124/2025/QH15 sửa đổi, bổ sung điểm a khoản 2 Điều 59 của Bộ luật Lao động.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1.a:18:0"
+        ],
+        "rationale": "The retrieved passage explicitly states: 'a) Sửa đổi, bổ sung điểm a khoản 2 Điều 59 như sau...' (Amend and supplement point a, clause 2, Article 59 as follows...), confirming the legal action described in the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hoạt động được bổ sung bao gồm thành lập cơ sở giáo dục nghề nghiệp hoặc mở lớp đào tạo nghề tại nơi làm việc.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1.a:18:0"
+        ],
+        "rationale": "The passage text includes: 'Thành lập cơ sở giáo dục nghề nghiệp hoặc mở lớp đào tạo nghề tại nơi làm việc...' (Establish vocational education institutions or open vocational training classes at the workplace...), which directly supports the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Mục đích của hoạt động là để đào tạo, đào tạo lại, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho người lao động.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:43.1.a:18:0"
+        ],
+        "rationale": "The passage text continues with: '...để đào tạo, đào tạo lại, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho người lao động...' (...to train, retrain, supplement, and enhance the degree and vocational skills of workers...), matching the claim's description of the purpose.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

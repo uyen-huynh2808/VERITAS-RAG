@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Ngày 01/01/2026, Luật Giáo dục nghề nghiệp 124/2025/QH15 bắt đầu có hiệu lực chung hay chưa?",
-  "answer": "Luật Giáo dục nghề nghiệp 124/2025/QH15 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, nên vào ngày 01/01/2026 nó mới bắt đầu có hiệu lực chung.  \n\nNguồn: 124/2025/QH15.",
-  "latency_ms": 7109.280899981968,
+  "answer": "Luật Giáo dục nghề nghiệp 124/2025/QH15 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, nên vào ngày 01/01/2026 luật này mới bắt đầu có hiệu lực chung.  \n\nNguồn: 124/2025/QH15.",
+  "latency_ms": 805.300799998804,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.1:19:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Giáo dục nghề nghiệp 124/2025/QH15 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:44.1:19:0"
+        ],
+        "rationale": "Đoạn trích dẫn trực tiếp quy định: 'Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Vào ngày 01/01/2026, Luật Giáo dục nghề nghiệp 124/2025/QH15 bắt đầu có hiệu lực chung.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:44.1:19:0"
+        ],
+        "rationale": "Vì luật có hiệu lực từ ngày 01/01/2026, nên vào đúng ngày đó luật bắt đầu có hiệu lực.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

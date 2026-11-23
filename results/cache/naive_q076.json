@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một người đang hưởng chế độ thai sản theo Luật 58/2014/QH13 tại thời điểm01/07/2025; thời gian hưởng đã được giải quyết trước đó được xử lý theo nguyên tắc chuyển tiếp nào?",
   "answer": "Người lao động đang nghỉ việc hưởng chế độ thai sản theo Luật 58/2014/QH13 sẽ được tiếp tục thực hiện đến hết thời hạn đã được giải quyết.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 18479.2754999944,
+  "latency_ms": 3181.9356000050902,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:62:33:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người lao động đang nghỉ việc hưởng chế độ thai sản theo Luật 58/2014/QH13 sẽ được tiếp tục thực hiện đến hết thời hạn đã được giải quyết.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:141:62:0 nêu rõ: 'Kể từ ngày Luật này có hiệu lực thi hành mà người lao động đang nghỉ việc hưởng chế độ thai sản theo quy định của Luật số 58/2014/QH13 thì tiếp tục thực hiện đến hết thời hạn đã được giải quyết.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

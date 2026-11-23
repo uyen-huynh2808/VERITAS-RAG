@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Thỏa ước lao động tập thể doanh nghiệp chỉ được ký kết khi có tỷ lệ người lao động biểu quyết tán thành như thế nào?",
   "answer": "Thỏa ước lao động tập thể doanh nghiệp chỉ được ký kết khi có trên 50 % người lao động của doanh nghiệp biểu quyết tán thành.  \nNguồn: 45/2019/QH14:article:76.",
-  "latency_ms": 14044.840899994597,
+  "latency_ms": 566.0950000019511,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:76:26:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Thỏa ước lao động tập thể doanh nghiệp chỉ được ký kết khi có trên 50% người lao động của doanh nghiệp biểu quyết tán thành.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:76:26:0"
+        ],
+        "rationale": "The retrieved passage explicitly states: 'Thỏa ước lao động tập thể doanh nghiệp chỉ được ký kết khi có trên 50% người lao động của doanh nghiệp biểu quyết tán thành.' This directly supports the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Bảo hiểm xã hội 41/2024/QH15 sửa Luật Việc làm 38/2013/QH13 liên quan đến khoản chi tổ chức và hoạt động bảo hiểm thất nghiệp như thế nào?",
-  "answer": "Luật 41/2024/QH15 sửa đổi, bổ sung khoản e) của Luật Việc làm 38/2013/QH13, quy định: “Chi tổ chức và hoạt động bảo hiểm thất nghiệp thực hiện theo quy định của Luật Bảo hiểm xã hội.” Nguồn: 41/2024/QH15.  \n\nNguồn: 41/2024/QH15.",
-  "latency_ms": 5383.562099945266,
+  "answer": "Luật 41/2024/QH15 sửa đổi Luật Việc làm 38/2013/QH13 bằng cách bổ sung khoản e) “Chi tổ chức và hoạt động bảo hiểm thất nghiệp thực hiện theo quy định của Luật Bảo hiểm xã hội”. Nguồn: 41/2024/QH15.  \n\nNguồn: 41/2024/QH15.",
+  "latency_ms": 668.0968000000576,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:139:61:0",
@@ -74,5 +74,21 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật 41/2024/QH15 sửa đổi Luật Việc làm 38/2013/QH13 bằng cách bổ sung khoản e) “Chi tổ chức và hoạt động bảo hiểm thất nghiệp thực hiện theo quy định của Luật Bảo hiểm xã hội”.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0",
+          "41/2024/QH15:41/2024/QH15:article:139:62:0"
+        ],
+        "rationale": "Các đoạn trích dẫn từ Luật 41/2024/QH15 nêu rõ việc sửa đổi, bổ sung điểm e khoản 3 Điều 57 của Luật Việc làm số 38/2013/QH13 với nội dung: 'e) Chi tổ chức và hoạt động bảo hiểm thất nghiệp thực hiện theo quy định của Luật Bảo hiểm xã hội;'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

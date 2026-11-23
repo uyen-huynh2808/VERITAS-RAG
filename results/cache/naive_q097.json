@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/07/2025, người tham gia bảo hiểm xã hội tự nguyện trước 01/01/2021 và đủ 20 năm đóng nhưng chưa đủ tuổi chuyển tiếp đã được hưởng lương hưu chưa?",
-  "answer": "Không, người tham gia bảo hiểm xã hội tự nguyện trước ngày 01/01/2021 và đã đủ 20 năm đóng bảo hiểm nhưng chưa đủ tuổi nghỉ hưu theo khoản 2 Điều 169 của Bộ luật Lao động thì chưa được hưởng lương hưu.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 14050.743200001307,
+  "answer": "Không, người tham gia bảo hiểm xã hội tự nguyện trước ngày 01/01/2021 và đã đóng đủ 20 năm nhưng chưa đủ tuổi nghỉ hưu theo khoản 2 Điều 169 của Bộ luật Lao động thì chưa được hưởng lương hưu.  \n\nNguồn: 41/2024/QH15.",
+  "latency_ms": 2033.1861000013305,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:141:62:1",
@@ -38,7 +38,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Có tuổi thấp hơn tối đa 10 tuổi so với tuổi quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có từ đủ 15 năm trở lên làm công việc khai thác than trong hầm lò theo quy định của Chính phủ; Người bị nhiễm HIV/AIDS do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao. Đối tượng quy định tại các điểm d, đ và e khoản 1 Điều 2 của Luật này khi nghỉ việc có thời gian đóng bảo hiểm xã hội bắt buộc từ đủ 15 năm trở lên thì được hưởng lương hưu nếu thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 05 tuổi so với tuổi quy định tại khoản 2 Điều 169 của Bộ luật Lao động, trừ trường hợp Luật Sĩ quan Quân đội nhân dân Việt Nam, Luật Công an nhân dân, Luật Cơ yếu, Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng có quy định khác; Có tuổi thấp hơn tối đa 10 tuổi so với tuổi quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có tổng thời gian đóng bảo hiểm xã hội bắt buộc từ đủ 15 năm trở lên khi làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành hoặc làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021; Người bị nhiễm HIV/AIDS do tai nạn rủi ro nghề nghiệp trong khi thực hiện nhiệm vụ được giao. Chính phủ quy định việc hưởng lương hưu đối với trường hợp không xác định được ngày, tháng sinh hoặc mất hồ sơ và các trường hợp đặc biệt khác.",
       "global_page": 34,
-      "score": 0.6690287590026855,
+      "score": 0.6690288782119751,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:64",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người tham gia bảo hiểm xã hội tự nguyện trước ngày 01/01/2021 và đủ 20 năm đóng bảo hiểm xã hội tự nguyện trở lên thì được hưởng lương hưu khi đủ 60 tuổi đối với nam, đủ 55 tuổi đối với nữ.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:1"
+        ],
+        "rationale": "Đoạn trích 41/2024/QH15:41/2024/QH15:article:141:62:1 nêu rõ điều kiện này.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người tham gia bảo hiểm xã hội tự nguyện trước ngày 01/01/2021 và đủ 20 năm đóng nhưng chưa đủ tuổi nghỉ hưu theo quy định thì chưa được hưởng lương hưu.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:1"
+        ],
+        "rationale": "Đoạn trích 41/2024/QH15:41/2024/QH15:article:141:62:1 quy định điều kiện hưởng lương hưu là phải đủ tuổi (60 nam, 55 nữ), do đó nếu chưa đủ tuổi thì chưa được hưởng.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người tham gia bảo hiểm xã hội tự nguyện được hưởng lương hưu khi đủ tuổi nghỉ hưu theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động và có thời gian đóng bảo hiểm xã hội từ đủ 15 năm trở lên.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:98:47:0"
+        ],
+        "rationale": "Đoạn trích 41/2024/QH15:41/2024/QH15:article:98:47:0 nêu rõ điều kiện này.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

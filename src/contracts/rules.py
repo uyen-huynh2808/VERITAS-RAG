@@ -19,6 +19,7 @@ class IntraTemporalRules(BaseModel):
 class CrossDocumentRelationRules(BaseModel):
     issued_after_target: bool = True
     effective_after_target: bool = True
+    target_must_end_by_source_effective: bool = False
 
 class CrossDocumentTemporalRules(BaseModel):
     enabled: bool = True
@@ -36,13 +37,28 @@ class TableIntegrityRules(BaseModel):
     require_headers: bool = True
     max_broken_cells_ratio: float = 0.05
     check_merged_cells: bool = True
+    check_structured_cells: bool = True
+    max_empty_cells_ratio: float = 0.10
+    check_year_columns: bool = True
+
+class StructureIntegrityRules(BaseModel):
+    enabled: bool = True
+    reject_duplicate_article_numbers: bool = True
+    reject_duplicate_provision_ids: bool = True
+    reject_duplicate_article_content: bool = True
+    reject_repeated_article_headings: bool = True
+    min_duplicate_content_tokens: int = 20
 
 class QualityRules(BaseModel):
     max_null_ratio: float = 0.05
     min_diacritic_density: float = 0.10
     max_ocr_noise_ratio: float = 0.02
+    max_corrupted_token_ratio: float = 0.02
 
     table_integrity: TableIntegrityRules
+    structure_integrity: StructureIntegrityRules = Field(
+        default_factory=StructureIntegrityRules
+    )
 
 class ProvenanceRules(BaseModel):
     hash_algorithm: str
@@ -52,6 +68,9 @@ class ProvenanceRules(BaseModel):
     require_chunk_page_number: bool = True
     require_chunk_hash: bool = True
     require_provision_id: bool = True
+    reject_duplicate_chunk_ids: bool = True
+    reject_duplicate_chunk_content: bool = True
+    min_duplicate_chunk_tokens: int = 40
 
 class ContractRules(BaseModel):
     schema_contract: SchemaRules

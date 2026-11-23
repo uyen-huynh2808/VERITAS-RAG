@@ -1,0 +1,82 @@
+{
+  "effectivity_overrides": [
+    {
+      "logical_doc_id": "113/2025/QH15",
+      "target_provision_path": "14.1.c",
+      "effective_from": "2027-01-01",
+      "source_reference": "Luật 113/2025/QH15, Điều 30 khoản 2"
+    },
+    {
+      "logical_doc_id": "113/2025/QH15",
+      "target_provision_path": "14.1.d",
+      "effective_from": "2027-01-01",
+      "source_reference": "Luật 113/2025/QH15, Điều 30 khoản 2"
+    },
+    {
+      "logical_doc_id": "124/2025/QH15",
+      "target_provision_path": "24.4",
+      "effective_from": "2026-07-01",
+      "source_reference": "Luật 124/2025/QH15, Điều 44 khoản 2"
+    },
+    {
+      "logical_doc_id": "124/2025/QH15",
+      "target_provision_path": "24.5",
+      "effective_from": "2026-07-01",
+      "source_reference": "Luật 124/2025/QH15, Điều 44 khoản 2"
+    },
+    {
+      "logical_doc_id": "124/2025/QH15",
+      "target_provision_path": "26",
+      "effective_from": "2026-07-01",
+      "source_reference": "Luật 124/2025/QH15, Điều 44 khoản 2"
+    },
+    {
+      "logical_doc_id": "124/2025/QH15",
+      "target_provision_path": "32",
+      "effective_from": "2026-07-01",
+      "source_reference": "Luật 124/2025/QH15, Điều 44 khoản 2"
+    },
+    {
+      "logical_doc_id": "124/2025/QH15",
+      "target_provision_path": "35",
+      "effective_from": "2026-07-01",
+      "source_reference": "Luật 124/2025/QH15, Điều 44 khoản 2"
+    },
+    {
+      "logical_doc_id": "124/2025/QH15",
+      "target_provision_path": "36",
+      "effective_from": "2026-07-01",
+      "source_reference": "Luật 124/2025/QH15, Điều 44 khoản 2"
+    },
+    {
+      "logical_doc_id": "124/2025/QH15",
+      "target_provision_path": "39",
+      "effective_from": "2026-07-01",
+      "source_reference": "Luật 124/2025/QH15, Điều 44 khoản 2"
+    },
+    {
+      "logical_doc_id": "124/2025/QH15",
+      "target_provision_path": "42",
+      "effective_from": "2026-07-01",
+      "source_reference": "Luật 124/2025/QH15, Điều 44 khoản 2"
+    },
+    {
+      "logical_doc_id": "71/2025/QH15",
+      "target_provision_path": "11",
+      "effective_from": "2025-07-01",
+      "source_reference": "Luật 71/2025/QH15, Điều 50 khoản 2"
+    },
+    {
+      "logical_doc_id": "71/2025/QH15",
+      "target_provision_path": "28",
+      "effective_from": "2025-07-01",
+      "source_reference": "Luật 71/2025/QH15, Điều 50 khoản 2"
+    },
+    {
+      "logical_doc_id": "71/2025/QH15",
+      "target_provision_path": "29",
+      "effective_from": "2025-07-01",
+      "source_reference": "Luật 71/2025/QH15, Điều 50 khoản 2"
+    }
+  ]
+}

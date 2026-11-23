@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một người đang nghỉ ốm đau do mắc bệnh cần chữa trị dài ngày vào ngày Luật 41/2024/QH15 có hiệu lực; họ có phải dừng ngay chế độ đã được giải quyết trước đó không?",
-  "answer": "Không, khi thời hạn hưởng chế độ ốm đau theo khoản 1 hết mà người lao động vẫn tiếp tục điều trị vì bệnh cần chữa trị dài ngày, họ được hưởng tiếp chế độ ốm đau theo quy định tại khoản 3 Điều 45 của Luật. Nguồn: 41/2024/QH15.",
-  "latency_ms": 13601.428700028919,
+  "answer": "Theo quy định tại khoản 1 Điều này, nếu người lao động đã hết thời hạn hưởng chế độ ốm đau nhưng vẫn tiếp tục điều trị vì bệnh cần chữa trị dài ngày, họ được hưởng tiếp chế độ ốm đau theo khoản 3 Điều 45 của Luật, không cần dừng ngay chế độ đã được giải quyết trước đó.  \nNguồn: 41/2024/QH15.",
+  "latency_ms": 1003.3910999918589,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:43:23:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Nếu người lao động đã hết thời hạn hưởng chế độ ốm đau nhưng vẫn tiếp tục điều trị vì bệnh cần chữa trị dài ngày, họ được hưởng tiếp chế độ ốm đau theo khoản 3 Điều 45 của Luật.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:43:23:0"
+        ],
+        "rationale": "Đoạn văn trong chunk 41/2024/QH15:41/2024/QH15:article:43:23:0 nêu rõ: 'Hết thời hạn hưởng chế độ ốm đau quy định tại khoản 1 Điều này mà vẫn tiếp tục điều trị thì người lao động nghỉ việc do mắc bệnh thuộc danh mục bệnh cần chữa trị dài ngày... được hưởng tiếp chế độ ốm đau với mức theo quy định tại khoản 3 Điều 45 của Luật này.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người lao động trong trường hợp này không cần dừng ngay chế độ đã được giải quyết trước đó.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:43:23:0"
+        ],
+        "rationale": "Quy định trong chunk 41/2024/QH15:41/2024/QH15:article:43:23:0 cho phép người lao động 'hưởng tiếp chế độ ốm đau' khi hết thời hạn nhưng vẫn điều trị bệnh dài ngày, ngụ ý rằng chế độ không bị cắt ngang mà được tiếp tục theo quy định mới.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

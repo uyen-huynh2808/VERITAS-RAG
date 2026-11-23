@@ -36,10 +36,13 @@ retrieval:
   bm25_k1: 1.5
   bm25_b: 0.75
   supersession_rules_path: null
+  effectivity_overrides_path: "config/effectivity_overrides.json"
 
 benchmark:
+  judge_model: "qwen/qwen3.8-27b"
+  judge_temperature: 0.0
   questions_path: "data/benchmark/questions.json"
-  output_path: "data/splits/vn_legal_temporal_eval_split.json"
+  output_path: "data/benchmark/vn_legal_temporal_eval.json"
   gold_path: "data/gold/gold_chunks.parquet"
   results_dir: "results"
   cache_dir: "results/cache"

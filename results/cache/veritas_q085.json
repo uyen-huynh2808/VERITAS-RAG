@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Ngày 01/07/2026, Luật Dân số bắt đầu có hiệu lực chung; Pháp lệnh Dân số 06/2003/PL-UBTVQH11 còn hiệu lực sau mốc này không?",
-  "answer": "Không, Pháp lệnh Dân số 06/2003/PL‑UBTVQH11 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành (01/07/2026).  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 8544.247800018638,
+  "answer": "Không, Pháp lệnh Dân số số 06/2003/PL‑UBTVQH11 hết hiệu lực kể từ ngày Luật Dân số có hiệu lực thi hành (01/07/2026).  \nNguồn: 113/2025/QH15.",
+  "latency_ms": 5933.863800004474,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:30.3:12:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "3. Pháp lệnh Dân số số 06/2003/PL-UBTVQH11 đã được sửa đổi, bổ sung theo Pháp lệnh số 07/2025/UBTVQH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành. Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025. CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn 07/10/2026, 22:15 about:blank about:blank 12/12",
       "global_page": 12,
-      "score": 173.6829727098701,
+      "score": 0.01639351583423154,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:30.3",
@@ -18,58 +18,7 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "113/2025/QH15:113/2025/QH15:provision:30.1:12:0",
-      "article_id": "113/2025/QH15:article:30",
-      "logical_doc_id": "113/2025/QH15",
-      "text": "1. Luật này có hiệu lực kể từ ngày 01 tháng 7 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.",
-      "global_page": 12,
-      "score": 67.29331217033433,
-      "effective_from": "2026-07-01",
-      "effective_to": null,
-      "provision_id": "113/2025/QH15:provision:30.1",
-      "provision_path": "30.1",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.2:19:0",
-      "article_id": "124/2025/QH15:article:44",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "2. Khoản 4 và khoản 5 Điều 24, các điều 26, 32, 35, 36, 39 và 42 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
-      "global_page": 19,
-      "score": 65.23881799262315,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:44.2",
-      "provision_path": "44.2",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.1:19:0",
-      "article_id": "124/2025/QH15:article:44",
-      "logical_doc_id": "124/2025/QH15",
-      "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. Luật Giáo dục nghề nghiệp số 74/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 97/2015/QH13, Luật số 21/2017/QH14, Luật số 43/2019/QH14 và Luật số 84/2025/QH15 (sau đây gọi là Luật Giáo dục nghề nghiệp số 74/2014/QH13) hết hiệu lực từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 2 Điều này và các nội dung liên quan trong Điều 45 Luật này.",
-      "global_page": 19,
-      "score": 60.840334242058006,
-      "effective_from": "2026-01-01",
-      "effective_to": null,
-      "provision_id": "124/2025/QH15:provision:44.1",
-      "provision_path": "44.1",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     },
     {
@@ -78,7 +27,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Hiệu lực thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. Luật Bảo hiểm xã hội số 58/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 84/2015/QH13, Luật số 35/2018/QH14, Bộ luật số 45/2019/QH14 (sau đây gọi chung là Luật số 58/2014/QH13) và Nghị quyết số 93/2015/QH13 ngày 22 tháng 6 năm 2015 của Quốc hội về việc thực hiện chính sách hưởng bảo hiểm xã hội một lần đối với người lao động hết hiệu lực thi hành kể từ ngày Luật này có hiệu lực thi hành.",
       "global_page": 62,
-      "score": 54.2917714369624,
+      "score": 0.01612907070531888,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:140",
@@ -86,8 +35,86 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "status",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.1:19:0",
+      "article_id": "124/2025/QH15:article:44",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. Luật Giáo dục nghề nghiệp số 74/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 97/2015/QH13, Luật số 21/2017/QH14, Luật số 43/2019/QH14 và Luật số 84/2025/QH15 (sau đây gọi là Luật Giáo dục nghề nghiệp số 74/2014/QH13) hết hiệu lực từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 2 Điều này và các nội dung liên quan trong Điều 45 Luật này.",
+      "global_page": 19,
+      "score": 0.015873054246090704,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:44.1",
+      "provision_path": "44.1",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
+      "article_id": "45/2019/QH14:article:220",
+      "logical_doc_id": "45/2019/QH14",
+      "text": "Hiệu lực thi hành Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021. Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật này có hiệu lực. Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã giao kết có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật này được tiếp tục thực hiện, trừ trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật này. Chế độ lao động đối với cán bộ, công chức, viên chức, người thuộc lực lượng Quân đội nhân dân, Công an nhân dân, tổ chức xã hội, xã viên hợp tác xã, người làm việc không có quan hệ lao động do các văn bản pháp luật khác quy định nhưng tùy từng đối tượng mà được áp dụng một số quy định trong Bộ luật này. Bộ luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 8 thông qua ngày 20 tháng 11 năm 2019./. CHỦ TỊCH QUỐC HỘI Nguyễn Thị Kim Ngân",
+      "global_page": 68,
+      "score": 0.015540900742007332,
+      "effective_from": "2021-01-01",
+      "effective_to": null,
+      "provision_id": "45/2019/QH14:article:220",
+      "provision_path": "220",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2019-11-20",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "71/2025/QH15:71/2025/QH15:article:50:22:0",
+      "article_id": "71/2025/QH15:article:50",
+      "logical_doc_id": "71/2025/QH15",
+      "text": "Hiệu lực thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này. Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Luật này. Trừ trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Luật này thì đối tượng được ưu đãi được áp dụng mức ưu đãi có lợi nhất.",
+      "global_page": 22,
+      "score": 0.015303062406444417,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "71/2025/QH15:article:50",
+      "provision_path": "50",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-06-14",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.3333333333333333,
+    "claims": [
+      {
+        "claim": "Luật Dân số bắt đầu có hiệu lực chung vào ngày 01/07/2026.",
+        "evidence_chunk_ids": [],
+        "rationale": "Các đoạn trích dẫn không chứa thông tin về ngày hiệu lực của Luật Dân số (113/2025/QH15). Đoạn 113/2025/QH15:113/2025/QH15:provision:30.3:12:0 chỉ nêu ngày thông qua là 10/12/2025 và ngày hết hiệu lực của Pháp lệnh Dân số là 'kể từ ngày Luật này có hiệu lực thi hành', nhưng không nêu rõ ngày hiệu lực cụ thể của Luật Dân số là 01/07/2026. Các đoạn khác liên quan đến các luật khác (Bảo hiểm xã hội, Giáo dục nghề nghiệp, Lao động). Do đó, không có đoạn nào xác nhận ngày hiệu lực là 01/07/2026.",
+        "verdict": "insufficient"
+      },
+      {
+        "claim": "Pháp lệnh Dân số số 06/2003/PL-UBTVQH11 hết hiệu lực kể từ ngày Luật Dân số có hiệu lực thi hành.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.3:12:0"
+        ],
+        "rationale": "Đoạn 113/2025/QH15:113/2025/QH15:provision:30.3:12:0 nêu rõ: 'Pháp lệnh Dân số số 06/2003/PL-UBTVQH11... hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Pháp lệnh Dân số số 06/2003/PL-UBTVQH11 không còn hiệu lực sau mốc 01/07/2026.",
+        "evidence_chunk_ids": [],
+        "rationale": "Mặc dù đoạn 113/2025/QH15:113/2025/QH15:provision:30.3:12:0 xác nhận Pháp lệnh Dân số hết hiệu lực khi Luật Dân số có hiệu lực, nhưng không có đoạn nào xác nhận ngày hiệu lực của Luật Dân số là 01/07/2026. Do đó, không thể xác nhận Pháp lệnh hết hiệu lực cụ thể sau mốc 01/07/2026 dựa trên các đoạn trích dẫn đã cho.",
+        "verdict": "insufficient"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

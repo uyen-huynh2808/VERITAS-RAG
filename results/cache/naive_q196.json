@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một doanh nghiệp tuyển nhân lực công nghiệp công nghệ số chất lượng cao và muốn biết cả ưu đãi thuế thu nhập cá nhân lẫn việc khái niệm này được bổ sung vào Bộ luật Lao động; cần kết hợp những sửa đổi nào của Điều 49?",
-  "answer": "Điều 49 của Luật số 71/2025/QH15 đã được sửa đổi, bổ sung để:\n\n* Bổ sung khoản 17 vào Điều 4 của Luật Thuế thu nhập cá nhân, quy định các khoản thu nhập của nhân lực công nghiệp công nghệ số chất lượng cao được miễn thuế trong 5 năm (điều kiện thu nhập từ dự án công nghiệp công nghệ số, nghiên cứu‑phát triển, chip bán dẫn, AI, …).  \n* Bổ sung khoản 8a vào Điều 154 của Bộ luật Lao động, đưa “nhân lực công nghiệp công nghệ số chất lượng cao” vào danh mục người lao động được ưu đãi.\n\nNhư vậy, doanh nghiệp cần áp dụng các sửa đổi trên của Điều 49 để hưởng ưu đãi thuế thu nhập cá nhân và để biết khái niệm này đã được bổ sung vào Bộ luật Lao động.  \n\nNguồn: 71/2025/QH15.  \n\nNguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15.   Nguồn: 71/2025/QH15",
-  "latency_ms": 23085.19150002394,
+  "answer": "Cần áp dụng các sửa đổi, bổ sung của Điều 49 trong Luật số 71/2025/QH15, vì Điều 49 quy định việc bổ sung các khoản ưu đãi thuế thu nhập cá nhân cho nhân lực công nghiệp công nghệ số chất lượng cao và việc đưa khái niệm này vào Bộ luật Lao động.  \n\nNguồn: 71/2025/QH15. Nguồn: 71/2025/QH15.",
+  "latency_ms": 941.6368999955012,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:49:21:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật số 71/2025/QH15 quy định việc bổ sung các khoản ưu đãi thuế thu nhập cá nhân cho nhân lực công nghiệp công nghệ số chất lượng cao.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn từ Điều 49 nêu rõ việc bổ sung khoản 17 vào Điều 4 của Luật Thuế thu nhập cá nhân, quy định các khoản thu nhập của nhân lực công nghiệp công nghệ số chất lượng cao là miễn thuế trong thời hạn 05 năm.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật số 71/2025/QH15 quy định việc đưa khái niệm nhân lực công nghiệp công nghệ số chất lượng cao vào Bộ luật Lao động.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn từ Điều 49 nêu rõ việc bổ sung khoản 8a vào Điều 154 của Bộ luật Lao động, trong đó định nghĩa 'Nhân lực công nghiệp công nghệ số chất lượng cao theo quy định của pháp luật về công nghiệp công nghệ số.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cần áp dụng các sửa đổi, bổ sung của Điều 49 trong Luật số 71/2025/QH15 để đáp ứng yêu cầu về ưu đãi thuế và khái niệm trong Bộ luật Lao động.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:49:21:0"
+        ],
+        "rationale": "Điều 49 của Luật số 71/2025/QH15 là điều khoản trực tiếp thực hiện việc sửa đổi, bổ sung các luật liên quan (Luật Thuế thu nhập cá nhân và Bộ luật Lao động) như được mô tả trong câu hỏi và các đoạn văn bản hỗ trợ.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

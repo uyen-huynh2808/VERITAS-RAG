@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2026, văn bản nào trong bộ tài liệu có một nhóm điều khoản về giáo dục nghề nghiệp bắt đầu có hiệu lực riêng?",
-  "answer": "Luật 124/2025/QH15 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, đánh dấu việc một nhóm điều khoản về giáo dục nghề nghiệp bắt đầu có hiệu lực riêng.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 936.4886999828741,
+  "answer": "Luật 124/2025/QH15 có hiệu lực thi hành từ ngày 01/01/2026, đánh dấu sự khởi đầu của nhóm các điều khoản liên quan đến giáo dục nghề nghiệp trong văn bản này.  \nNguồn: 124/2025/QH15.",
+  "latency_ms": 967.4850000010338,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.1:19:0",
@@ -74,5 +74,26 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.5,
+    "claims": [
+      {
+        "claim": "Luật 124/2025/QH15 có hiệu lực thi hành từ ngày 01/01/2026.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:44.1:19:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật 124/2025/QH15 đánh dấu sự khởi đầu của nhóm các điều khoản liên quan đến giáo dục nghề nghiệp trong văn bản này.",
+        "evidence_chunk_ids": [],
+        "rationale": "Các đoạn trích chỉ xác nhận hiệu lực của luật và sự hết hiệu lực của Luật Giáo dục nghề nghiệp 74/2014/QH13, không có thông tin nào xác nhận rằng Luật 124/2025/QH15 'đánh dấu sự khởi đầu của nhóm các điều khoản' như một khái niệm pháp lý cụ thể hay sự kiện riêng biệt ngoài việc thay thế luật cũ.",
+        "verdict": "insufficient"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

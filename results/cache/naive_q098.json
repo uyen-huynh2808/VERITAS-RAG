@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/07/2025, người có thời gian làm việc trong khu vực nhà nước trước 01/01/1995 có được tính thời gian này để hưởng bảo hiểm xã hội theo quy định chuyển tiếp không?",
   "answer": "Có. Thời gian làm việc trong khu vực nhà nước trước ngày 01/01/1995 được tính để hưởng bảo hiểm xã hội theo quy định của Chính phủ.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 15363.3629999822,
+  "latency_ms": 866.1722999968333,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:141:62:1",
@@ -74,5 +74,21 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Thời gian làm việc trong khu vực nhà nước trước ngày 01/01/1995 được tính để hưởng bảo hiểm xã hội theo quy định của Chính phủ.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:141:62:1",
+          "41/2024/QH15:41/2024/QH15:article:141:62:0"
+        ],
+        "rationale": "Cả hai đoạn trích đều nêu rõ: 'Người lao động có thời gian làm việc trong khu vực nhà nước trước ngày 01 tháng 01 năm 1995 thì thời gian này được tính để hưởng bảo hiểm xã hội theo quy định của Chính phủ.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

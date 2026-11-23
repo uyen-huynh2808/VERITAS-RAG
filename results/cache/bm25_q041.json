@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin chương trình đào tạo vào cơ sở dữ liệu chuyên ngành trước thời điểm nào?",
   "answer": "Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp **trước khi tuyển sinh, tổ chức đào tạo**.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 6116.782700002659,
+  "latency_ms": 906.4985000004526,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:20.1:9:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "1. Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp trước khi tuyển sinh, tổ chức đào tạo.",
       "global_page": 9,
-      "score": 73.10856260103066,
+      "score": 73.08744340534777,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:20.1",
@@ -24,7 +24,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "4. Cơ sở giáo dục đại học được nâng cấp từ trường cao đẳng và cơ sở giáo dục đại học có trường cao đẳng sáp nhập vào trước ngày 01 tháng 01 năm 2026 thì được tiếp tục tuyển sinh trình độ cao đẳng đến hết ngày 31 tháng 12 năm 2028 đối với các ngành, nghề mà trường cao đẳng đã được cấp giấy chứng nhận đăng ký hoạt động giáo dục nghề nghiệp, giấy chứng nhận đăng ký bổ sung hoạt động giáo dục nghề nghiệp; có trách nhiệm đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp theo quy định tại Điều 20 của Luật này.",
       "global_page": 19,
-      "score": 58.760501699643214,
+      "score": 58.738189715551144,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.4",
@@ -38,7 +38,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "b) Đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp theo quy định tại Điều 20 của Luật này. Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025. CHỦ TỊCH QUỐC HỘI 07/10/2026, 22:15 about:blank about:blank 20/21",
       "global_page": 20,
-      "score": 49.30230020339843,
+      "score": 49.2850357689827,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:45.15.b",
@@ -52,7 +52,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "2. Cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp là một thành phần của cơ sở dữ liệu quốc gia về giáo dục và đào tạo, gồm tập hợp các dữ liệu điện tử về giáo dục nghề nghiệp được sắp xếp, tổ chức để truy cập, khai thác, chia sẻ, quản lý, cập nhật thông tin về tổ chức, hoạt động, kết quả và điều kiện bảo đảm chất lượng của cơ sở hoạt động giáo dục nghề nghiệp.",
       "global_page": 1,
-      "score": 47.90122885432148,
+      "score": 47.88150329883513,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:3.2",
@@ -66,7 +66,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "4. Xây dựng và phát triển hệ thống văn bằng số, chứng chỉ số, học liệu số. Cung cấp, cập nhật thông tin vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp; quản lý, khai thác và sử dụng dữ liệu theo quy định.",
       "global_page": 5,
-      "score": 42.068023570894006,
+      "score": 42.05299617002246,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:10.4",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp trước khi tuyển sinh, tổ chức đào tạo.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:20.1:9:0"
+        ],
+        "rationale": "Trích dẫn trực tiếp từ văn bản: 'Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp trước khi tuyển sinh, tổ chức đào tạo.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

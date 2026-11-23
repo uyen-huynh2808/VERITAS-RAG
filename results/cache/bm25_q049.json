@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một quy định của Luật Công nghiệp công nghệ số về cùng một vấn đề khác với luật khác nhưng luật kia có cơ chế ưu đãi thuận lợi hơn; nguyên tắc lựa chọn quy định áp dụng theo Luật này là gì?",
-  "answer": "Khi có quy định khác nhau về cùng một vấn đề giữa Luật Công nghiệp công nghệ số và luật, nghị quyết khác của Quốc hội, nếu văn bản pháp luật khác có cơ chế, chính sách ưu đãi hoặc thuận lợi hơn, thì sẽ áp dụng mức ưu đãi có lợi nhất cho đối tượng được ưu đãi.  \n\nNguồn: 71/2025/QH15.",
-  "latency_ms": 10298.297799949069,
+  "answer": "Khi có quy định khác nhau về cùng một vấn đề giữa Luật Công nghiệp công nghệ số và luật, nghị quyết khác của Quốc hội, thì nếu văn bản pháp luật khác có cơ chế, chính sách ưu đãi hoặc thuận lợi hơn, đối tượng được ưu đãi sẽ được áp dụng mức ưu đãi có lợi nhất.  \nNguồn: 71/2025/QH15:article:50.",
+  "latency_ms": 1050.8908000047086,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:50:22:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Hiệu lực thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này. Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Luật này. Trừ trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Luật này thì đối tượng được ưu đãi được áp dụng mức ưu đãi có lợi nhất.",
       "global_page": 22,
-      "score": 64.38925664467399,
+      "score": 64.37915133756785,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:50",
@@ -24,7 +24,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Ưu đãi đối với khu công nghệ số tập trung Khu công nghệ số tập trung được áp dụng chính sách ưu đãi đầu tư đối với địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định của pháp luật về đầu tư và pháp luật khác có liên quan.",
       "global_page": 10,
-      "score": 46.5726182441608,
+      "score": 46.56155490805885,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:24",
@@ -38,7 +38,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Đầu tư, thu hút nguồn lực phát triển hạ tầng công nghiệp công nghệ số Hoạt động đầu tư xây dựng hạ tầng công nghiệp công nghệ số là ngành, nghề đặc biệt ưu đãi đầu tư, được hưởng ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế; đất đai và pháp luật khác có liên quan. Nhà nước ưu tiên bố trí nguồn vốn ngân sách để đầu tư xây dựng hạ tầng công nghiệp công nghệ số thiết yếu, dùng chung như sau: Cơ sở nghiên cứu, thiết kế, sản xuất thử nghiệm sản phẩm, dịch vụ công nghệ số; Phòng thí nghiệm trọng điểm dùng chung quốc gia về công nghệ số; Cơ sở đo kiểm, thử nghiệm, đánh giá sản phẩm, dịch vụ công nghệ số; Trung tâm dữ liệu; đ) Khu công nghệ số tập trung; Hạ tầng công nghiệp công nghệ số thiết yếu, dùng chung khác. Hạ tầng công nghiệp công nghệ số được nhà nước đầu tư quy định tại khoản 2 Điều này là một loại tài sản kết cấu hạ tầng và được quản lý, khai thác, vận hành theo quy định của pháp luật về quản lý, sử dụng tài sản công. Tổ chức, doanh nghiệp được nhập khẩu dây chuyền công nghệ, thiết bị, máy móc, công cụ đã qua sử dụng phục vụ hoạt động đào tạo, nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ số đáp ứng tiêu chí do Bộ trưởng Bộ Khoa học và Công nghệ quy định. Chính phủ quy định chi tiết Điều này.",
       "global_page": 9,
-      "score": 41.811187829225666,
+      "score": 41.7968052909081,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:21",
@@ -52,7 +52,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Hỗ trợ, ưu đãi dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số là ngành, nghề đặc biệt ưu đãi đầu tư, được hưởng ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế; đất đai và pháp luật khác có liên quan. Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số được hỗ trợ kinh phí trực tiếp từ ngân sách địa phương theo quy định của Luật Ngân sách nhà nước hoặc từ Chương trình phát triển công nghiệp công nghệ số cho các hoạt động bao gồm: Đào tạo phát triển nguồn nhân lực công nghiệp công nghệ số;",
       "global_page": 12,
-      "score": 41.78747029490379,
+      "score": 41.77543121487778,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:29",
@@ -66,7 +66,7 @@
       "logical_doc_id": "71/2025/QH15",
       "text": "Ưu đãi thuê, mua sắm sản phẩm, dịch vụ công nghệ số sử dụng vốn ngân sách nhà nước Các sản phẩm, dịch vụ công nghệ số đáp ứng quy định của Bộ trưởng Bộ Khoa học và Công nghệ thì được hưởng ưu đãi về lựa chọn nhà thầu theo quy định của pháp luật về đấu thầu. Đối với gói thầu thuê, mua sắm sản phẩm, dịch vụ công nghệ số sử dụng ngân sách nhà nước để thực hiện các nhiệm vụ trọng điểm về chuyển đổi số quốc gia hoặc theo yêu cầu tại nghị quyết của Quốc hội, Ủy ban Thường vụ Quốc hội, Chính phủ, quyết định của Thủ tướng Chính phủ được thực hiện theo hình thức chỉ định thầu hoặc lựa chọn nhà thầu trong trường hợp đặc biệt theo quy định của pháp luật về đấu thầu. Nhà nước đặt hàng cho tổ chức, doanh nghiệp, cá nhân nghiên cứu, sản xuất và cung cấp sản phẩm, dịch vụ công nghệ số trọng điểm; sản phẩm, dịch vụ công nghệ số thuộc các dự án quan trọng quốc gia, dự án có",
       "global_page": 13,
-      "score": 41.44553868006534,
+      "score": 41.43186047445976,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "71/2025/QH15:article:31",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Khi có quy định khác nhau về cùng một vấn đề giữa Luật Công nghiệp công nghệ số và luật, nghị quyết khác của Quốc hội, thì áp dụng quy định của Luật Công nghiệp công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:50:22:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Luật này.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nếu văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Luật Công nghiệp công nghệ số, thì đối tượng được ưu đãi sẽ được áp dụng mức ưu đãi có lợi nhất.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:50:22:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Trừ trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Luật này thì đối tượng được ưu đãi được áp dụng mức ưu đãi có lợi nhất.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

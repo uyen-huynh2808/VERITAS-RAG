@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Các yếu tố dân số phải được lồng ghép vào những loại chiến lược, quy hoạch, kế hoạch hoặc dự án nào?",
   "answer": "Các yếu tố dân số phải được lồng ghép vào: chiến lược, quy hoạch, kế hoạch, chương trình, đề án và dự án phát triển kinh tế‑xã hội, quốc phòng, an ninh.  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 7934.6205000183545,
+  "latency_ms": 2153.5194000025513,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:article:4:2:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "Lồng ghép yếu tố dân số vào chiến lược, quy hoạch, kế hoạch, chương trình, đề án, dự án phát triển kinh tế - xã hội, quốc phòng, an ninh",
       "global_page": 2,
-      "score": 72.23006316990973,
+      "score": 72.21915056494421,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:article:4",
@@ -24,7 +24,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "2. Việc lồng ghép yếu tố dân số vào chiến lược, quy hoạch, kế hoạch, chương trình, đề án, dự án phát triển kinh tế - xã hội, quốc phòng, an ninh bảo đảm các nguyên tắc sau đây:",
       "global_page": 2,
-      "score": 69.81691755112216,
+      "score": 69.79898874559578,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:4.2",
@@ -38,7 +38,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "3. Việc lồng ghép yếu tố dân số vào chiến lược, quy hoạch, kế hoạch, chương trình, đề án, dự án phát triển kinh tế - xã hội, quốc phòng, an ninh thực hiện theo quy định của Thủ tướng Chính phủ.",
       "global_page": 2,
-      "score": 67.66963871549562,
+      "score": 67.65782186129724,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:4.3",
@@ -52,7 +52,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "4. Lồng ghép các yếu tố dân số vào xây dựng và triển khai thực hiện chiến lược, quy hoạch, kế hoạch, chương trình, đề án, dự án phát triển kinh tế - xã hội của cả nước, từng khu vực, từng vùng, từng ngành, từng địa phương và từng tổ chức.",
       "global_page": 2,
-      "score": 65.02877040731747,
+      "score": 65.01056183610217,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:3.4",
@@ -66,7 +66,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "a) Thống nhất, đồng bộ yếu tố dân số giữa các chiến lược, quy hoạch, kế hoạch, chương trình, đề án, dự án phát triển kinh tế - xã hội, quốc phòng, an ninh;",
       "global_page": 2,
-      "score": 53.6598755248043,
+      "score": 53.64389938460418,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:4.2.a",
@@ -74,5 +74,24 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Các yếu tố dân số phải được lồng ghép vào chiến lược, quy hoạch, kế hoạch, chương trình, đề án và dự án phát triển kinh tế - xã hội, quốc phòng, an ninh.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:article:4:2:0",
+          "113/2025/QH15:113/2025/QH15:provision:4.2:2:0",
+          "113/2025/QH15:113/2025/QH15:provision:4.3:2:0",
+          "113/2025/QH15:113/2025/QH15:provision:3.4:2:0",
+          "113/2025/QH15:113/2025/QH15:provision:4.2.a:2:0"
+        ],
+        "rationale": "Các đoạn trích dẫn từ văn bản 113/2025/QH15 đều nêu rõ việc lồng ghép yếu tố dân số vào các loại hình chiến lược, quy hoạch, kế hoạch, chương trình, đề án, dự án phát triển kinh tế - xã hội, quốc phòng, an ninh.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

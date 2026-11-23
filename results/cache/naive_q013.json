@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Trợ cấp mất việc làm được tính theo nguyên tắc nào và mức tối thiểu là bao nhiêu tháng tiền lương?",
-  "answer": "Trợ cấp mất việc làm được tính dựa trên nguyên tắc trả 01 tháng tiền lương cho mỗi năm làm việc, nhưng mức tối thiểu không được dưới 02 tháng tiền lương.  \nNguồn: 45/2019/QH14:article:47.",
-  "latency_ms": 19174.194600025658,
+  "answer": "Trợ cấp mất việc làm được tính dựa trên nguyên tắc trả 01 tháng tiền lương cho mỗi năm làm việc (theo thời gian làm việc thực tế trừ thời gian đã tham gia bảo hiểm thất nghiệp và thời gian đã được trả trợ cấp thôi việc, trợ cấp mất việc làm), nhưng mức tối thiểu không được dưới 02 tháng tiền lương.  \nNguồn: 45/2019/QH14:article:47.",
+  "latency_ms": 755.323799996404,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:47:16:0",
@@ -36,9 +36,9 @@
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:89:44:0",
       "article_id": "41/2024/QH15:article:89",
       "logical_doc_id": "41/2024/QH15",
-      "text": "Mức trợ cấp tuất một lần Mức trợ cấp tuất một lần đối với thân nhân của đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này bằng mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội nhân với số năm đóng bảo hiểm xã hội nhưng không thấp hơn 03 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội. Mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội để tính trợ cấp tuất một lần thực hiện theo quy định tại Điều 72 của Luật này tính đến thời điểm dừng đóng. Mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội được quy định như sau: Bằng 1,5 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho những năm đóng bảo hiểm xã hội trước năm 2014. Trường hợp thời gian đóng bảo hiểm xã hội có cả trước và sau năm 2014 mà thời gian đóng trước năm 2014 có tháng lẻ thì những tháng lẻ đó được chuyển sang giai đoạn đóng bảo hiểm xã hội từ năm 2014 trở đi; Bằng 02 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho các năm đóng bảo hiểm xã hội từ năm 2014 trở đi. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng lương hưu hoặc đang tạm dừng hưởng lương hưu chết được tính theo thời gian đã hưởng lương hưu và được quy định như sau: Trường hợp chết trong 02 tháng đầu thì mức trợ cấp tuất một lần bằng 48 tháng lương hưu của tháng đang hưởng; Trường hợp chết từ tháng thứ ba trở đi thì cứ mỗi tháng mức trợ cấp tuất một lần giảm 0,5 tháng lương hưu so với mức trợ cấp quy định tại điểm a khoản này nhưng không thấp hơn 03 tháng lương hưu của tháng đang hưởng. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đã nghỉ việc hưởng bảo hiểm xã hội một lần trước khi chết bằng 03 tháng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng của tháng đang hưởng. Mức tham chiếu dùng để tính trợ cấp tuất một lần là mức tham chiếu tại tháng mà đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này chết. Chính phủ quy định việc giải quyết chế độ tử tuất đối với trường hợp người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng chưa nghỉ việc hoặc còn bảo lưu thời gian đóng bảo hiểm xã hội và người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đồng thời là người đang hưởng lương hưu.",
+      "text": "Mức trợ cấp tuất một lần Mức trợ cấp tuất một lần đối với thân nhân của đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này bằng mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội nhân với số năm đóng bảo hiểm xã hội nhưng không thấp hơn 03 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội. Mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội để tính trợ cấp tuất một lần thực hiện theo quy định tại Điều 72 của Luật này tính đến thời điểm dừng đóng. Mức trợ cấp tuất cho mỗi năm đóng bảo hiểm xã hội được quy định như sau: Bằng 1,5 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho những năm đóng bảo hiểm xã hội trước năm 2014. Trường hợp thời gian đóng bảo hiểm xã hội có cả trước và sau năm 2014 mà thời gian đóng trước năm 2014 có tháng lẻ thì những tháng lẻ đó được chuyển sang giai đoạn đóng bảo hiểm xã hội từ năm 2014 trở đi; Bằng 02 tháng mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội cho các năm đóng bảo hiểm xã hội từ năm 2014 trở đi. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng lương hưu hoặc đang tạm dừng hưởng lương hưu chết được tính theo thời gian đã hưởng lương hưu và được quy định như sau: Trường hợp chết trong 02 tháng đầu thì mức trợ cấp tuất một lần bằng 48 tháng lương hưu của tháng đang hưởng; Trường hợp chết từ tháng thứ ba trở đi thì cứ mỗi tháng mức trợ cấp tuất một lần giảm 0,5 tháng lương hưu so với mức trợ cấp quy định tại điểm a khoản này nhưng không thấp hơn 03 tháng lương hưu của tháng đang hưởng. Mức trợ cấp tuất một lần đối với thân nhân của người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đã nghỉ việc hưởng bảo hiểm xã hội một lần trước khi chết bằng 03 tháng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng của tháng đang hưởng. Mức tham chiếu dùng để tính trợ cấp tuất một lần là mức tham chiếu tại tháng mà đối tượng quy định tại điểm a khoản 1 Điều 88 của Luật này chết. Chính phủ quy định việc giải quyết chế độ tử tuất đối với trường hợp người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng chưa nghỉ việc hoặc còn bảo lưu thời gian đóng bảo hiểm xã hội và người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng đồng thời là người đang hưởng lương hưu.",
       "global_page": 44,
-      "score": 0.6301687955856323,
+      "score": 0.6327959895133972,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:89",
@@ -52,7 +52,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Trợ cấp thai sản Trợ cấp thai sản một tháng của người lao động quy định tại các điều 51, 52, 53, 54, 55, 56 và 57 của Luật này bằng 100% mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc của 06 tháng gần nhất trước khi nghỉ việc hưởng chế độ thai sản. Đối với người lao động đóng bảo hiểm xã hội bắt buộc chưa đủ 06 tháng thì trợ cấp thai sản của người lao động quy định tại Điều 51, Điều 52, các khoản 2, 5, 6 và 7 Điều 53, các khoản 1, 2 và 4 Điều 54, khoản 2 Điều 55 và Điều 57 của Luật này là mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc của các tháng đã đóng. Trợ cấp thai sản một ngày đối với trường hợp quy định tại Điều 51 và khoản 2 Điều 53 của Luật này được tính bằng trợ cấp thai sản một tháng chia cho 24 ngày. Trợ cấp thai sản khi sinh con, nhận con khi nhờ mang thai hộ hoặc nhận nuôi con nuôi dưới 06 tháng tuổi được tính theo mức trợ cấp thai sản quy định tại khoản 1 Điều này, trường hợp có ngày lẻ hoặc trường hợp quy định tại Điều 52 và Điều 57 của Luật này thì mức trợ cấp mỗi ngày được tính bằng mức trợ cấp thai sản một tháng chia cho 30 ngày. Trợ cấp thai sản của lao động nữ mang thai hộ, lao động nữ nhờ mang thai hộ được thực hiện theo quy định tại các khoản 1, 2 và 3 Điều này và được tính trên cơ sở mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc theo quy định tại Điều này trước khi nghỉ việc hưởng chế độ thai sản của lao động nữ mang thai hộ, lao động nữ nhờ mang thai hộ. Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định việc tính, việc xác định điều kiện đối với từng trường hợp hưởng chế độ thai sản.",
       "global_page": 30,
-      "score": 0.6136623024940491,
+      "score": 0.6136622428894043,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:59",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Trợ cấp mất việc làm được tính bằng 01 tháng tiền lương cho mỗi năm làm việc.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:47:16:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'cứ mỗi năm làm việc trả 01 tháng tiền lương'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Thời gian làm việc để tính trợ cấp mất việc làm là tổng thời gian làm việc thực tế trừ đi thời gian đã tham gia bảo hiểm thất nghiệp và thời gian đã được trả trợ cấp thôi việc, trợ cấp mất việc làm.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:47:16:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'Thời gian làm việc để tính trợ cấp mất việc làm là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp... và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Mức trợ cấp mất việc làm tối thiểu không được dưới 02 tháng tiền lương.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:47:16:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'nhưng ít nhất bằng 02 tháng tiền lương.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

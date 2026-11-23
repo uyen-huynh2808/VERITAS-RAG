@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Theo Luật Giáo dục nghề nghiệp, cơ sở tham gia hoạt động giáo dục nghề nghiệp gồm những nhóm cơ sở nào ngoài cơ sở giáo dục nghề nghiệp?",
   "answer": "Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm:  \n- Trung tâm giáo dục nghề nghiệp;  \n- Trung tâm giáo dục nghề nghiệp – giáo dục thường xuyên;  \n- Trung tâm giáo dục thường xuyên;  \n- Trung tâm khác có chức năng hoạt động giáo dục nghề nghiệp (gọi chung là “trung tâm”);  \n- Doanh nghiệp;  \n- Hợp tác xã;  \n- Cơ sở giáo dục đại học.  \n\nNguồn: 124/2025/QH15.",
-  "latency_ms": 6210.480500012636,
+  "latency_ms": 962.6075999985915,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:7.1:3:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "1. Cơ sở hoạt động giáo dục nghề nghiệp gồm cơ sở giáo dục nghề nghiệp và cơ sở tham gia hoạt động giáo dục nghề nghiệp.",
       "global_page": 3,
-      "score": 59.59554222568635,
+      "score": 59.57505483801076,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:7.1",
@@ -24,7 +24,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "3. Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm trung tâm giáo dục nghề nghiệp, trung tâm giáo dục nghề nghiệp - giáo dục thường xuyên, trung tâm giáo dục thường xuyên, trung tâm khác có chức năng hoạt động giáo dục nghề nghiệp (sau đây gọi là trung tâm), doanh nghiệp, hợp tác xã, cơ sở giáo dục đại học. Cơ sở tham gia hoạt động giáo dục nghề nghiệp đủ điều kiện theo quy định được thực hiện các chương trình sau:",
       "global_page": 4,
-      "score": 57.49937937987056,
+      "score": 57.4804741965297,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:7.3",
@@ -38,7 +38,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "2. Cơ sở giáo dục nghề nghiệp liên kết với cơ sở hoạt động giáo dục nghề nghiệp trong nước, tổ chức giáo dục, cơ sở giáo dục nước ngoài, doanh nghiệp để triển khai các hoạt động sau đây:",
       "global_page": 17,
-      "score": 52.741138111721526,
+      "score": 52.71492547467432,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:41.2",
@@ -52,7 +52,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "2. Cơ sở tham gia hoạt động giáo dục nghề nghiệp áp dụng quy định của Luật này trong phạm vi hoạt động giáo dục nghề nghiệp.",
       "global_page": 1,
-      "score": 50.75444001654996,
+      "score": 50.739957212376055,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:provision:2.2",
@@ -66,7 +66,7 @@
       "logical_doc_id": "124/2025/QH15",
       "text": "Phạm vi điều chỉnh Luật này quy định về hoạt động giáo dục nghề nghiệp trong hệ thống giáo dục quốc dân; tổ chức và hoạt động của cơ sở giáo dục nghề nghiệp; quyền hạn và trách nhiệm của tổ chức, cá nhân tham gia hoạt động giáo dục nghề nghiệp; quản lý nhà nước về giáo dục nghề nghiệp.",
       "global_page": 1,
-      "score": 49.90561883120095,
+      "score": 49.89213383527329,
       "effective_from": "2026-01-01",
       "effective_to": null,
       "provision_id": "124/2025/QH15:article:1",
@@ -74,5 +74,68 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm trung tâm giáo dục nghề nghiệp.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:7.3:4:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'trung tâm giáo dục nghề nghiệp' là một trong các cơ sở tham gia hoạt động giáo dục nghề nghiệp.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm trung tâm giáo dục nghề nghiệp - giáo dục thường xuyên.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:7.3:4:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'trung tâm giáo dục nghề nghiệp - giáo dục thường xuyên' là một trong các cơ sở tham gia hoạt động giáo dục nghề nghiệp.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm trung tâm giáo dục thường xuyên.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:7.3:4:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'trung tâm giáo dục thường xuyên' là một trong các cơ sở tham gia hoạt động giáo dục nghề nghiệp.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm trung tâm khác có chức năng hoạt động giáo dục nghề nghiệp (gọi chung là 'trung tâm').",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:7.3:4:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'trung tâm khác có chức năng hoạt động giáo dục nghề nghiệp (sau đây gọi là trung tâm)' là một trong các cơ sở tham gia hoạt động giáo dục nghề nghiệp.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm doanh nghiệp.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:7.3:4:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'doanh nghiệp' là một trong các cơ sở tham gia hoạt động giáo dục nghề nghiệp.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm hợp tác xã.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:7.3:4:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'hợp tác xã' là một trong các cơ sở tham gia hoạt động giáo dục nghề nghiệp.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cơ sở tham gia hoạt động giáo dục nghề nghiệp bao gồm cơ sở giáo dục đại học.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:7.3:4:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê rõ 'cơ sở giáo dục đại học' là một trong các cơ sở tham gia hoạt động giáo dục nghề nghiệp.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

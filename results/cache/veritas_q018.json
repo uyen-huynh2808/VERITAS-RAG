@@ -1,75 +1,24 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Trong trường hợp một người thuộc đồng thời một số nhóm đối tượng tại khoản 1 Điều 2, Luật Bảo hiểm xã hội ưu tiên nhóm nào trong một số trường hợp cụ thể?",
-  "answer": "Không đủ thông tin trong tài liệu.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 26428.26380004408,
+  "answer": "Trong trường hợp một người đồng thời thuộc nhiều nhóm đối tượng tại khoản 1 Điều 2, Luật Bảo hiểm xã hội quy định ưu tiên nhóm có điểm quy định “đến trước” trong thứ tự liệt kê (ví dụ: nếu đồng thời thuộc các điểm g và k cùng với một trong các điểm a, i hoặc l, thì sẽ áp dụng nhóm có điểm xuất hiện sớm hơn trong danh sách a‑i‑l). Nguồn: 41/2024/QH15:article:2.  \n\nNguồn: 41/2024/QH15.",
+  "latency_ms": 1715.4069999960484,
   "retrieved_chunks": [
     {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:139:61:0",
-      "article_id": "41/2024/QH15:article:139",
+      "chunk_id": "41/2024/QH15:41/2024/QH15:article:2:3:0",
+      "article_id": "41/2024/QH15:article:2",
       "logical_doc_id": "41/2024/QH15",
-      "text": "Sửa đổi, bổ sung một số luật có liên quan đến bảo hiểm xã hội Sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động số 84/2015/QH13 như sau: Sửa đổi, bổ sung khoản 7 Điều 42 như sau: '7. Chi tổ chức và hoạt động bảo hiểm tai nạn lao động, bệnh nghề nghiệp thực hiện theo quy định của Luật Bảo hiểm xã hội.'; Sửa đổi, bổ sung khoản 1 Điều 43 như sau: '1. Đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp theo quy định tại Mục này là người lao động tham gia bảo hiểm xã hội bắt buộc theo quy định tại các điểm a, b, c, d, đ, e, i và l khoản 1 Điều 2 và người sử dụng lao động quy định tại khoản 3 Điều 2 của Luật Bảo hiểm xã hội.'; Sửa đổi, bổ sung điểm b khoản 2 Điều 44 như sau: 'b) Tiền sinh lời của hoạt động đầu tư từ quỹ theo quy định tại Điều 120 và Điều 121 của Luật Bảo hiểm xã hội;'; Sửa đổi, bổ sung khoản 3 Điều 49 như sau: '3. Việc tạm dừng, hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng, trợ cấp phục vụ thực hiện theo quy định tại Điều 75 của Luật Bảo hiểm xã hội; hồ sơ, trình tự giải quyết hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng thực hiện theo quy định tại Điều 80 và Điều 81 của Luật Bảo hiểm xã hội.'; đ) Sửa đổi, bổ sung khoản 5 Điều 49 như sau: '5. Người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng khi ra nước ngoài để định cư được giải quyết hưởng trợ cấp một lần; mức trợ cấp một lần bằng 03 tháng mức trợ cấp đang hưởng. Hồ sơ, trình tự giải quyết trợ cấp một lần thực hiện theo quy định của Luật Bảo hiểm xã hội.'; Sửa đổi, bổ sung khoản 3 Điều 53 như sau: '3. Người lao động bị chết trong thời gian điều trị thương tật, bệnh tật mà chưa được giám định mức suy giảm khả năng lao động. Hồ sơ hưởng chế độ tử tuất trong trường hợp người lao động bị chết do tai nạn lao động, bệnh nghề nghiệp thực hiện theo quy định tại khoản 1 Điều 90 của Luật Bảo hiểm xã hội.'. Sửa đổi, bổ sung điểm e khoản 3 Điều 57 của Luật Việc làm số 38/2013/QH13 như sau:",
-      "global_page": 61,
-      "score": 71.29662054931724,
+      "text": "Đối tượng quy định tại điểm b và điểm i khoản 1 Điều này đồng thời cũng thuộc đối tượng quy định tại điểm a hoặc điểm l khoản 1 Điều này thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng tương ứng quy định tại điểm b hoặc điểm i khoản 1 Điều này; Đối tượng quy định tại điểm i và điểm n khoản 1 Điều này làm việc tại nhiều doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã thì tham gia bảo hiểm xã hội bắt buộc tại doanh nghiệp, hợp tác xã hoặc liên hiệp hợp tác xã đầu tiên tham gia quản lý, điều hành; Đối tượng quy định tại điểm g và điểm k khoản 1 Điều này đồng thời thuộc đối tượng quy định tại một trong các điểm a, i và l khoản 1 Điều này thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng tương ứng quy định tại điểm a, i hoặc l khoản 1 Điều này theo thứ tự đến trước; đ) Đối tượng quy định tại điểm k khoản 1 Điều này đồng thời thuộc đối tượng quy định tại điểm m hoặc điểm n khoản 1 Điều này thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng quy định tại điểm k khoản 1 Điều này; Đối tượng quy định tại điểm m và điểm n khoản 1 Điều này đồng thời thuộc nhiều đối tượng quy định tại khoản 1 Điều này thì việc tham gia bảo hiểm xã hội bắt buộc theo quy định của Chính phủ; Đối tượng quy định tại điểm e khoản 1 Điều này đồng thời thuộc đối tượng quy định tại điểm k hoặc điểm m khoản 1 Điều này thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng quy định tại điểm e khoản 1 Điều này. Ủy ban Thường vụ Quốc hội quyết định việc tham gia bảo hiểm xã hội bắt buộc đối với đối tượng khác ngoài đối tượng quy định tại khoản 1 Điều này mà có việc làm, thu nhập ổn định, thường xuyên trên cơ sở đề xuất của Chính phủ phù hợp với điều kiện phát triển kinh tế - xã hội từng thời kỳ. Trường hợp không thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc bao gồm: Người đang hưởng lương hưu, trợ cấp bảo hiểm xã hội, trợ cấp hằng tháng. Chính phủ quy định đối tượng hưởng trợ cấp bảo hiểm xã hội, trợ cấp hằng tháng không thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc; Lao động là người giúp việc gia đình; Đối tượng quy định tại điểm m và điểm n khoản 1 Điều này đã đủ tuổi nghỉ hưu theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động, trừ trường hợp thời gian đóng bảo hiểm xã hội còn thiếu tối đa 06 tháng quy định tại khoản 7 Điều 33 của Luật",
+      "global_page": 3,
+      "score": 0.016393507068702722,
       "effective_from": "2025-07-01",
       "effective_to": null,
-      "provision_id": "41/2024/QH15:article:139",
-      "provision_path": "139",
+      "provision_id": "41/2024/QH15:article:2",
+      "provision_path": "2",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
-      "is_in_force_at_event": false
-    },
-    {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:72:38:0",
-      "article_id": "41/2024/QH15:article:72",
-      "logical_doc_id": "41/2024/QH15",
-      "text": "Bắt đầu tham gia bảo hiểm xã hội trong khoảng thời gian từ ngày 01 tháng 01 năm 2007 đến ngày 31 tháng 12 năm 2015 thì tính bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội của 10 năm cuối trước khi nghỉ hưu; đ) Bắt đầu tham gia bảo hiểm xã hội từ ngày 01 tháng 01 năm 2016 đến ngày 31 tháng 12 năm 2019 thì tính bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội của 15 năm cuối trước khi nghỉ hưu; Bắt đầu tham gia bảo hiểm xã hội từ ngày 01 tháng 01 năm 2020 đến ngày 31 tháng 12 năm 2024 thì tính bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội của 20 năm cuối trước khi nghỉ hưu; Bắt đầu tham gia bảo hiểm xã hội từ ngày 01 tháng 01 năm 2025 trở đi thì tính bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội của toàn bộ thời gian đóng bảo hiểm xã hội. Người lao động có toàn bộ thời gian đóng bảo hiểm xã hội theo chế độ tiền lương do người sử dụng lao động quyết định thì tính bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội của toàn bộ thời gian. Người lao động vừa có thời gian đóng bảo hiểm xã hội thuộc đối tượng thực hiện chế độ tiền lương do Nhà nước quy định, vừa có thời gian đóng bảo hiểm xã hội theo chế độ tiền lương do người sử dụng lao động quyết định thì tính bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội chung của các thời gian, trong đó thời gian đóng theo chế độ tiền lương do Nhà nước quy định được tính bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội theo quy định tại khoản 1 Điều này. Chính phủ quy định chi tiết Điều này và quy định mức bình quân tiền lương làm căn cứ đóng bảo hiểm xã hội đối với người lao động thực hiện chế độ tiền lương do Nhà nước quy định trong một số trường hợp đặc biệt.",
-      "global_page": 38,
-      "score": 70.71017536711905,
-      "effective_from": "2025-07-01",
-      "effective_to": null,
-      "provision_id": "41/2024/QH15:article:72",
-      "provision_path": "72",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2024-06-29",
-      "date_basis": "issued",
-      "is_in_force_at_event": false
-    },
-    {
-      "chunk_id": "45/2019/QH14:45/2019/QH14:article:219:67:0",
-      "article_id": "45/2019/QH14:article:219",
-      "logical_doc_id": "45/2019/QH14",
-      "text": "Điều kiện về tuổi hưởng lương hưu đối với một số trường hợp đặc biệt theo quy định của Chính phủ.'; Sửa đổi, bổ sung Điều 55 như sau: 'Điều 55. Điều kiện hưởng lương hưu khi suy giảm khả năng lao động Người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật này khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên được hưởng lương hưu với mức thấp hơn so với người đủ điều kiện hưởng lương hưu quy định tại các điểm a, b và c khoản 1 Điều 54 của Luật này nếu thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động khi bị suy giảm khả năng lao động từ 61% đến dưới 81%; Có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động khi bị suy giảm khả năng lao động từ 81% trở lên; Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành và bị suy giảm khả năng lao động từ 61% trở lên. Người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật này khi nghỉ việc có đủ 20 năm đóng bảo hiểm xã hội trở lên, bị suy giảm khả năng lao động từ 61% trở lên được hưởng lương hưu với mức thấp hơn so với người đủ điều kiện hưởng lương hưu quy định tại điểm a và điểm b khoản 2 Điều 54 của Luật này khi thuộc một trong các trường hợp sau đây: Có tuổi thấp hơn tối đa 10 tuổi so với tuổi nghỉ hưu quy định tại khoản 2 Điều 169 của Bộ luật Lao động; Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành.'; Sửa đổi, bổ sung khoản 1 Điều 73 như sau: ' 1. Người lao động hưởng lương hưu khi có đủ các điều kiện sau đây: Đủ tuổi nghỉ hưu theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động; Đủ 20 năm đóng bảo hiểm xã hội trở lên.'. Sửa đổi, bổ sung Điều 32 của Bộ luật Tố tụng dân sự số 92/2015/QH13 như sau: Sửa đổi, bổ sung tên điều, khoản 1; bổ sung các khoản 1a, 1b và 1c vào sau khoản 1 như sau: ' Điều 32. Những tranh chấp về lao động và tranh chấp liên quan đến lao động thuộc thẩm quyền giải quyết của Tòa án Tranh chấp lao động cá nhân giữa người lao động với",
-      "global_page": 67,
-      "score": 68.69031403729322,
-      "effective_from": "2021-01-01",
-      "effective_to": null,
-      "provision_id": "45/2019/QH14:article:219",
-      "provision_path": "219",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2019-11-20",
-      "date_basis": "issued",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:87:43:0",
-      "article_id": "41/2024/QH15:article:87",
-      "logical_doc_id": "41/2024/QH15",
-      "text": "Mức trợ cấp tuất hằng tháng Mức trợ cấp tuất hằng tháng đối với mỗi thân nhân bằng 50% mức tham chiếu; trường hợp thân nhân không có người trực tiếp nuôi dưỡng thì mức trợ cấp tuất hằng tháng bằng 70% mức tham chiếu. Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định việc xác định thân nhân không có người trực tiếp nuôi dưỡng. Trường hợp một người chết hoặc bị Tòa án tuyên bố là đã chết thuộc đối tượng quy định tại khoản 1 Điều 86 của Luật này thì số thân nhân được hưởng trợ cấp tuất hằng tháng tối đa 04 người; trường hợp có từ 02 người chết hoặc bị Tòa án tuyên bố là đã chết trở lên thì thân nhân được hưởng 02 lần mức trợ cấp quy định tại khoản 1 Điều này. Thời điểm hưởng trợ cấp tuất hằng tháng được tính kể từ ngày đầu tiên của tháng liền kề sau tháng mà đối tượng quy định tại khoản 1 Điều 86 của Luật này chết hoặc bị Tòa án tuyên bố là đã chết. Trường hợp con được sinh sau thời điểm người cha, người cha là chồng của người mẹ nhờ mang thai hộ hoặc người mẹ nhờ mang thai hộ chết thì thời điểm hưởng trợ cấp tuất hằng tháng của con tính từ tháng con được sinh.",
-      "global_page": 43,
-      "score": 63.134960234635486,
-      "effective_from": "2025-07-01",
-      "effective_to": null,
-      "provision_id": "41/2024/QH15:article:87",
-      "provision_path": "87",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
       "is_in_force_at_event": false
     },
     {
@@ -78,7 +27,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Hưởng bảo hiểm xã hội một lần Đối tượng quy định tại khoản 1 Điều 2 của Luật này đã chấm dứt tham gia bảo hiểm xã hội mà có đề nghị thì được hưởng bảo hiểm xã hội một lần nếu thuộc một trong các trường hợp sau đây: Đủ tuổi hưởng lương hưu mà chưa đủ 15 năm đóng bảo hiểm xã hội. Trường hợp người lao động không hưởng bảo hiểm xã hội một lần thì có thể lựa chọn hưởng trợ cấp hằng tháng theo quy định tại Điều 23 của Luật này; Ra nước ngoài để định cư; Người đang mắc một trong những bệnh ung thư, bại liệt, xơ gan mất bù, lao nặng, AIDS; Người có mức suy giảm khả năng lao động từ 81% trở lên; người khuyết tật đặc biệt nặng; đ) Người lao động có thời gian đóng bảo hiểm xã hội trước ngày Luật này có hiệu lực thi hành, sau 12 tháng không thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc mà cũng không tham gia bảo hiểm xã hội tự nguyện và có thời gian đóng bảo hiểm xã hội chưa đủ 20 năm; Trường hợp quy định tại các điểm d, đ và e khoản 1 Điều 2 của Luật này khi phục viên, xuất ngũ, thôi việc không thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc mà cũng không tham gia bảo hiểm xã hội tự nguyện và không đủ điều kiện để hưởng lương hưu. Đối tượng quy định tại khoản 2 Điều 2 của Luật này đã chấm dứt tham gia bảo hiểm xã hội mà có đề nghị thì được hưởng bảo hiểm xã hội một lần nếu thuộc một trong các trường hợp sau đây: Đủ tuổi hưởng lương hưu mà chưa đủ 15 năm đóng bảo hiểm xã hội; Người đang mắc một trong những bệnh ung thư, bại liệt, xơ gan mất bù, lao nặng, AIDS; Người có mức suy giảm khả năng lao động từ 81% trở lên; người khuyết tật đặc biệt nặng; Người lao động đủ điều kiện hưởng lương hưu theo quy định nhưng không tiếp tục cư trú tại Việt Nam; đ) Người lao động khi chấm dứt hợp đồng lao động hoặc giấy phép lao động, chứng chỉ hành nghề, giấy phép hành nghề hết hiệu lực mà không được gia hạn.",
       "global_page": 36,
-      "score": 58.49906104177185,
+      "score": 0.015106331272188262,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:70",
@@ -86,8 +35,122 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2024-06-29",
-      "date_basis": "issued",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "41/2024/QH15:41/2024/QH15:article:36:20:0",
+      "article_id": "41/2024/QH15:article:36",
+      "logical_doc_id": "41/2024/QH15",
+      "text": "Mức đóng, phương thức và thời hạn đóng bảo hiểm xã hội của người tham gia bảo hiểm xã hội tự nguyện Đối tượng quy định tại khoản 4 Điều 2 của Luật này, hằng tháng đóng bằng 22% mức thu nhập làm căn cứ đóng bảo hiểm xã hội tự nguyện vào quỹ hưu trí và tử tuất. Căn cứ vào điều kiện phát triển kinh tế - xã hội, khả năng ngân sách nhà nước từng thời kỳ, Chính phủ quy định mức hỗ trợ, đối tượng hỗ trợ và thời gian thực hiện chính sách hỗ trợ tiền đóng bảo hiểm xã hội cho người tham gia bảo hiểm xã hội tự nguyện. Người tham gia bảo hiểm xã hội tự nguyện được chọn một trong các phương thức đóng sau đây: Hằng tháng; 03 tháng một lần; 06 tháng một lần; 12 tháng một lần; đ) Một lần cho nhiều năm về sau với số tiền đóng thấp hơn số tiền đóng theo mức quy định tại khoản 1 Điều này; Một lần cho thời gian đóng bảo hiểm xã hội còn thiếu để đủ điều kiện hưởng lương hưu với số tiền đóng cao hơn số tiền đóng theo mức quy định tại khoản 1 Điều này. Thời hạn đóng bảo hiểm xã hội tự nguyện đối với người lao động được quy định như sau: Trong tháng đối với phương thức đóng hằng tháng; Trong 03 tháng đối với phương thức đóng 03 tháng một lần; Trong 04 tháng đầu đối với phương thức đóng 06 tháng một lần; Trong 07 tháng đầu đối với phương thức đóng 12 tháng một lần; đ) Tại thời điểm đăng ký phương thức đóng và mức thu nhập tháng làm căn cứ đóng đối với trường hợp quy định tại điểm đ khoản 2 Điều này; Tại thời điểm đăng ký phương thức đóng và mức thu nhập tháng làm căn cứ đóng đối với trường hợp quy định tại điểm e khoản 2 Điều này nhưng sớm nhất là tháng trước liền kề tháng người lao động đủ tuổi nghỉ hưu theo quy định. Chính phủ quy định chi tiết điểm đ và điểm e khoản 2 Điều này.",
+      "global_page": 20,
+      "score": 0.014643044130079986,
+      "effective_from": "2025-07-01",
+      "effective_to": null,
+      "provision_id": "41/2024/QH15:article:36",
+      "provision_path": "36",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2024-06-29",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "41/2024/QH15:41/2024/QH15:article:102:48:0",
+      "article_id": "41/2024/QH15:article:102",
+      "logical_doc_id": "41/2024/QH15",
+      "text": "Hưởng bảo hiểm xã hội một lần Đối tượng quy định tại khoản 4 Điều 2 của Luật này mà có yêu cầu thì được hưởng bảo hiểm xã hội một lần nếu thuộc một trong các trường hợp sau đây: Đủ tuổi nghỉ hưu theo quy định tại khoản 2 Điều 169 của Bộ luật Lao động nhưng có thời gian đóng bảo hiểm xã hội chưa đủ 15 năm mà không tiếp tục tham gia bảo hiểm xã hội. Trường hợp người lao động không hưởng bảo hiểm xã hội một lần thì có thể lựa chọn hưởng trợ cấp hằng tháng theo quy định tại Điều 23 của Luật này; Ra nước ngoài để định cư; Người đang mắc một trong những bệnh ung thư, bại liệt, xơ gan mất bù, lao nặng, AIDS; Người có mức suy giảm khả năng lao động từ 81% trở lên; người khuyết tật đặc biệt nặng; đ) Người lao động có thời gian đóng bảo hiểm xã hội trước ngày Luật này có hiệu lực thi hành, sau 12 tháng không tiếp tục đóng bảo hiểm xã hội mà chưa đủ 20 năm đóng bảo hiểm xã hội.",
+      "global_page": 48,
+      "score": 0.0145425255020074,
+      "effective_from": "2025-07-01",
+      "effective_to": null,
+      "provision_id": "41/2024/QH15:article:102",
+      "provision_path": "102",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2024-06-29",
+      "date_basis": null,
+      "is_in_force_at_event": false
+    },
+    {
+      "chunk_id": "41/2024/QH15:41/2024/QH15:article:38:21:0",
+      "article_id": "41/2024/QH15:article:38",
+      "logical_doc_id": "41/2024/QH15",
+      "text": "Chậm đóng bảo hiểm xã hội bắt buộc, bảo hiểm thất nghiệp Chậm đóng bảo hiểm xã hội bắt buộc, bảo hiểm thất nghiệp là hành vi của người sử dụng lao động thuộc một trong các trường hợp sau đây: Chưa đóng hoặc đóng chưa đầy đủ số tiền phải đóng theo hồ sơ tham gia bảo hiểm xã hội bắt buộc, bảo hiểm thất nghiệp đã đăng ký kể từ sau ngày đóng bảo hiểm xã hội chậm nhất quy định tại khoản 4 Điều 34 của Luật này hoặc kể từ sau ngày đóng bảo hiểm thất nghiệp chậm nhất theo quy định của pháp luật về bảo hiểm thất nghiệp, trừ trường hợp quy định tại điểm đ và điểm e khoản 1 Điều 39 của Luật này; Không đăng ký hoặc đăng ký không đầy đủ số người phải tham gia bảo hiểm xã hội bắt buộc trong thời hạn 60 ngày kể từ ngày hết thời hạn quy định tại khoản 1 Điều 28 của Luật này; Không đăng ký hoặc đăng ký không đầy đủ số người phải tham gia bảo hiểm thất nghiệp trong thời hạn 60 ngày kể từ ngày hết thời hạn phải tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp; Thuộc trường hợp không bị coi là trốn đóng bảo hiểm xã hội bắt buộc, bảo hiểm thất nghiệp theo quy định tại khoản 2 Điều 39 của Luật này.",
+      "global_page": 21,
+      "score": 0.014007369621972375,
+      "effective_from": "2025-07-01",
+      "effective_to": null,
+      "provision_id": "41/2024/QH15:article:38",
+      "provision_path": "38",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2024-06-29",
+      "date_basis": null,
       "is_in_force_at_event": false
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.8571428571428571,
+    "claims": [
+      {
+        "claim": "Đối tượng quy định tại điểm b và điểm i khoản 1 Điều 2 đồng thời thuộc điểm a hoặc điểm l khoản 1 Điều 2 thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng quy định tại điểm b hoặc điểm i.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:2:3:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đối tượng quy định tại điểm b và điểm i khoản 1 Điều này đồng thời cũng thuộc đối tượng quy định tại điểm a hoặc điểm l khoản 1 Điều này thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng tương ứng quy định tại điểm b hoặc điểm i khoản 1 Điều này'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng quy định tại điểm i và điểm n khoản 1 Điều 2 làm việc tại nhiều doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã thì tham gia bảo hiểm xã hội bắt buộc tại đơn vị đầu tiên tham gia quản lý, điều hành.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:2:3:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đối tượng quy định tại điểm i và điểm n khoản 1 Điều này làm việc tại nhiều doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã thì tham gia bảo hiểm xã hội bắt buộc tại doanh nghiệp, hợp tác xã hoặc liên hiệp hợp tác xã đầu tiên tham gia quản lý, điều hành'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng quy định tại điểm g và điểm k khoản 1 Điều 2 đồng thời thuộc một trong các điểm a, i và l khoản 1 Điều 2 thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng quy định tại điểm a, i hoặc l theo thứ tự đến trước.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:2:3:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đối tượng quy định tại điểm g và điểm k khoản 1 Điều này đồng thời thuộc đối tượng quy định tại một trong các điểm a, i và l khoản 1 Điều này thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng tương ứng quy định tại điểm a, i hoặc l khoản 1 Điều này theo thứ tự đến trước'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng quy định tại điểm k khoản 1 Điều 2 đồng thời thuộc điểm m hoặc điểm n khoản 1 Điều 2 thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng quy định tại điểm k.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:2:3:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đối tượng quy định tại điểm k khoản 1 Điều này đồng thời thuộc đối tượng quy định tại điểm m hoặc điểm n khoản 1 Điều này thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng quy định tại điểm k khoản 1 Điều này'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng quy định tại điểm m và điểm n khoản 1 Điều 2 đồng thời thuộc nhiều đối tượng quy định tại khoản 1 Điều 2 thì việc tham gia bảo hiểm xã hội bắt buộc theo quy định của Chính phủ.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:2:3:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đối tượng quy định tại điểm m và điểm n khoản 1 Điều này đồng thời thuộc nhiều đối tượng quy định tại khoản 1 Điều này thì việc tham gia bảo hiểm xã hội bắt buộc theo quy định của Chính phủ'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng quy định tại điểm e khoản 1 Điều 2 đồng thời thuộc điểm k hoặc điểm m khoản 1 Điều 2 thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng quy định tại điểm e.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:2:3:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đối tượng quy định tại điểm e khoản 1 Điều này đồng thời thuộc đối tượng quy định tại điểm k hoặc điểm m khoản 1 Điều này thì tham gia bảo hiểm xã hội bắt buộc theo đối tượng quy định tại điểm e khoản 1 Điều này'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật Bảo hiểm xã hội quy định ưu tiên nhóm có điểm quy định 'đến trước' trong thứ tự liệt kê khi một người đồng thời thuộc nhiều nhóm đối tượng tại khoản 1 Điều 2.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:2:3:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ nguyên tắc 'theo thứ tự đến trước' trong trường hợp đối tượng quy định tại điểm g và điểm k đồng thời thuộc một trong các điểm a, i và l. Tuy nhiên, câu trả lời khái quát hóa nguyên tắc này cho tất cả các trường hợp, trong khi đoạn trích chỉ nêu rõ nguyên tắc này cho một trường hợp cụ thể (điểm g và k với a, i, l). Do đó, câu trả lời có phần khái quát hóa quá mức so với đoạn trích.",
+        "verdict": "insufficient"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

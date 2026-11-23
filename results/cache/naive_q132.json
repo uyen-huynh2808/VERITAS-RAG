@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2025, nếu cần xác định thời gian nghỉ của lao động nam khi vợ sinh đôi, nên truy xuất điều khoản nào?",
-  "answer": "Điều khoản quy định nghỉ 10 ngày làm việc khi vợ sinh đôi: 113/2025/QH15, Điều 29, khoản 2.  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 9198.838799959049,
+  "answer": "Điều khoản quy định nghỉ 10 ngày làm việc khi vợ sinh đôi: Điều 29, khoản 2.  \nNguồn: 113/2025/QH15.",
+  "latency_ms": 894.6117000014056,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:29.2:11:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều khoản quy định nghỉ 10 ngày làm việc khi vợ sinh đôi là Điều 29, khoản 2.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.2:11:0"
+        ],
+        "rationale": "Passage 113/2025/QH15:113/2025/QH15:provision:29.2:11:0 mô tả nội dung sửa đổi tại khoản 2 Điều 29 của Luật 113/2025/QH15, trong đó quy định rõ trường hợp vợ sinh đôi được nghỉ 10 ngày làm việc.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nguồn của điều khoản này là Luật số 113/2025/QH15.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.2:11:0"
+        ],
+        "rationale": "Chunk ID và nội dung trích dẫn đều thuộc về văn bản Luật số 113/2025/QH15, xác nhận nguồn gốc của quy định.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

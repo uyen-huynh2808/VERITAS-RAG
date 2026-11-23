@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Những đối tượng nào được liệt kê là đối tượng áp dụng của Bộ luật Lao động?",
   "answer": "Đối tượng áp dụng của Bộ luật Lao động bao gồm:\n\n- Người lao động, người học nghề, người tập nghề và người làm việc không có quan hệ lao động.  \n- Người sử dụng lao động.  \n- Người lao động nước ngoài làm việc tại Việt Nam.  \n- Cơ quan, tổ chức, cá nhân khác có liên quan trực tiếp đến quan hệ lao động.  \n\nNguồn: 45/2019/QH14.",
-  "latency_ms": 842.4759000190534,
+  "latency_ms": 929.1200000006938,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:2:1:0",
@@ -38,7 +38,7 @@
       "logical_doc_id": "41/2024/QH15",
       "text": "Đối tượng tham gia bảo hiểm xã hội bắt buộc và bảo hiểm xã hội tự nguyện Người lao động là công dân Việt Nam thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc bao gồm: Người làm việc theo hợp đồng lao động không xác định thời hạn, hợp đồng lao động xác định thời hạn có thời hạn từ đủ 01 tháng trở lên, kể cả trường hợp người lao động và người sử dụng lao động thỏa thuận bằng tên gọi khác nhưng có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên; Cán bộ, công chức, viên chức; Công nhân và viên chức quốc phòng, công nhân công an, người làm công tác khác trong tổ chức cơ yếu; Sĩ quan, quân nhân chuyên nghiệp quân đội nhân dân; sĩ quan, hạ sĩ quan nghiệp vụ, sĩ quan, hạ sĩ quan chuyên môn kỹ thuật công an nhân dân; người làm công tác cơ yếu hưởng lương như đối với quân nhân; đ) Hạ sĩ quan, binh sĩ quân đội nhân dân; hạ sĩ quan, chiến sĩ nghĩa vụ công an nhân dân; học viên quân đội, công an, cơ yếu đang theo học được hưởng sinh hoạt phí; Dân quân thường trực; Người lao động đi làm việc ở nước ngoài theo hợp đồng quy định tại Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng, trừ trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác; Vợ hoặc chồng không hưởng lương từ ngân sách nhà nước được cử đi công tác nhiệm kỳ cùng thành viên cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài được hưởng chế độ sinh hoạt phí; NHỮNG QUY ĐỊNH CHUNG",
       "global_page": 1,
-      "score": 0.6533795595169067,
+      "score": 0.653379499912262,
       "effective_from": "2025-07-01",
       "effective_to": null,
       "provision_id": "41/2024/QH15:article:2",
@@ -74,5 +74,44 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Đối tượng áp dụng của Bộ luật Lao động bao gồm người lao động, người học nghề, người tập nghề và người làm việc không có quan hệ lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:2:1:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:2:1:0 liệt kê rõ: 'Người lao động, người học nghề, người tập nghề và người làm việc không có quan hệ lao động.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng áp dụng của Bộ luật Lao động bao gồm người sử dụng lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:2:1:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:2:1:0 liệt kê rõ: 'Người sử dụng lao động.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng áp dụng của Bộ luật Lao động bao gồm người lao động nước ngoài làm việc tại Việt Nam.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:2:1:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:2:1:0 liệt kê rõ: 'Người lao động nước ngoài làm việc tại Việt Nam.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Đối tượng áp dụng của Bộ luật Lao động bao gồm cơ quan, tổ chức, cá nhân khác có liên quan trực tiếp đến quan hệ lao động.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:2:1:0"
+        ],
+        "rationale": "Đoạn trích 45/2019/QH14:45/2019/QH14:article:2:1:0 liệt kê rõ: 'Cơ quan, tổ chức, cá nhân khác có liên quan trực tiếp đến quan hệ lao động.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

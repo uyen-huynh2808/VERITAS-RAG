@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2026, hai quy định tại điểm c và d khoản 1 Điều 14 của Luật Dân số đã có hiệu lực chưa, và mốc nào làm chúng bắt đầu có hiệu lực?",
-  "answer": "Chưa, vì quy định tại điểm c và d khoản 1 Điều 14 chỉ có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.  \nNguồn: 113/2025/QH15. Nguồn: 113/2025/QH15.",
-  "latency_ms": 11603.055000014137,
+  "answer": "Chưa; các quy định tại điểm c và d khoản 1 Điều 14 của Luật Dân số sẽ có hiệu lực thi hành từ ngày 01 /01 /2027.\n\nNguồn: 113/2025/QH15.",
+  "latency_ms": 1363.1305000017164,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:30.2:12:0",
@@ -10,7 +10,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "2. Quy định tại điểm c và điểm d khoản 1 Điều 14 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.",
       "global_page": 12,
-      "score": 167.36725440859436,
+      "score": 0.016393500621836397,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:30.2",
@@ -18,58 +18,24 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     },
     {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:102:49:0",
-      "article_id": "41/2024/QH15:article:102",
-      "logical_doc_id": "41/2024/QH15",
-      "text": "Mức hưởng bảo hiểm xã hội một lần được tính theo số năm đã đóng và căn cứ đóng bảo hiểm xã hội, cứ mỗi năm được tính như sau: Bằng 1,5 lần của mức bình quân thu nhập tháng đóng bảo hiểm xã hội đối với năm đóng trước năm 2014. Trường hợp thời gian đóng bảo hiểm xã hội có cả trước và sau năm 2014 mà thời gian đóng trước năm 2014 có tháng lẻ thì những tháng lẻ đó được chuyển sang giai đoạn đóng bảo hiểm xã hội từ năm 2014 trở đi để tính mức hưởng bảo hiểm xã hội một lần; Bằng 02 lần của mức bình quân thu nhập tháng đóng bảo hiểm xã hội đối với năm đóng từ năm 2014 trở đi; Trường hợp thời gian đóng bảo hiểm xã hội chưa đủ một năm thì mức hưởng bằng số tiền đã đóng nhưng không quá 02 lần của mức bình quân thu nhập làm căn cứ đóng bảo hiểm xã hội. Mức hưởng bảo hiểm xã hội một lần của đối tượng được Nhà nước hỗ trợ thực hiện theo quy định tại khoản 2 Điều này không bao gồm số tiền ngân sách nhà nước hỗ trợ đóng bảo hiểm xã hội tự nguyện, trừ trường hợp quy định tại điểm c và điểm d khoản 1 Điều này. Thời điểm tính hưởng bảo hiểm xã hội một lần là thời điểm ghi trong quyết định của cơ quan bảo hiểm xã hội. Trường hợp người lao động quy định tại các điểm b, c và d khoản 1 Điều này vừa đủ điều kiện hưởng lương hưu vừa đủ điều kiện hưởng bảo hiểm xã hội một lần thì người lao động được lựa chọn hưởng lương hưu hoặc bảo hiểm xã hội một lần. Chính phủ quy định chi tiết Điều này.",
-      "global_page": 49,
-      "score": 97.28570283403094,
-      "effective_from": "2025-07-01",
+      "chunk_id": "45/2019/QH14:45/2019/QH14:article:14:5:0",
+      "article_id": "45/2019/QH14:article:14",
+      "logical_doc_id": "45/2019/QH14",
+      "text": "Hình thức hợp đồng lao động Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành 02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này. Hợp đồng lao động được giao kết thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu theo quy định của pháp luật về giao dịch điện tử có giá trị như hợp đồng lao động bằng văn bản. Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng, trừ trường hợp quy định tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162 của Bộ luật này.",
+      "global_page": 5,
+      "score": 0.016129087869757756,
+      "effective_from": "2021-01-01",
       "effective_to": null,
-      "provision_id": "41/2024/QH15:article:102",
-      "provision_path": "102",
+      "provision_id": "45/2019/QH14:article:14",
+      "provision_path": "14",
       "effectivity_mode": "inherit",
       "trigger_reference": null,
-      "issued_date": "2024-06-29",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "41/2024/QH15:41/2024/QH15:article:70:37:0",
-      "article_id": "41/2024/QH15:article:70",
-      "logical_doc_id": "41/2024/QH15",
-      "text": "Mức hưởng bảo hiểm xã hội một lần được tính theo số năm đã đóng và căn cứ đóng bảo hiểm xã hội nhưng không bao gồm số tiền ngân sách nhà nước hỗ trợ đóng bảo hiểm xã hội tự nguyện, cứ mỗi năm được tính như sau: Bằng 1,5 tháng mức bình quân tiền lương tháng đóng bảo hiểm xã hội đối với năm đóng trước năm 2014. Trường hợp có thời gian đóng bảo hiểm xã hội trước và sau năm 2014 mà thời gian đóng trước năm 2014 có tháng lẻ thì những tháng lẻ đó được chuyển sang giai đoạn đóng bảo hiểm xã hội từ năm 2014 trở đi để tính mức hưởng bảo hiểm xã hội một lần; Bằng 02 tháng mức bình quân tiền lương tháng đóng bảo hiểm xã hội đối với năm đóng từ năm 2014 trở đi; Trường hợp thời gian đóng bảo hiểm xã hội chưa đủ một năm thì mức hưởng bằng số tiền đã đóng nhưng không quá 02 tháng mức bình quân tiền lương tháng đóng bảo hiểm xã hội. Trường hợp quy định tại điểm c và điểm d khoản 1 Điều này thì mức hưởng bảo hiểm xã hội một lần được tính theo số năm đã đóng và căn cứ đóng bảo hiểm xã hội bao gồm số tiền ngân sách nhà nước hỗ trợ đóng bảo hiểm xã hội tự nguyện; việc tính mức hưởng mỗi năm thực hiện theo quy định tại các điểm a, b và c khoản 3 Điều này. Thời điểm tính hưởng bảo hiểm xã hội một lần là thời điểm cơ quan bảo hiểm xã hội ban hành quyết định hưởng bảo hiểm xã hội một lần. Trường hợp người lao động quy định tại các điểm b, c và d khoản 1 và các điểm b, c và đ khoản 2 Điều này vừa đủ điều kiện hưởng lương hưu vừa đủ điều kiện hưởng bảo hiểm xã hội một lần thì người lao động được lựa chọn hưởng lương hưu hằng tháng hoặc hưởng bảo hiểm xã hội một lần. Chính phủ quy định chi tiết Điều này.",
-      "global_page": 37,
-      "score": 95.82638704871975,
-      "effective_from": "2025-07-01",
-      "effective_to": null,
-      "provision_id": "41/2024/QH15:article:70",
-      "provision_path": "70",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2024-06-29",
-      "date_basis": "status",
-      "is_in_force_at_event": true
-    },
-    {
-      "chunk_id": "113/2025/QH15:113/2025/QH15:provision:30.1:12:0",
-      "article_id": "113/2025/QH15:article:30",
-      "logical_doc_id": "113/2025/QH15",
-      "text": "1. Luật này có hiệu lực kể từ ngày 01 tháng 7 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.",
-      "global_page": 12,
-      "score": 81.79213373325328,
-      "effective_from": "2026-07-01",
-      "effective_to": null,
-      "provision_id": "113/2025/QH15:provision:30.1",
-      "provision_path": "30.1",
-      "effectivity_mode": "inherit",
-      "trigger_reference": null,
-      "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "issued_date": "2019-11-20",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     },
     {
@@ -78,7 +44,7 @@
       "logical_doc_id": "113/2025/QH15",
       "text": "2. Căn cứ điều kiện kinh tế - xã hội trong từng thời kỳ, Chính phủ quy định mức hỗ trợ và trình tự, thủ tục thực hiện việc hỗ trợ quy định tại các điểm b, c và d khoản 1; điều kiện, thủ tục thực hiện quy định tại điểm a khoản 1 Điều này.",
       "global_page": 6,
-      "score": 78.09468880673315,
+      "score": 0.01587306988452946,
       "effective_from": "2026-07-01",
       "effective_to": null,
       "provision_id": "113/2025/QH15:provision:14.2",
@@ -86,8 +52,65 @@
       "effectivity_mode": "inherit",
       "trigger_reference": null,
       "issued_date": "2025-12-10",
-      "date_basis": "status",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:14.2:7:0",
+      "article_id": "124/2025/QH15:article:14",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "2. Hội đồng khoa học và đào tạo do hiệu trưởng thành lập, làm việc theo nguyên tắc tập thể, dân chủ, quyết định theo đa số và chịu trách nhiệm về nội dung tư vấn.",
+      "global_page": 7,
+      "score": 0.015540910700121278,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:14.2",
+      "provision_path": "14.2",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
+      "is_in_force_at_event": true
+    },
+    {
+      "chunk_id": "124/2025/QH15:124/2025/QH15:provision:44.1:19:0",
+      "article_id": "124/2025/QH15:article:44",
+      "logical_doc_id": "124/2025/QH15",
+      "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. Luật Giáo dục nghề nghiệp số 74/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 97/2015/QH13, Luật số 21/2017/QH14, Luật số 43/2019/QH14 và Luật số 84/2025/QH15 (sau đây gọi là Luật Giáo dục nghề nghiệp số 74/2014/QH13) hết hiệu lực từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 2 Điều này và các nội dung liên quan trong Điều 45 Luật này.",
+      "global_page": 19,
+      "score": 0.015303074943134284,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "provision_id": "124/2025/QH15:provision:44.1",
+      "provision_path": "44.1",
+      "effectivity_mode": "inherit",
+      "trigger_reference": null,
+      "issued_date": "2025-12-10",
+      "date_basis": "effective",
       "is_in_force_at_event": true
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Các quy định tại điểm c và d khoản 1 Điều 14 của Luật Dân số chưa có hiệu lực vào ngày 01/07/2026.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.2:12:0"
+        ],
+        "rationale": "Passage states the provisions take effect from 01/01/2027, which is after 01/07/2026, implying they were not yet in effect on that date.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các quy định tại điểm c và d khoản 1 Điều 14 của Luật Dân số bắt đầu có hiệu lực thi hành từ ngày 01/01/2027.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:30.2:12:0"
+        ],
+        "rationale": "The passage explicitly states: 'Quy định tại điểm c và điểm d khoản 1 Điều 14 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

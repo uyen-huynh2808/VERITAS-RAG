@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin chương trình đào tạo vào cơ sở dữ liệu chuyên ngành trước thời điểm nào?",
-  "answer": "Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp **trước khi tuyển sinh, tổ chức đào tạo**.  \nNguồn: 124/2025/QH15.",
-  "latency_ms": 2866.921699955128,
+  "answer": "Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp **trước khi tuyển sinh, tổ chức đào tạo**.  \nNguồn: 124/2025/QH15.",
+  "latency_ms": 585.2692000044044,
   "retrieved_chunks": [
     {
       "chunk_id": "124/2025/QH15:124/2025/QH15:provision:20.1:9:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp trước khi tuyển sinh, tổ chức đào tạo.",
+        "evidence_chunk_ids": [
+          "124/2025/QH15:124/2025/QH15:provision:20.1:9:0"
+        ],
+        "rationale": "The retrieved passage explicitly states: 'Cơ sở hoạt động giáo dục nghề nghiệp phải đăng ký thông tin về chương trình đào tạo vào cơ sở dữ liệu chuyên ngành về giáo dục nghề nghiệp trước khi tuyển sinh, tổ chức đào tạo.' This directly supports the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

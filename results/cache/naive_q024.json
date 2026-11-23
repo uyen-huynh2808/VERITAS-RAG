@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Những trách nhiệm nào thuộc về người sử dụng lao động trong việc đăng ký, đóng và cung cấp thông tin bảo hiểm xã hội?",
-  "answer": "- Đăng ký tham gia bảo hiểm xã hội bắt buộc cho người lao động theo quy định của Luật.  \n- Phối hợp với cơ quan bảo hiểm xã hội trong việc trả sổ bảo hiểm xã hội bản giấy cho người lao động.  \n- Lập hồ sơ để người lao động được hưởng chế độ bảo hiểm xã hội.  \n- Phối hợp với cơ quan bảo hiểm xã hội để xác nhận thời gian đóng bảo hiểm xã hội khi người lao động chấm dứt hợp đồng hoặc thôi việc.  \n- Đóng bảo hiểm xã hội bắt buộc cho người lao động, trích khoản tiền bảo hiểm xã hội bắt buộc hàng tháng từ tiền lương của người lao động và nộp vào quỹ bảo hiểm xã hội.  \n- Xem xét giới thiệu người lao động thuộc đối tượng theo Điều 65 đi khám giám định y khoa để xác định mức suy giảm khả năng lao động.  \n- Phối hợp với cơ quan bảo hiểm xã hội trả trợ cấp bảo hiểm xã hội cho người lao động khi chi trả qua người sử dụng lao động.  \n- Xuất trình, cung cấp đầy đủ, chính xác, kịp thời thông tin, tài liệu liên quan đến việc đóng, hưởng bảo hiểm xã hội theo yêu cầu của cơ quan nhà nước có thẩm quyền.  \n- Bồi thường cho người lao động nếu không thực hiện hoặc thực hiện không đầy đủ trách nhiệm đóng bảo hiểm xã hội bắt buộc gây thiệt hại đến quyền, lợi ích hợp pháp của người lao động.  \n- Phối hợp, tạo điều kiện cho cơ quan bảo hiểm xã hội thu hồi số tiền bảo hiểm xã hội hưởng không đúng quy định khi có quyết định của cơ quan có thẩm quyền.  \n\nNguồn: 41/2024/QH15.",
-  "latency_ms": 15620.087100018281,
+  "answer": "- Đăng ký tham gia bảo hiểm xã hội bắt buộc cho người lao động theo quy định của luật.  \n- Phối hợp với cơ quan bảo hiểm xã hội trong việc trả sổ bảo hiểm xã hội bản giấy cho người lao động.  \n- Lập hồ sơ để người lao động được hưởng chế độ bảo hiểm xã hội.  \n- Phối hợp với cơ quan bảo hiểm xã hội để xác nhận thời gian đóng bảo hiểm xã hội khi người lao động chấm dứt hợp đồng hoặc thôi việc.  \n- Đóng bảo hiểm xã hội bắt buộc cho người lao động, trích khoản tiền bảo hiểm xã hội bắt buộc hàng tháng từ tiền lương của người lao động và nộp vào quỹ bảo hiểm xã hội.  \n- Phối hợp với cơ quan bảo hiểm xã hội trả trợ cấp bảo hiểm xã hội cho người lao động khi chi trả qua người sử dụng lao động.  \n- Xuất trình, cung cấp đầy đủ, chính xác, kịp thời thông tin, tài liệu liên quan đến việc đóng, hưởng bảo hiểm xã hội theo yêu cầu của cơ quan nhà nước có thẩm quyền.  \n- Bồi thường cho người lao động nếu không thực hiện hoặc thực hiện không đầy đủ trách nhiệm đóng bảo hiểm xã hội bắt buộc gây thiệt hại đến quyền, lợi ích hợp pháp của người lao động.  \n- Phối hợp, tạo điều kiện cho cơ quan bảo hiểm xã hội thu hồi số tiền bảo hiểm xã hội hưởng không đúng quy định của người lao động khi có quyết định của cơ quan có thẩm quyền.  \n\nNguồn: 41/2024/QH15.",
+  "latency_ms": 1208.0892999947537,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:13:9:0",
@@ -74,5 +74,92 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Người sử dụng lao động có trách nhiệm đăng ký tham gia bảo hiểm xã hội bắt buộc cho người lao động theo quy định của luật.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Đăng ký tham gia bảo hiểm xã hội bắt buộc cho người lao động theo quy định của Luật này'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động phải phối hợp với cơ quan bảo hiểm xã hội trong việc trả sổ bảo hiểm xã hội bản giấy cho người lao động.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'phối hợp với cơ quan bảo hiểm xã hội trong việc trả sổ bảo hiểm xã hội bản giấy cho người lao động.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có trách nhiệm lập hồ sơ để người lao động được hưởng chế độ bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Lập hồ sơ để người lao động được hưởng chế độ bảo hiểm xã hội.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động phải phối hợp với cơ quan bảo hiểm xã hội để xác nhận thời gian đóng bảo hiểm xã hội khi người lao động chấm dứt hợp đồng hoặc thôi việc.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Phối hợp với cơ quan bảo hiểm xã hội trong việc xác nhận thời gian đóng bảo hiểm xã hội khi người lao động chấm dứt hợp đồng lao động, hợp đồng làm việc hoặc thôi việc theo quy định của pháp luật.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động có trách nhiệm đóng bảo hiểm xã hội bắt buộc cho người lao động.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Đóng bảo hiểm xã hội bắt buộc cho người lao động theo quy định tại Điều 34 của Luật này...'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động phải trích khoản tiền bảo hiểm xã hội bắt buộc hàng tháng từ tiền lương của người lao động và nộp vào quỹ bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'hằng tháng trích khoản tiền phải đóng bảo hiểm xã hội bắt buộc... từ tiền lương của người lao động để đóng cùng một lúc vào quỹ bảo hiểm xã hội.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động phải phối hợp với cơ quan bảo hiểm xã hội trả trợ cấp bảo hiểm xã hội cho người lao động khi chi trả qua người sử dụng lao động.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Phối hợp với cơ quan bảo hiểm xã hội trả trợ cấp bảo hiểm xã hội cho người lao động trong trường hợp chi trả thông qua người sử dụng lao động.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động phải xuất trình, cung cấp đầy đủ, chính xác, kịp thời thông tin, tài liệu liên quan đến việc đóng, hưởng bảo hiểm xã hội theo yêu cầu của cơ quan nhà nước có thẩm quyền.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Xuất trình, cung cấp đầy đủ, chính xác, kịp thời thông tin, tài liệu liên quan đến việc đóng, hưởng bảo hiểm xã hội thuộc trách nhiệm của người sử dụng lao động theo yêu cầu của cơ quan nhà nước có thẩm quyền.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động phải bồi thường cho người lao động nếu không thực hiện hoặc thực hiện không đầy đủ trách nhiệm đóng bảo hiểm xã hội bắt buộc gây thiệt hại đến quyền, lợi ích hợp pháp của người lao động.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Bồi thường cho người lao động theo quy định của pháp luật nếu không thực hiện hoặc thực hiện không đầy đủ trách nhiệm đóng bảo hiểm xã hội bắt buộc... mà gây thiệt hại đến quyền, lợi ích hợp pháp của người lao động.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Người sử dụng lao động phải phối hợp, tạo điều kiện cho cơ quan bảo hiểm xã hội thu hồi số tiền bảo hiểm xã hội hưởng không đúng quy định của người lao động khi có quyết định của cơ quan có thẩm quyền.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:13:9:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Phối hợp, tạo điều kiện để cơ quan bảo hiểm xã hội thực hiện thu hồi số tiền bảo hiểm xã hội hưởng không đúng quy định của người lao động khi có quyết định của cơ quan có thẩm quyền.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

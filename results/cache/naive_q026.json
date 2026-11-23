@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Các nguyên tắc đầu tư quỹ bảo hiểm xã hội được đặt ra để bảo đảm những yêu cầu nào?",
-  "answer": "Nguyên tắc đầu tư quỹ bảo hiểm xã hội phải bảo đảm an toàn, bền vững và hiệu quả; đa dạng hoá danh mục, cơ cấu và phương thức đầu tư phù hợp với năng lực và cơ sở vật chất của tổ chức; ưu tiên đầu tư vào trái phiếu Chính phủ, đặc biệt là trái phiếu Chính phủ dài hạn.  \nNguồn: 41/2024/QH15:article:121.",
-  "latency_ms": 14430.83879997721,
+  "answer": "Nguyên tắc đầu tư quỹ bảo hiểm xã hội phải bảo đảm:\n\n- An toàn, bền vững và hiệu quả;\n- Đa dạng hoá danh mục, cơ cấu và phương thức đầu tư phù hợp với năng lực và cơ sở vật chất của tổ chức;\n- Ưu tiên đầu tư vào trái phiếu Chính phủ, đặc biệt là trái phiếu Chính phủ dài hạn;\n- Thực hiện theo chiến lược đầu tư dài hạn và phương án đầu tư hằng năm.  \n\nNguồn: 41/2024/QH15.",
+  "latency_ms": 944.6836999995867,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:121:55:0",
@@ -74,5 +74,44 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Hoạt động đầu tư quỹ bảo hiểm xã hội phải bảo đảm an toàn, bền vững và hiệu quả.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:121:55:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Hoạt động đầu tư quỹ bảo hiểm xã hội phải bảo đảm an toàn, bền vững và hiệu quả.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hoạt động đầu tư quỹ bảo hiểm xã hội phải đa dạng hóa danh mục đầu tư, cơ cấu và phương thức đầu tư phù hợp với năng lực và cơ sở vật chất của tổ chức đầu tư.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:121:55:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Đa dạng hóa danh mục đầu tư, cơ cấu và phương thức đầu tư phù hợp với năng lực và cơ sở vật chất của tổ chức đầu tư quỹ bảo hiểm xã hội'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hoạt động đầu tư quỹ bảo hiểm xã hội ưu tiên đầu tư vào trái phiếu Chính phủ, nhất là trái phiếu Chính phủ dài hạn.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:121:55:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'ưu tiên đầu tư vào trái phiếu Chính phủ, nhất là trái phiếu Chính phủ dài hạn.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Hoạt động đầu tư quỹ bảo hiểm xã hội thực hiện theo chiến lược đầu tư dài hạn và phương án đầu tư hằng năm.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:121:55:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Hoạt động đầu tư quỹ bảo hiểm xã hội thực hiện theo chiến lược đầu tư dài hạn và phương án đầu tư hằng năm.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

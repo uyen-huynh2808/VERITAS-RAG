@@ -35,12 +35,13 @@ class RetrievedChunk:
 
 
 class TemporalRetriever(BaseRetriever):
-    """Retrieve legal text using issuance, status, or effectivity.
+    """Retrieve legal text with baseline BM25 scoring and temporal eligibility.
 
     ``date_basis="issued"`` answers what text had been promulgated/issued by
     the requested date, even if it had not yet taken effect. ``date_basis=
     "effective"`` restricts candidates to provisions legally in force on that
-    date. Temporal eligibility is applied before lexical ranking.
+    date. Temporal eligibility is applied before BM25 ranking. The tokenizer,
+    corpus statistics, and score formula match the project's BM25 baseline.
 
     ``date_basis="status"`` retrieves issued text, including a law whose
     effective date is still in the future, so the model can answer whether it
@@ -62,6 +63,7 @@ class TemporalRetriever(BaseRetriever):
         config: Optional[SystemConfig] = None,
         gold_path: Optional[str | Path] = None,
         supersession_rules: Optional[str | Path | Iterable[Dict[str, Any]]] = None,
+        effectivity_overrides: Optional[str | Path | Iterable[Dict[str, Any]]] = None,
     ):
         resolved_config = config or load_system_config()
         super().__init__(config=resolved_config)
@@ -81,6 +83,20 @@ class TemporalRetriever(BaseRetriever):
                 + ", ".join(sorted(missing))
             )
         self.df["text_content"] = self.df["text_content"].fillna("").astype(str)
+        self._tokenized_documents = [
+            self._tokens(text) for text in self.df["text_content"]
+        ]
+        self._term_frequencies = [
+            Counter(tokens) for tokens in self._tokenized_documents
+        ]
+        self._document_frequency = Counter()
+        for term_frequencies in self._term_frequencies:
+            self._document_frequency.update(term_frequencies.keys())
+        self._average_length = (
+            sum(map(len, self._tokenized_documents))
+            / max(len(self._tokenized_documents), 1)
+        )
+        self._corpus_size = len(self._tokenized_documents)
 
         if supersession_rules is None:
             configured_rules_path = self.config.retrieval.supersession_rules_path
@@ -92,6 +108,19 @@ class TemporalRetriever(BaseRetriever):
                     )
                 supersession_rules = rules_path
         self.supersession_rules = self._load_supersession_rules(supersession_rules)
+
+        if effectivity_overrides is None:
+            configured_overrides_path = self.config.retrieval.effectivity_overrides_path
+            if configured_overrides_path:
+                overrides_path = Path(configured_overrides_path)
+                if not overrides_path.exists():
+                    raise FileNotFoundError(
+                        f"Configured effectivity overrides not found: {overrides_path}"
+                    )
+                effectivity_overrides = overrides_path
+        self.effectivity_overrides = self._load_effectivity_overrides(
+            effectivity_overrides
+        )
 
     @staticmethod
     def _load_supersession_rules(
@@ -121,6 +150,51 @@ class TemporalRetriever(BaseRetriever):
             # Validate dates when rules are loaded, not during retrieval.
             date.fromisoformat(str(rule["effective_to"])[:10])
             normalized.append(rule)
+        return normalized
+
+    @staticmethod
+    def _load_effectivity_overrides(
+        rules: Optional[str | Path | Iterable[Dict[str, Any]]],
+    ) -> List[Dict[str, Any]]:
+        """Load source-cited, provision-scoped effective_from exceptions."""
+        if rules is None:
+            return []
+        if isinstance(rules, (str, Path)):
+            with Path(rules).open("r", encoding="utf-8") as source:
+                rules = json.load(source)
+        if isinstance(rules, dict):
+            rules = rules.get("effectivity_overrides", [])
+
+        normalized = []
+        seen_scopes = set()
+        for rule in rules:
+            if not isinstance(rule, dict):
+                raise TypeError("Each effectivity override must be a JSON object.")
+            doc_id = rule.get("logical_doc_id")
+            target_path = rule.get("target_provision_path")
+            effective_from = rule.get("effective_from")
+            source_reference = rule.get("source_reference")
+            if not doc_id or not target_path or not effective_from:
+                raise ValueError(
+                    "An effectivity override needs logical_doc_id, "
+                    "target_provision_path, and effective_from."
+                )
+            if not source_reference:
+                raise ValueError("Effectivity overrides require source_reference.")
+            normalized_path = str(target_path).strip().strip(".")
+            if not normalized_path:
+                raise ValueError("Effectivity override target path cannot be empty.")
+            date.fromisoformat(str(effective_from)[:10])
+            scope = (str(doc_id), normalized_path)
+            if scope in seen_scopes:
+                raise ValueError(f"Duplicate effectivity override scope: {scope}")
+            seen_scopes.add(scope)
+            normalized.append({
+                "logical_doc_id": str(doc_id),
+                "target_provision_path": normalized_path,
+                "effective_from": str(effective_from)[:10],
+                "source_reference": str(source_reference),
+            })
         return normalized
 
     @staticmethod
@@ -187,7 +261,9 @@ class TemporalRetriever(BaseRetriever):
 
     @staticmethod
     def _tokens(text: str) -> List[str]:
-        return re.findall(r"[\w]+", str(text).lower(), flags=re.UNICODE)
+        # Match BM25Retriever.tokenize so the temporal model shares its lexical
+        # representation with the project's baseline.
+        return re.sub(r"[^\w\s]", " ", str(text).lower()).split()
 
     @staticmethod
     def _mentions_date(text: str, event_date: date) -> bool:
@@ -225,12 +301,54 @@ class TemporalRetriever(BaseRetriever):
             end_dates.append(date.fromisoformat(str(rule["effective_to"])[:10]))
         return min(end_dates) if end_dates else None
 
-    def _score(self, query_tokens: List[str], document_tokens: List[str]) -> float:
+    def _effective_interval(self, row: pd.Series) -> tuple[Optional[date], Optional[date]]:
+        """Return the resolved interval, including explicitly scoped end rules."""
+        start = self._as_date(row.get("effective_from"))
+        end = self._as_date(row.get("effective_to"))
+        logical_doc_id = str(row.get("logical_doc_id", ""))
+        raw_path = row.get("provision_path")
+        if pd.notna(raw_path):
+            provision_path = str(raw_path).strip().strip(".")
+            matching_overrides = [
+                rule for rule in self.effectivity_overrides
+                if rule["logical_doc_id"] == logical_doc_id
+                and (
+                    provision_path == rule["target_provision_path"]
+                    or provision_path.startswith(rule["target_provision_path"] + ".")
+                )
+            ]
+            if matching_overrides:
+                # A provision-specific exception takes precedence over a
+                # broader article-level effective date.
+                narrowest_scope = max(
+                    len(rule["target_provision_path"].split("."))
+                    for rule in matching_overrides
+                )
+                scoped_overrides = [
+                    rule for rule in matching_overrides
+                    if len(rule["target_provision_path"].split(".")) == narrowest_scope
+                ]
+                start = date.fromisoformat(scoped_overrides[-1]["effective_from"])
+        inferred_end = self._rule_end_date(row)
+        if inferred_end is not None and (end is None or inferred_end < end):
+            end = inferred_end
+        return start, end
+
+    def _in_force_at(self, row: pd.Series, event_date: date) -> Optional[bool]:
+        """Return None when metadata cannot establish a provision's effectivity."""
+        mode = row.get("effectivity_mode")
+        if pd.notna(mode) and mode in {"external_trigger", "unknown"}:
+            return None
+        start, end = self._effective_interval(row)
+        if start is None:
+            return None
+        return start <= event_date and (end is None or event_date < end)
+
+    def _score(self, query_tokens: List[str], doc_index: int) -> float:
+        document_tokens = self._tokenized_documents[doc_index]
         if not query_tokens or not document_tokens:
             return 0.0
-        n_docs = len(self._eligible_indices)
-        average_length = self._average_length
-        term_frequency = Counter(document_tokens)
+        term_frequency = self._term_frequencies[doc_index]
         length = len(document_tokens)
         k1 = self.config.retrieval.bm25_k1
         b = self.config.retrieval.bm25_b
@@ -241,27 +359,51 @@ class TemporalRetriever(BaseRetriever):
                 continue
             document_frequency = self._document_frequency.get(term, 0)
             inverse_frequency = math.log(
-                1.0 + (n_docs - document_frequency + 0.5) / (document_frequency + 0.5)
-            )
-            denominator = frequency + k1 * (
-                1.0 - b + b * length / max(average_length, 1.0)
-            )
-            score += inverse_frequency * frequency * (k1 + 1.0) / denominator
-
-        # Reward exact multi-word matches. This helps distinguish legal
-        # phrases such as "hiệu lực chung" and "đào tạo nghề" from documents
-        # that only share generic words like "luật" or "điều khoản".
-        document_phrases = self._phrase_cache.get(id(document_tokens), set())
-        for phrase in self._query_phrases:
-            if phrase not in document_phrases:
-                continue
-            document_frequency = self._phrase_frequency.get(phrase, 0)
-            inverse_frequency = math.log(
-                1.0 + (n_docs - document_frequency + 0.5)
+                1.0 + (self._corpus_size - document_frequency + 0.5)
                 / (document_frequency + 0.5)
             )
-            score += (1.0 if len(phrase) == 2 else 1.4) * inverse_frequency
+            denominator = frequency + k1 * (
+                1.0 - b + b * length / max(self._average_length, 1.0)
+            )
+            score += inverse_frequency * frequency * (k1 + 1.0) / denominator
         return score
+
+    @staticmethod
+    def _asks_for_a_list(query: str) -> bool:
+        normalized = query.casefold()
+        return any(cue in normalized for cue in (
+            "những", "các nhóm", "nhóm nào", "liệt kê", "bao gồm",
+            "yêu cầu", "nội dung", "đối tượng", "điều kiện",
+        ))
+
+    @staticmethod
+    def _introduces_a_list(text: str) -> bool:
+        return bool(re.search(
+            r"(?i)(?:sau đây|bao gồm|gồm các|các nội dung|các trường hợp|"
+            r"các yêu cầu|các đối tượng|như sau|theo thứ tự)",
+            text,
+        ))
+
+    @staticmethod
+    def _needs_effectivity_evidence(query: str) -> bool:
+        """Detect questions that need an issued clause to explain timing/status."""
+        normalized = query.casefold()
+        patterns = (
+            r"đã.{0,30}có hiệu lực",
+            r"có hiệu lực.{0,30}(?:chưa|không)",
+            r"còn hiệu lực.{0,30}(?:chưa|không)",
+            r"hiệu lực.{0,40}(?:riêng|chung)",
+            r"(?:riêng|chung).{0,40}hiệu lực",
+            r"mốc.{0,30}(?:hiệu lực|áp dụng)",
+            r"(?:chờ|đợi) đến.{0,60}(?:hiệu lực|áp dụng|\d{1,2}[/.]\d{1,2}[/.]\d{4})",
+            r"bắt đầu.{0,30}hiệu lực",
+            r"được kích hoạt",
+            r"quy định chuyển tiếp",
+            r"nguyên tắc.{0,100}(?:lựa chọn|ưu tiên|quy định áp dụng)",
+            r"(?:quy định khác nhau|cơ chế ưu đãi thuận lợi hơn).{0,120}(?:áp dụng|nguyên tắc|mức nào)",
+            r"điều khoản chuyển tiếp",
+        )
+        return any(re.search(pattern, normalized) for pattern in patterns)
 
     def retrieve(
         self,
@@ -269,6 +411,7 @@ class TemporalRetriever(BaseRetriever):
         t_event: Optional[str] = None,
         top_k: Optional[int] = None,
         date_basis: Optional[str] = None,
+        query_variants: Optional[List[str]] = None,
     ) -> List[RetrievedChunk]:
         event_date = self._as_date(t_event or self.extract_event_date(query))
         if event_date is None:
@@ -289,83 +432,121 @@ class TemporalRetriever(BaseRetriever):
                     eligible.append(idx)
                 continue
 
-            start = self._as_date(row.get("effective_from"))
-            if start is None or start > event_date:
-                continue
-            end = self._as_date(row.get("effective_to"))
-            inferred_end = self._rule_end_date(row)
-            if inferred_end is not None and (end is None or inferred_end < end):
-                end = inferred_end
-            if end is not None and event_date >= end:
+            # Unknown or externally triggered effectivity must not be treated
+            # as active just because a parent/document date was populated.
+            if self._in_force_at(row, event_date) is not True:
                 continue
             eligible.append(idx)
 
         if not eligible:
             return []
 
-        self._eligible_indices = eligible
-        self._token_cache = {
-            idx: self._tokens(self.df.iloc[idx]["text_content"])
-            for idx in eligible
-        }
-        self._phrase_cache = {}
-        self._phrase_frequency = Counter()
-        for idx, tokens in self._token_cache.items():
-            phrases = {
-                tuple(tokens[pos:pos + size])
-                for size in (2, 3)
-                for pos in range(len(tokens) - size + 1)
-            }
-            self._phrase_cache[id(tokens)] = phrases
-            self._phrase_frequency.update(phrases)
-        query_tokens = self._tokens(query)
-        self._query_phrases = {
-            tuple(query_tokens[pos:pos + size])
-            for size in (2, 3)
-            for pos in range(len(query_tokens) - size + 1)
-        }
-        frequencies = Counter()
-        for tokens in self._token_cache.values():
-            frequencies.update(set(tokens))
-        self._document_frequency = frequencies
-        self._average_length = (
-            sum(len(tokens) for tokens in self._token_cache.values())
-            / len(self._token_cache)
-        )
+        # Effective-date questions sometimes ask which rule applies during a
+        # transition. Keep the normal candidate set strictly in force, while
+        # permitting one highly relevant issued clause as explicit status
+        # evidence. The output labels it not-in-force so it cannot be mistaken
+        # for currently applicable law.
+        eligible_set = set(eligible)
+        status_evidence_indices: List[int] = []
+        if basis == "effective" and self._needs_effectivity_evidence(query):
+            for idx, row in self.df.iterrows():
+                if idx in eligible_set:
+                    continue
+                issued = self._as_date(row.get("issued_date"))
+                if (
+                    issued is not None
+                    and issued <= event_date
+                    and self._in_force_at(row, event_date) is False
+                ):
+                    status_evidence_indices.append(idx)
+        ranking_candidates = eligible + status_evidence_indices
+        status_evidence_set = set(status_evidence_indices)
 
-        explicit_doc_ids = {
-            value.casefold()
-            for value in re.findall(
-                r"(?<![\w])\d+/\d{4}/[A-ZĐ0-9]+(?:-[A-ZĐ0-9]+)*(?![\w])",
-                query,
-                flags=re.IGNORECASE,
-            )
-        }
-        # For questions asking when a rule starts to apply, provisions that
-        # explicitly state the requested date are stronger evidence than
-        # topical provisions that only mention the same subject. This is a
-        # generic date match; it does not depend on a particular law/article.
-        asks_effectivity = any(
-            cue in query.casefold()
-            for cue in ("hiệu lực", "thi hành", "áp dụng", "bắt đầu")
+        queries = [query]
+        for variant in query_variants or []:
+            if variant and variant.casefold() not in {q.casefold() for q in queries}:
+                queries.append(variant)
+
+        rankings = []
+        lexical_scores: Dict[int, float] = {}
+        mentioned_doc_ids = re.findall(
+            r"(?<![\w])\d+/\d{4}/[A-ZĐ0-9]+(?:-[A-ZĐ0-9]+)*(?![\w])",
+            query,
+            flags=re.IGNORECASE,
         )
-        scored = [
-            (
-                idx,
-                self._score(query_tokens, self._token_cache[idx])
-                + (8.0 if str(self.df.iloc[idx]["logical_doc_id"]).casefold() in explicit_doc_ids else 0.0)
-                + (
-                    20.0
-                    if asks_effectivity and self._mentions_date(
-                        str(self.df.iloc[idx]["text_content"]), event_date
-                    )
-                    else 0.0
-                ),
+        amendment_cues = ("sửa", "bổ sung", "bãi bỏ", "thay thế")
+        if len(mentioned_doc_ids) > 1 and any(
+            cue in query.casefold() for cue in amendment_cues
+        ):
+            # In amendment questions, the first cited instrument is normally
+            # the amending source; later IDs identify the amended instrument.
+            preferred_doc_ids = {mentioned_doc_ids[0].casefold()}
+        else:
+            preferred_doc_ids = {doc_id.casefold() for doc_id in mentioned_doc_ids}
+        mentioned_articles = set(re.findall(
+            r"(?i)(?:điều|article)\s+(\d+)\b", query
+        ))
+        for variant in queries:
+            query_tokens = self._tokens(variant)
+            scored = [
+                (idx, self._score(query_tokens, idx))
+                for idx in ranking_candidates
+            ]
+            scored = [(idx, score) for idx, score in scored if score > 0]
+            max_lexical_score = max(
+                (score for _, score in scored), default=0.0
             )
-            for idx in eligible
+            if max_lexical_score and (preferred_doc_ids or mentioned_articles):
+                anchored = []
+                for idx, score in scored:
+                    row = self.df.iloc[idx]
+                    doc_match = (
+                        (idx in eligible_set or idx in status_evidence_set)
+                        and str(row["logical_doc_id"]).casefold() in preferred_doc_ids
+                    )
+                    raw_path = row.get("provision_path")
+                    article_match = False
+                    if idx in eligible_set and mentioned_articles and pd.notna(raw_path):
+                        article_match = str(raw_path).strip().split(".", 1)[0] in mentioned_articles
+                    # Give explicit source/Article anchors a bounded ranking
+                    # prior. They never add a temporally ineligible provision
+                    # to an effective-date result set.
+                    score += max_lexical_score * (
+                        0.5 * int(doc_match) + 0.5 * int(article_match)
+                    )
+                    anchored.append((idx, score))
+                scored = anchored
+            # Stable descending score order matches the BM25 baseline.
+            scored.sort(key=lambda item: item[1], reverse=True)
+            if scored:
+                rankings.append(scored)
+                for idx, score in scored:
+                    lexical_scores[idx] = max(score, lexical_scores.get(idx, 0.0))
+
+        # Keep the original question dominant and use a compact BM25 query as
+        # a small recall-oriented signal. Only a narrow status branch can add
+        # issued, not-in-force text for explicit transition questions.
+        fused_scores: Dict[int, float] = {}
+        rrf_k = 60
+        for query_index, ranking in enumerate(rankings):
+            has_explicit_date = bool(re.search(
+                r"(?<!\d)\d{1,2}[/.]\d{1,2}[/.]\d{4}(?!\d)|"
+                r"(?<!\d)\d{4}-\d{2}-\d{2}(?!\d)",
+                query,
+            ))
+            primary_weight = 0.65 if has_explicit_date and len(rankings) > 1 else 0.8
+            weight = (
+                primary_weight
+                if query_index == 0
+                else (1.0 - primary_weight) / max(len(rankings) - 1, 1)
+            )
+            for rank, (idx, _) in enumerate(ranking, start=1):
+                fused_scores[idx] = fused_scores.get(idx, 0.0) + weight / (rrf_k + rank)
+        scored = [
+            (idx, fused + lexical_scores[idx] * 1e-9)
+            for idx, fused in fused_scores.items()
         ]
-        scored = [(idx, score) for idx, score in scored if score > 0]
-        scored.sort(key=lambda item: (-item[1], str(self.df.iloc[item[0]]["chunk_id"])))
+        scored.sort(key=lambda item: item[1], reverse=True)
         limit = top_k if top_k is not None else self.config.retrieval.top_k
         if limit <= 0:
             return []
@@ -376,27 +557,88 @@ class TemporalRetriever(BaseRetriever):
         # one long article does not crowd out other relevant evidence.
         selected: List[tuple[int, float]] = []
         selected_provisions = set()
-        for idx, score in scored:
+        selected_indices = set()
+        score_by_index = dict(scored)
+
+        def add_candidate(idx: int, score: float) -> None:
+            if idx in selected_indices or len(selected) >= limit:
+                return
             row = self.df.iloc[idx]
-            provision_key = str(
-                row.get("provision_id")
-                if pd.notna(row.get("provision_id"))
-                else row["chunk_id"]
+            provision_id = row.get("provision_id")
+            provision_path = row.get("provision_path")
+            local_key = (
+                str(provision_id)
+                if pd.notna(provision_id) and provision_id
+                else str(provision_path)
+                if pd.notna(provision_path) and provision_path
+                else str(row["chunk_id"])
             )
+            provision_key = (str(row["logical_doc_id"]), local_key)
             if provision_key in selected_provisions:
-                continue
+                return
             selected.append((idx, score))
+            selected_indices.add(idx)
             selected_provisions.add(provision_key)
-            if len(selected) >= max(limit, 0):
+
+        # At most one inactive status clause may enter the top-k, and only if
+        # its BM25 rank and score are competitive with the active evidence.
+        status_fallback = next(
+            (
+                idx for rank, (idx, _) in enumerate(scored, start=1)
+                if idx in status_evidence_set and rank <= limit
+            ),
+            None,
+        )
+        best_active_score = max(
+            (score_by_index.get(idx, 0.0) for idx in eligible),
+            default=0.0,
+        )
+        if (
+            status_fallback is not None
+            and score_by_index.get(status_fallback, 0.0) >= best_active_score * 0.95
+        ):
+            add_candidate(status_fallback, score_by_index[status_fallback])
+        else:
+            status_fallback = None
+
+        for idx, score in scored:
+            if len(selected) >= limit:
                 break
+            if idx in status_evidence_set:
+                continue
+            row = self.df.iloc[idx]
+            add_candidate(idx, score)
+
+            raw_path = row.get("provision_path")
+            if (
+                not self._asks_for_a_list(query)
+                or pd.isna(raw_path)
+                or not self._introduces_a_list(str(row["text_content"]))
+            ):
+                continue
+
+            parent_path = str(raw_path).strip().strip(".")
+            child_indices = []
+            for child_idx in eligible:
+                child = self.df.iloc[child_idx]
+                child_path = child.get("provision_path")
+                if pd.isna(child_path) or str(child["logical_doc_id"]) != str(row["logical_doc_id"]):
+                    continue
+                child_path = str(child_path).strip().strip(".")
+                if not child_path.startswith(parent_path + "."):
+                    continue
+                if "." in child_path[len(parent_path) + 1:]:
+                    continue
+                child_indices.append(child_idx)
+
+            for child_idx in child_indices:
+                if len(selected) >= limit:
+                    break
+                add_candidate(child_idx, score_by_index.get(child_idx, score * 0.99))
 
         for idx, score in selected:
             row = self.df.iloc[idx]
-            start = self._as_date(row.get("effective_from"))
-            end = self._as_date(row.get("effective_to"))
-            inferred_end = self._rule_end_date(row)
-            if inferred_end is not None and (end is None or inferred_end < end):
-                end = inferred_end
+            start, end = self._effective_interval(row)
             results.append(RetrievedChunk(
                 chunk_id=str(row["chunk_id"]),
                 article_id=str(row.get("article_id", "")),
@@ -415,11 +657,7 @@ class TemporalRetriever(BaseRetriever):
                     if (issued := self._as_date(row.get("issued_date")))
                     else None
                 ),
-                date_basis=basis,
-                is_in_force_at_event=(
-                    None
-                    if start is None
-                    else start <= event_date and (end is None or event_date < end)
-                ),
+                date_basis=("status" if idx in status_evidence_set else basis),
+                is_in_force_at_event=self._in_force_at(row, event_date),
             ))
         return results

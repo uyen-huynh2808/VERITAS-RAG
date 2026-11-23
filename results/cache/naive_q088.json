@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại 01/01/2021, Bộ luật Lao động 10/2012/QH13 có còn hiệu lực đối với quan hệ lao động thông thường không?",
-  "answer": "Bộ luật Lao động số 10/2012/QH13 đã hết hiệu lực thi hành kể từ ngày 01 /01 /2021, khi Bộ luật Lao động 45/2019/QH14 có hiệu lực. Vì vậy vào ngày 01/01/2021, Bộ luật 10/2012/QH13 không còn áp dụng cho các quan hệ lao động thông thường.  \nNguồn: 45/2019/QH14.",
-  "latency_ms": 13412.409499986097,
+  "answer": "Theo quy định tại Điều 220 của Bộ luật Lao động 45/2019/QH14, Bộ luật Lao động số 10/2012/QH13 “hết hiệu lực thi hành kể từ ngày Bộ luật này có hiệu lực” (tức ngày 01 /01 /2021). Vì vậy, vào ngày 01 /01 /2021, Bộ luật Lao động 10/2012/QH13 không còn hiệu lực đối với quan hệ lao động thông thường.\n\nNguồn: 45/2019/QH14.",
+  "latency_ms": 922.4350000004051,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động số 45/2019/QH14 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật Lao động số 45/2019/QH14 có hiệu lực.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật này có hiệu lực.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Vào ngày 01/01/2021, Bộ luật Lao động 10/2012/QH13 không còn hiệu lực đối với quan hệ lao động thông thường.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Dựa trên việc Bộ luật 45/2019/QH14 có hiệu lực từ 01/01/2021 và quy định Bộ luật 10/2012/QH13 hết hiệu lực từ thời điểm đó, suy ra Bộ luật cũ không còn hiệu lực vào ngày 01/01/2021.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

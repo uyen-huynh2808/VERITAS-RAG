@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Luật Dân số 113/2025/QH15 sửa quy định về thứ tự ưu tiên khi nhiều đối tượng có cùng tiêu chuẩn, điều kiện hỗ trợ theo Luật Nhà ở theo hướng thêm nhóm nào?",
   "answer": "Thêm nhóm “người có từ 02 con đẻ trở lên” vào thứ tự ưu tiên khi nhiều đối tượng có cùng tiêu chuẩn, điều kiện hỗ trợ.  \nNguồn: 113/2025/QH15.",
-  "latency_ms": 9264.732900017407,
+  "latency_ms": 1707.6324999943608,
   "retrieved_chunks": [
     {
       "chunk_id": "113/2025/QH15:113/2025/QH15:provision:29.3.h:12:0",
@@ -74,5 +74,29 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Dân số 113/2025/QH15 sửa đổi quy định về thứ tự ưu tiên khi nhiều đối tượng có cùng tiêu chuẩn, điều kiện hỗ trợ theo Luật Nhà ở.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.3:11:0",
+          "113/2025/QH15:113/2025/QH15:provision:29.3.h:11:0"
+        ],
+        "rationale": "Các đoạn trích dẫn cho thấy Luật 113/2025/QH15 sửa đổi, bổ sung các điều khoản của Luật Nhà ở, cụ thể là điểm đ khoản 1 Điều 79 liên quan đến việc thực hiện hỗ trợ khi các đối tượng có cùng tiêu chuẩn và điều kiện.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Nhóm được thêm vào thứ tự ưu tiên là “người có từ 02 con đẻ trở lên”.",
+        "evidence_chunk_ids": [
+          "113/2025/QH15:113/2025/QH15:provision:29.3.h:12:0"
+        ],
+        "rationale": "Đoạn trích dẫn liệt kê rõ ràng các nhóm đối tượng được ưu tiên, trong đó có “người có từ 02 con đẻ trở lên”, xác nhận nhóm này được đưa vào danh sách ưu tiên theo quy định mới.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

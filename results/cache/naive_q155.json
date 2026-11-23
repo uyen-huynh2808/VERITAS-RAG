@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Một tình huống về trợ cấp tai nạn lao động xảy ra sau 01/07/2025; để xác định căn cứ thủ tục, cần truy xuất Luật Bảo hiểm xã hội mới và phần sửa đổi Luật An toàn, vệ sinh lao động trong cùng văn bản như thế nào?",
-  "answer": "Để xác định căn cứ thủ tục cho trợ cấp tai nạn lao động phát sinh sau ngày 01/07/2025, cần tham khảo:\n\n* Điều 7 khoản 7 Điều 42 của Luật An toàn, vệ sinh lao động được sửa đổi, bổ sung trong văn bản 41/2024/QH15 (article 139), quy định “Chi tổ chức và hoạt động bảo hiểm tai nạn lao động, bệnh nghề nghiệp thực hiện theo quy định của Luật Bảo hiểm xã hội.”  \n* Điều 1 khoản 1 Điều 43 của Luật An toàn, vệ sinh lao động (cũng trong article 139) quy định đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp theo Luật Bảo hiểm xã hội.  \n* Hiệu lực thi hành của toàn bộ văn bản này bắt đầu từ ngày 01 tháng 7 năm 2025 (article 140).\n\nNhư vậy, căn cứ thủ tục được lấy từ các quy định của Luật Bảo hiểm xã hội được nhắc tới trong các khoản trên của Luật An toàn, vệ sinh lao động, và áp dụng kể từ ngày 01/07/2025.\n\nNguồn: 41/2024/QH15.",
-  "latency_ms": 19042.865499970503,
+  "answer": "Để xác định căn cứ thủ tục cho trợ cấp tai nạn lao động phát sinh sau ngày 01/07/2025, cần áp dụng:\n\n* Luật Bảo hiểm xã hội (Luật 58/2014/QH13) đã được sửa đổi, bổ sung theo Luật số 84/2015/QH13 (và các luật liên quan) – hiệu lực thi hành từ ngày 01/07/2025.  \n* Các khoản sửa đổi, bổ sung của Luật An toàn, vệ sinh lao động trong cùng văn bản 41/2024/QH15, cụ thể là khoản 7 Điều 42 quy định “Chi tổ chức và hoạt động bảo hiểm tai nạn lao động, bệnh nghề nghiệp thực hiện theo quy định của Luật Bảo hiểm xã hội.” (Điều 139).\n\nNguồn: 41/2024/QH15. Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/2024/QH15.   Nguồn: 41/202",
+  "latency_ms": 1632.123599993065,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:139:61:0",
@@ -74,5 +74,84 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Bảo hiểm xã hội (Luật 58/2014/QH13) đã được sửa đổi, bổ sung theo Luật số 84/2015/QH13.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:140:62:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ Luật Bảo hiểm xã hội số 58/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 84/2015/QH13.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật Bảo hiểm xã hội (Luật 58/2014/QH13) đã được sửa đổi, bổ sung theo Luật số 35/2018/QH14.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:140:62:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê Luật số 35/2018/QH14 là một trong các văn bản đã sửa đổi, bổ sung Luật Bảo hiểm xã hội số 58/2014/QH13.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật Bảo hiểm xã hội (Luật 58/2014/QH13) đã được sửa đổi, bổ sung theo Bộ luật số 45/2019/QH14.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:140:62:0"
+        ],
+        "rationale": "Đoạn văn bản liệt kê Bộ luật số 45/2019/QH14 là một trong các văn bản đã sửa đổi, bổ sung Luật Bảo hiểm xã hội số 58/2014/QH13.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật Bảo hiểm xã hội (Luật 58/2014/QH13) có hiệu lực thi hành từ ngày 01/07/2025.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:140:62:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ Luật này (ám chỉ văn bản 41/2024/QH15 đang được trích dẫn, thay thế Luật 58/2014/QH13) có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khoản 7 Điều 42 của Luật An toàn, vệ sinh lao động quy định: 'Chi tổ chức và hoạt động bảo hiểm tai nạn lao động, bệnh nghề nghiệp thực hiện theo quy định của Luật Bảo hiểm xã hội.'",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn trực tiếp nội dung sửa đổi, bổ sung khoản 7 Điều 42 với đúng nội dung được nêu trong câu hỏi.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khoản 1 Điều 43 của Luật An toàn, vệ sinh lao động quy định đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp là người lao động tham gia bảo hiểm xã hội bắt buộc và người sử dụng lao động theo quy định của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ nội dung sửa đổi, bổ sung khoản 1 Điều 43 liên quan đến đối tượng áp dụng chế độ bảo hiểm tai nạn lao động, bệnh nghề nghiệp.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khoản 3 Điều 49 của Luật An toàn, vệ sinh lao động quy định việc tạm dừng, hưởng tiếp trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng thực hiện theo quy định tại Điều 75 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ nội dung sửa đổi, bổ sung khoản 3 Điều 49 liên quan đến việc tạm dừng, hưởng tiếp trợ cấp theo Luật Bảo hiểm xã hội.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khoản 5 Điều 49 của Luật An toàn, vệ sinh lao động quy định người đang hưởng trợ cấp tai nạn lao động, bệnh nghề nghiệp hằng tháng khi ra nước ngoài định cư được giải quyết hưởng trợ cấp một lần bằng 03 tháng mức trợ cấp đang hưởng.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ nội dung sửa đổi, bổ sung khoản 5 Điều 49 liên quan đến trợ cấp một lần khi ra nước ngoài định cư.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Khoản 3 Điều 53 của Luật An toàn, vệ sinh lao động quy định hồ sơ hưởng chế độ tử tuất trong trường hợp người lao động bị chết do tai nạn lao động, bệnh nghề nghiệp thực hiện theo quy định tại khoản 1 Điều 90 của Luật Bảo hiểm xã hội.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:139:61:0"
+        ],
+        "rationale": "Đoạn văn bản nêu rõ nội dung sửa đổi, bổ sung khoản 3 Điều 53 liên quan đến hồ sơ hưởng chế độ tử tuất theo Luật Bảo hiểm xã hội.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

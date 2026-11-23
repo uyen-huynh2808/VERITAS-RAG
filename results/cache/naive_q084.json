@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Trong thời hạn 02 năm kể từ ngày Luật Công nghiệp công nghệ số có hiệu lực, nếu luật, nghị quyết của Quốc hội, pháp lệnh hoặc nghị quyết của Ủy ban Thường vụ Quốc hội liên quan chưa được sửa đổi, bổ sung thì cơ chế xử lý khó khăn, vướng mắc theo điều khoản chuyển tiếp được thực hiện như thế nào?",
-  "answer": "Trong thời hạn 02 năm kể từ ngày Luật này có hiệu lực, nếu các luật, nghị quyết, pháp lệnh hoặc nghị quyết của Ủy ban Thường vụ Quốc hội liên quan chưa được sửa đổi, bổ sung, thì Chính phủ được giao ban hành văn bản quy phạm pháp luật điều chỉnh để giải quyết các khó khăn, vướng mắc cho phát triển công nghiệp công nghệ số.  \n\nNguồn: 71/2025/QH15.",
-  "latency_ms": 8047.756300016772,
+  "answer": "Trong thời hạn 02 năm kể từ ngày Luật này có hiệu lực, nếu các luật, nghị quyết của Quốc hội, pháp lệnh hoặc nghị quyết của Ủy ban Thường vụ Quốc hội liên quan chưa được sửa đổi, bổ sung, thì sẽ giao cho Chính phủ ban hành văn bản quy phạm pháp luật điều chỉnh nhằm giải quyết các khó khăn, vướng mắc cho phát triển công nghiệp công nghệ số.  \n\nNguồn: 71/2025/QH15.",
+  "latency_ms": 655.9653000003891,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:51:22:0",
@@ -74,5 +74,44 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Trong thời hạn 02 năm kể từ ngày Luật Công nghiệp công nghệ số có hiệu lực, nếu các văn bản pháp luật liên quan chưa được sửa đổi, bổ sung, Chính phủ sẽ ban hành văn bản quy phạm pháp luật điều chỉnh để giải quyết khó khăn, vướng mắc.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:51:22:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Trong thời gian luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội chưa được sửa đổi, bổ sung trong thời hạn 02 năm từ ngày Luật này có hiệu lực thi hành, giao Chính phủ ban hành văn bản quy phạm pháp luật điều chỉnh để giải quyết khó khăn, vướng mắc...'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Việc ban hành văn bản quy phạm pháp luật điều chỉnh nhằm mục đích thống nhất áp dụng các quy định liên quan đến phát triển công nghiệp công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:51:22:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ mục đích là 'để thống nhất áp dụng' các quy định được quy định tại các văn bản pháp luật liên quan.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Chính phủ phải định kỳ báo cáo Ủy ban Thường vụ Quốc hội về việc thực hiện cơ chế này.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:51:22:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'định kỳ báo cáo Ủy ban Thường vụ Quốc hội'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Trong trường hợp vấn đề liên quan đến luật hoặc nghị quyết của Quốc hội, Chính phủ phải báo cáo Quốc hội tại kỳ họp gần nhất.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:51:22:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'trường hợp liên quan đến luật, nghị quyết của Quốc hội thì báo cáo Quốc hội tại kỳ họp gần nhất'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

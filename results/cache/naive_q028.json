@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Cung cấp dịch vụ công nghệ số bao gồm những hoạt động tiêu biểu nào được liệt kê trong Luật?",
-  "answer": "Cung cấp dịch vụ công nghệ số bao gồm các hoạt động tiêu biểu: tư vấn, thiết kế, cài đặt, tích hợp, quản lý, vận hành, đào tạo, số hóa, xử lý dữ liệu, bảo hành, bảo trì, sửa chữa, tân trang, xuất bản, phân phối sản phẩm công nghệ số; cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ và các dịch vụ công nghệ số khác.  \nNguồn: 71/2025/QH15.",
-  "latency_ms": 12372.65859998297,
+  "answer": "Cung cấp dịch vụ công nghệ số bao gồm các hoạt động tiêu biểu: tư vấn, thiết kế, cài đặt, tích hợp, quản lý, vận hành, đào tạo, số hóa, xử lý dữ liệu, bảo hành, bảo trì, sửa chữa, tân trang, xuất bản, phân phối sản phẩm công nghệ số; đồng thời cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ và các dịch vụ công nghệ số khác.  \nNguồn: 71/2025/QH15.",
+  "latency_ms": 1053.1952000019373,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:34:15:0",
@@ -74,5 +74,148 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động tư vấn.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'tư vấn' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động thiết kế.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'thiết kế' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động cài đặt.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'cài đặt' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động tích hợp.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'tích hợp' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động quản lý.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'quản lý' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động vận hành.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'vận hành' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động đào tạo.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'đào tạo' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động số hóa.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'số hóa' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động xử lý dữ liệu.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'xử lý dữ liệu' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động bảo hành.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'bảo hành' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động bảo trì.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'bảo trì' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động sửa chữa.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'sửa chữa' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động tân trang.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'tân trang' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động xuất bản sản phẩm công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'xuất bản' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm hoạt động phân phối sản phẩm công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn liệt kê 'phân phối sản phẩm công nghệ số' là một trong các hoạt động thuộc cung cấp dịch vụ công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm việc cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ 'cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ' là một phần của định nghĩa.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Cung cấp dịch vụ công nghệ số bao gồm các dịch vụ công nghệ số khác.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:13:5:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn kết thúc danh sách bằng cụm từ 'và dịch vụ công nghệ số khác'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

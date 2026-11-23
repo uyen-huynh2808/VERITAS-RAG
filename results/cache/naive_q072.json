@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Ngày 01/07/2025, Luật Bảo hiểm xã hội 58/2014/QH13 và Nghị quyết 93/2015/QH13 về hưởng bảo hiểm xã hội một lần còn hiệu lực theo điều khoản thi hành của Luật 41/2024/QH15 không?",
-  "answer": "Không, vào ngày 01/07/2025 Luật Bảo hiểm xã hội 58/2014/QH13 và Nghị quyết 93/2015/QH13 đã hết hiệu lực thi hành kể từ ngày Luật 41/2024/QH15 có hiệu lực.  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 11486.79059999995,
+  "answer": "Không, vào ngày 01/07/2025 Luật Bảo hiểm xã hội 58/2014/QH13 và Nghị quyết 93/2015/QH13 đã hết hiệu lực thi hành vì Luật 41/2024/QH15 quy định chúng “hết hiệu lực thi hành kể từ ngày Luật này có hiệu lực thi hành”.  \nNguồn: 41/2024/QH15.",
+  "latency_ms": 844.3563000037102,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:140:62:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Luật Bảo hiểm xã hội số 58/2014/QH13 và Nghị quyết số 93/2015/QH13 hết hiệu lực thi hành kể từ ngày Luật 41/2024/QH15 có hiệu lực thi hành.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:140:62:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Luật Bảo hiểm xã hội số 58/2014/QH13... và Nghị quyết số 93/2015/QH13... hết hiệu lực thi hành kể từ ngày Luật này có hiệu lực thi hành.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Luật 41/2024/QH15 có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:140:62:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Vào ngày 01/07/2025, Luật Bảo hiểm xã hội 58/2014/QH13 và Nghị quyết 93/2015/QH13 đã hết hiệu lực thi hành.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:140:62:0"
+        ],
+        "rationale": "Dựa trên việc Luật 41/2024/QH15 có hiệu lực từ 01/07/2025 và quy định các văn bản cũ hết hiệu lực kể từ ngày đó, suy ra chúng đã hết hiệu lực vào ngày 01/07/2025.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

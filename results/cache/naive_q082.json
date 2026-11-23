@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2025, một tình huống thuộc Điều 28 của Luật Công nghiệp công nghệ số được đánh giá theo quy định của điều này hay phải chờ đến 01/01/2026?",
-  "answer": "Điều 28 có hiệu lực thi hành từ ngày 01 / 07 / 2025, nên tại ngày 01 / 07 / 2025 tình huống này được áp dụng theo quy định của Điều 28.\n\nNguồn: 71/2025/QH15.",
-  "latency_ms": 8243.361199973151,
+  "answer": "Điều 28 của Luật Công nghiệp công nghệ số có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025, vì vậy tại ngày 01/07/2025 tình huống thuộc Điều 28 đã được áp dụng theo quy định của luật này.  \nNguồn: 71/2025/QH15.",
+  "latency_ms": 805.2610000013374,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:51:22:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 28 của Luật Công nghiệp công nghệ số có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:50:22:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Tại ngày 01/07/2025, tình huống thuộc Điều 28 được áp dụng theo quy định của luật này.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:50:22:0"
+        ],
+        "rationale": "Vì Điều 28 có hiệu lực từ ngày 01/07/2025, nên tại thời điểm này nó đã được áp dụng.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Khi hợp đồng lao động chấm dứt, trong trường hợp thông thường hai bên phải thanh toán các khoản liên quan đến quyền lợi trong thời hạn bao nhiêu ngày làm việc?",
   "answer": "Trong thời hạn **14 ngày làm việc** kể từ ngày chấm dứt hợp đồng lao động, hai bên phải thanh toán đầy đủ các khoản tiền liên quan đến quyền lợi của mỗi bên.  \nNguồn: 45/2019/QH14. Nguồn: 45/2019/QH14.",
-  "latency_ms": 18117.053499969188,
+  "latency_ms": 837.4949999997625,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:48:16:0",
@@ -74,5 +74,20 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên phải thanh toán đầy đủ các khoản tiền liên quan đến quyền lợi của mỗi bên.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:48:16:0"
+        ],
+        "rationale": "Đoạn văn bản trích dẫn nêu rõ: 'Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên'.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

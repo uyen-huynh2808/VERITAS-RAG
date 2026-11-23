@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Trường hợp vợ sinh đôi nhưng không phẫu thuật, lao động nam được nghỉ bao nhiêu ngày làm việc?",
   "answer": "10 ngày làm việc  \nNguồn: 41/2024/QH15.",
-  "latency_ms": 6876.164999965113,
+  "latency_ms": 708.9147999940906,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:51:26:0",
@@ -74,5 +74,28 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Lao động nam được nghỉ 10 ngày làm việc khi vợ sinh đôi nhưng không phẫu thuật.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:53:27:0"
+        ],
+        "rationale": "Đoạn văn nêu rõ: 'Trường hợp vợ sinh đôi thì được nghỉ 10 ngày làm việc.' và liệt kê riêng trường hợp 'phải phẫu thuật' là 14 ngày, suy ra trường hợp không phẫu thuật là 10 ngày.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Quy định này có nguồn gốc từ Luật số 41/2024/QH15.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:53:27:0"
+        ],
+        "rationale": "Chunk ID bắt đầu bằng '41/2024/QH15' và nội dung trích dẫn trực tiếp từ điều khoản của văn bản này, xác nhận nguồn gốc pháp lý.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

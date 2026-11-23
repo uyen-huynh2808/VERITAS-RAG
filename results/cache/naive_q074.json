@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Từ ngày 01/07/2026, văn bản ủy quyền nêu trong quy định chuyển tiếp của Luật Bảo hiểm xã hội có còn được tiếp tục thực hiện theo mốc thời gian được luật ghi nhận không?",
-  "answer": "Văn bản ủy quyền vẫn được thực hiện; theo quy định của Luật Bảo hiểm xã hội, thời hạn tối đa của văn bản ủy quyền là 12 tháng kể từ ngày xác lập (điều này vẫn áp dụng khi luật có hiệu lực từ ngày 01/07/2025, nên kéo dài tới ngày 01/07/2026 và sau đó).  \nNguồn: 41/2024/QH15:article:10; 41/2024/QH15:article:140.",
-  "latency_ms": 9439.644099969883,
+  "answer": "Có, văn bản ủy quyền vẫn được áp dụng kể từ ngày 01/07/2026; thời hạn hiệu lực tối đa của văn bản ủy quyền là 12 tháng kể từ ngày xác lập việc ủy quyền.  \nNguồn: 41/2024/QH15:article:10.",
+  "latency_ms": 810.0365999998758,
   "retrieved_chunks": [
     {
       "chunk_id": "41/2024/QH15:41/2024/QH15:article:10:8:0",
@@ -74,5 +74,26 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 0.5,
+    "claims": [
+      {
+        "claim": "Văn bản ủy quyền vẫn được áp dụng kể từ ngày 01/07/2026.",
+        "evidence_chunk_ids": [],
+        "rationale": "Các đoạn trích dẫn không chứa quy định chuyển tiếp nào xác nhận việc tiếp tục áp dụng văn bản ủy quyền từ ngày 01/07/2026; đoạn 113/2025/QH15 chỉ nêu hiệu lực của luật từ ngày 01/07/2026, không đề cập đến văn bản ủy quyền.",
+        "verdict": "insufficient"
+      },
+      {
+        "claim": "Thời hạn hiệu lực tối đa của văn bản ủy quyền là 12 tháng kể từ ngày xác lập việc ủy quyền.",
+        "evidence_chunk_ids": [
+          "41/2024/QH15:41/2024/QH15:article:10:8:0"
+        ],
+        "rationale": "Đoạn 41/2024/QH15:article:10:8:0 nêu rõ: 'Trường hợp ủy quyền nhận lương hưu, trợ cấp bảo hiểm xã hội và chế độ khác theo quy định của Luật này thì văn bản ủy quyền có hiệu lực tối đa là 12 tháng kể từ ngày xác lập việc ủy quyền.'",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

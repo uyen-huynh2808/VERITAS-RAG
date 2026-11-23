@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Nếu một tranh chấp lao động phát sinh ngày 31/12/2020, có thể mặc nhiên coi Bộ luật Lao động 45/2019/QH14 đã là văn bản có hiệu lực để xử lý hay không?",
-  "answer": "Không, vì Bộ luật Lao động 45/2019/QH14 chỉ có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021, nên vào ngày 31/12/2020 nó chưa có hiệu lực. N​guồn: 45/2019/QH14.",
-  "latency_ms": 8287.760599981993,
+  "answer": "Không, vì Bộ luật Lao động 45/2019/QH14 chỉ có hiệu lực thi hành từ ngày 01 /01 /2021, nên vào ngày 31/12/2020 nó chưa có hiệu lực.  \nNguồn: 45/2019/QH14.",
+  "latency_ms": 569.4369000120787,
   "retrieved_chunks": [
     {
       "chunk_id": "45/2019/QH14:45/2019/QH14:article:220:68:0",
@@ -74,5 +74,36 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Bộ luật Lao động 45/2019/QH14 có hiệu lực thi hành từ ngày 01/01/2021.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Đoạn trích nêu rõ: 'Hiệu lực thi hành Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.'",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Vào ngày 31/12/2020, Bộ luật Lao động 45/2019/QH14 chưa có hiệu lực.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Vì hiệu lực bắt đầu từ 01/01/2021, nên ngày 31/12/2020 (trước đó một ngày) văn bản này chưa có hiệu lực.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Không thể mặc nhiên coi Bộ luật Lao động 45/2019/QH14 là văn bản có hiệu lực để xử lý tranh chấp phát sinh ngày 31/12/2020.",
+        "evidence_chunk_ids": [
+          "45/2019/QH14:45/2019/QH14:article:220:68:0"
+        ],
+        "rationale": "Do văn bản chưa có hiệu lực vào thời điểm tranh chấp phát sinh (31/12/2020), nên không thể áp dụng nó như văn bản có hiệu lực tại thời điểm đó.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

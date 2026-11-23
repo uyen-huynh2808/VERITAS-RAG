@@ -16,13 +16,27 @@ from src.core.config import load_system_config
 from .run_eval import (
     BenchmarkSample,
     EvaluationResult,
+    FAITHFULNESS_PROMPT_VERSION,
     RetrievedChunk,
     SystemOutput,
     evaluate_system,
     load_dataset,
+    validate_benchmark_dataset,
 )
 
-CACHE_VERSION = 9
+CACHE_VERSION = 11
+
+
+def percentile(values: List[float], percentile_value: float) -> float:
+    """Linearly interpolated percentile using the inclusive (p-1) convention."""
+    if not values:
+        raise ValueError("percentile requires at least one value")
+    ordered = sorted(values)
+    position = (len(ordered) - 1) * percentile_value
+    lower = int(position)
+    upper = min(lower + 1, len(ordered) - 1)
+    fraction = position - lower
+    return ordered[lower] * (1 - fraction) + ordered[upper] * fraction
 
 
 # ============================================================
@@ -71,6 +85,16 @@ class BenchmarkRunner:
             raise ValueError("model_name must be 'bm25', 'naive', or 'veritas'")
 
         self.generator = GeneratorAgent()
+        from groq import Groq
+        from dotenv import load_dotenv
+        import os
+        load_dotenv()
+        judge_key = os.getenv("GROQ_API_KEY")
+        if not judge_key:
+            raise ValueError("GROQ_API_KEY is required for faithfulness judging.")
+        self.judge_client = Groq(api_key=judge_key)
+        self.judge_model = self.config.benchmark.judge_model
+        self.judge_temperature = self.config.benchmark.judge_temperature
 
         self.cache_dir = Path(cache_dir or self.config.benchmark.cache_dir)
         self.cache_dir.mkdir(parents=True, exist_ok=True)
@@ -97,6 +121,7 @@ class BenchmarkRunner:
                 asdict(chunk)
                 for chunk in output.retrieved_chunks
             ],
+            "faithfulness_judgment": getattr(output, "faithfulness_judgment", None),
         }
 
         with open(
@@ -127,12 +152,16 @@ class BenchmarkRunner:
             for chunk in data["retrieved_chunks"]
         ]
 
-        return SystemOutput(
+        output = SystemOutput(
             question=data["question"],
             answer=data["answer"],
             retrieved_chunks=chunks,
             latency_ms=data["latency_ms"],
         )
+        judgment = data.get("faithfulness_judgment")
+        if judgment and judgment.get("judge_model") == self.judge_model and judgment.get("prompt_version") == FAITHFULNESS_PROMPT_VERSION:
+            output.faithfulness_judgment = {"faithfulness": judgment["faithfulness"], "claims": judgment["claims"]}
+        return output
 
     # --------------------------------------------------------
     # Single benchmark sample
@@ -149,13 +178,26 @@ class BenchmarkRunner:
 
             if cached is not None:
                 print(f"[CACHE] {sample.id}")
-
-                return evaluate_system(
+                cached_judgment = getattr(cached, "faithfulness_judgment", None)
+                result = evaluate_system(
                     sample=sample,
                     output=cached,
                     model_name=self.model_name,
                     k=self.top_k,
+                    judge_client=self.judge_client,
+                    judge_model=self.judge_model,
+                    judge_temperature=self.judge_temperature,
+                    cached_judgment=cached_judgment,
                 )
+                if cached_judgment is None or cached_judgment.get("faithfulness") is None:
+                    cached.faithfulness_judgment = {
+                        "faithfulness": result.faithfulness,
+                        "claims": result.faithfulness_claims,
+                        "judge_model": self.judge_model,
+                        "prompt_version": FAITHFULNESS_PROMPT_VERSION,
+                    }
+                    self._save_cache(sample.id, cached)
+                return result
 
         retrieve_args = {
             "query": sample.query,
@@ -171,14 +213,18 @@ class BenchmarkRunner:
             chunks=retrieved_chunks,
         )
 
-        self._save_cache(sample.id, output)
-
-        return evaluate_system(
+        result = evaluate_system(
             sample=sample,
             output=output,
             model_name=self.model_name,
             k=self.top_k,
+            judge_client=self.judge_client,
+            judge_model=self.judge_model,
+            judge_temperature=self.judge_temperature,
         )
+        output.faithfulness_judgment = {"faithfulness": result.faithfulness, "claims": result.faithfulness_claims, "judge_model": self.judge_model, "prompt_version": FAITHFULNESS_PROMPT_VERSION}
+        self._save_cache(sample.id, output)
+        return result
 
     # --------------------------------------------------------
     # Full benchmark dataset
@@ -189,6 +235,7 @@ class BenchmarkRunner:
         dataset: List[BenchmarkSample],
     ) -> List[EvaluationResult]:
 
+        validate_benchmark_dataset(dataset)
         results: List[EvaluationResult] = []
 
         for sample in dataset:
@@ -207,53 +254,33 @@ class BenchmarkRunner:
 # ============================================================
 
 def print_summary(results: List[EvaluationResult]):
-
     print("\n========== BENCHMARK SUMMARY ==========")
 
-    print(f"Samples                : {len(results)}")
-    recall_values = [r.recall_at_k for r in results if r.recall_at_k is not None]
-    print(
-        f"Recall@K               : {mean(recall_values):.3f}"
-        if recall_values
-        else "Recall@K               : N/A"
+    recall = mean([r.recall_at_k for r in results])
+    temporal_values = [r.temporal_validity_precision for r in results if r.temporal_validity_precision is not None]
+    temporal_labeled = sum(r.temporal_labeled_provisions for r in results)
+    temporal_retrieved = sum(r.temporal_retrieved_provisions for r in results)
+    temporal_summary = (
+        f"{mean(temporal_values):.3f} (n={len(temporal_values)} effective samples; "
+        f"labeled {temporal_labeled}/{temporal_retrieved} retrieved provisions)"
+        if temporal_values else "N/A (no effective samples)"
     )
-    temporal_values = [
-        r.temporal_validity for r in results
-        if r.temporal_validity is not None
+    citation_opportunities = sum(r.citation_opportunities for r in results)
+    invalid_citation_count = sum(r.invalid_citation_count for r in results)
+    citation_rate = invalid_citation_count / citation_opportunities
+    faithfulness = mean([r.faithfulness for r in results])
+    judge_models = sorted({r.faithfulness_judge_model for r in results if r.faithfulness_judge_model})
+    rows = [
+        ("Samples", str(len(results))),
+        ("Recall@K (provision macro)", f"{recall:.3f} (n={len(results)})"),
+        ("Temporal Validity (in-force rate)", temporal_summary),
+        ("Invalid Citation Rate", f"{citation_rate:.3f} ({invalid_citation_count}/{citation_opportunities} citation opportunities)"),
+        ("Faithfulness Judge (claim support macro)", f"{faithfulness:.3f} (n={len(results)} answers)"),
+        ("Faithfulness Judge Model", ", ".join(judge_models) if judge_models else "unknown"),
     ]
-    temporal_summary = f"{mean(temporal_values):.3f}" if temporal_values else "N/A"
-    print(f"Temporal Validity      : {temporal_summary}")
-    print(
-        f"Temporal Coverage     : {mean(r.temporal_coverage for r in results):.3f}"
-    )
-    citation_error_values = [
-        r.invalid_citation_rate for r in results
-        if r.invalid_citation_rate is not None
-    ]
-    print(
-        f"Invalid Citation Rate  : {mean(citation_error_values):.3f}"
-        if citation_error_values
-        else "Invalid Citation Rate  : N/A"
-    )
-    citation_values = [r.citation_coverage for r in results if r.citation_coverage is not None]
-    print(
-        f"Citation Coverage      : {mean(citation_values):.3f}"
-        if citation_values
-        else "Citation Coverage      : N/A"
-    )
-    faithfulness_values = [
-        r.faithfulness for r in results if r.faithfulness is not None
-    ]
-    print(
-        f"Faithfulness           : {mean(faithfulness_values):.3f}"
-        if faithfulness_values
-        else "Faithfulness           : N/A"
-    )
-    empty_answers = sum(r.faithfulness is None for r in results)
-    print(f"Empty Answers          : {empty_answers}")
-    print(
-        f"Latency (ms)           : {mean(r.latency_ms for r in results):.1f}"
-    )
+    label_width = max(len(label) for label, _ in rows)
+    for label, value in rows:
+        print(f"{label:<{label_width}} : {value}")
 
 
 # ============================================================
@@ -324,73 +351,36 @@ def main():
 
     results = runner.run_dataset(dataset)
 
+    temporal_labeled = sum(
+        result.temporal_labeled_provisions for result in results
+    )
+    temporal_retrieved = sum(
+        result.temporal_retrieved_provisions for result in results
+    )
+
     summary = {
         "model": args.model,
+        "faithfulness_judge_model": config.benchmark.judge_model,
         "samples": len(results),
-        "recall_at_k": (
-            round(mean(
-                r.recall_at_k for r in results
-                if r.recall_at_k is not None
-            ), 3)
-            if any(r.recall_at_k is not None for r in results)
-            else None
-        ),
-        "recall_assessable_samples": sum(
-            r.recall_at_k is not None for r in results
-        ),
+        "recall_at_k": round(mean(r.recall_at_k for r in results), 3),
+        "recall_samples": len(results),
         "temporal_validity": (
-            round(mean(
-                r.temporal_validity for r in results
-                if r.temporal_validity is not None
-            ), 3)
-            if any(r.temporal_validity is not None for r in results)
+            round(mean(r.temporal_validity_precision for r in results
+                       if r.temporal_validity_precision is not None), 3)
+            if any(r.temporal_validity_precision is not None for r in results)
             else None
         ),
-        "temporal_validity_assessable_samples": sum(
-            r.temporal_validity is not None for r in results
+        "temporal_samples": sum(r.temporal_validity_precision is not None for r in results),
+        "temporal_labeled_provisions": temporal_labeled,
+        "temporal_retrieved_provisions": temporal_retrieved,
+        "invalid_citation_rate": round(
+            sum(r.invalid_citation_count for r in results)
+            / sum(r.citation_opportunities for r in results), 3
         ),
-        "temporal_coverage": round(
-            mean(r.temporal_coverage for r in results),
-            3,
-        ),
-        "invalid_citation_rate": (
-            round(mean(
-                r.invalid_citation_rate for r in results
-                if r.invalid_citation_rate is not None
-            ), 3)
-            if any(r.invalid_citation_rate is not None for r in results)
-            else None
-        ),
-        "invalid_citation_assessable_samples": sum(
-            r.invalid_citation_rate is not None for r in results
-        ),
-        "citation_coverage": (
-            round(mean(
-                r.citation_coverage for r in results
-                if r.citation_coverage is not None
-            ), 3)
-            if any(r.citation_coverage is not None for r in results)
-            else None
-        ),
-        "citation_coverage_assessable_samples": sum(
-            r.citation_coverage is not None for r in results
-        ),
-        "faithfulness": (
-            round(mean(
-                r.faithfulness for r in results
-                if r.faithfulness is not None
-            ), 3)
-            if any(r.faithfulness is not None for r in results)
-            else None
-        ),
-        "faithfulness_assessable_samples": sum(
-            r.faithfulness is not None for r in results
-        ),
-        "empty_answer_samples": sum(r.faithfulness is None for r in results),
-        "latency_ms": round(
-            mean(r.latency_ms for r in results),
-            1,
-        ),
+        "invalid_citation_count": sum(r.invalid_citation_count for r in results),
+        "citation_opportunities": sum(r.citation_opportunities for r in results),
+        "faithfulness_judge": round(mean(r.faithfulness for r in results), 3),
+        "faithfulness_samples": len(results),
     }
 
     print_summary(results)
@@ -409,7 +399,9 @@ def main():
             {
                 "summary": summary,
                 "results": [
-                    asdict(result)
+                    {
+                        key: value for key, value in asdict(result).items()
+                    }
                     for result in results
                 ],
             },

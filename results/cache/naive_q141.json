@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 11,
   "question": "Tại ngày 01/07/2025, nếu cần xác định hỗ trợ dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số, nên truy xuất điều khoản nào?",
   "answer": "Điều 29 quy định hỗ trợ, ưu đãi dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số.  \nNguồn: 71/2025/QH15.",
-  "latency_ms": 16253.459399973508,
+  "latency_ms": 489.275700005237,
   "retrieved_chunks": [
     {
       "chunk_id": "71/2025/QH15:71/2025/QH15:article:29:12:0",
@@ -74,5 +74,60 @@
       "effectivity_mode": "inherit",
       "trigger_reference": NaN
     }
-  ]
+  ],
+  "faithfulness_judgment": {
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Điều 29 quy định hỗ trợ, ưu đãi dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:29:12:0"
+        ],
+        "rationale": "Passage 71/2025/QH15:71/2025/QH15:article:29:12:0 bắt đầu với tiêu đề 'Hỗ trợ, ưu đãi dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số', xác nhận nội dung của điều khoản này.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số là ngành, nghề đặc biệt ưu đãi đầu tư.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:29:12:0"
+        ],
+        "rationale": "Passage 71/2025/QH15:71/2025/QH15:article:29:12:0 nêu rõ: 'Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số là ngành, nghề đặc biệt ưu đãi đầu tư'.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số được hưởng ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế; đất đai và pháp luật khác có liên quan.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:29:12:0"
+        ],
+        "rationale": "Passage 71/2025/QH15:71/2025/QH15:article:29:12:0 nêu rõ các lĩnh vực pháp luật mà dự án được hưởng ưu đãi, hỗ trợ.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số được hỗ trợ kinh phí trực tiếp từ ngân sách địa phương theo quy định của Luật Ngân sách nhà nước.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:29:12:0"
+        ],
+        "rationale": "Passage 71/2025/QH15:71/2025/QH15:article:29:12:0 nêu rõ nguồn hỗ trợ kinh phí trực tiếp từ ngân sách địa phương.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số được hỗ trợ kinh phí trực tiếp từ Chương trình phát triển công nghiệp công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:29:12:0"
+        ],
+        "rationale": "Passage 71/2025/QH15:71/2025/QH15:article:29:12:0 nêu rõ nguồn hỗ trợ kinh phí trực tiếp từ Chương trình phát triển công nghiệp công nghệ số.",
+        "verdict": "supported"
+      },
+      {
+        "claim": "Các hoạt động được hỗ trợ bao gồm đào tạo phát triển nguồn nhân lực công nghiệp công nghệ số.",
+        "evidence_chunk_ids": [
+          "71/2025/QH15:71/2025/QH15:article:29:12:0"
+        ],
+        "rationale": "Passage 71/2025/QH15:71/2025/QH15:article:29:12:0 liệt kê 'Đào tạo phát triển nguồn nhân lực công nghiệp công nghệ số' là một trong các hoạt động được hỗ trợ.",
+        "verdict": "supported"
+      }
+    ],
+    "judge_model": "qwen/qwen3.8-27b",
+    "prompt_version": "claim-judge-v3"
+  }
 }

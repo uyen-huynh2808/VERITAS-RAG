@@ -1,0 +1,5373 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-15T14:57:27.939918+00:00",
+    "pdf_dir": "D:\\VERITAS-RAG\\data\\contract",
+    "manifest": "D:\\VERITAS-RAG\\data\\contract\\expected_results.json",
+    "manifest_entries_without_pdf": [],
+    "parser_mode": "config",
+    "disabled_layers": [],
+    "corpus_cross_check": true,
+    "corpus_documents": [
+      "111/2026/NĐ-CP",
+      "121/2026/NĐ-CP",
+      "131/2026/ND",
+      "141/2025/NĐ-CP",
+      "151/2026/NĐ-CP",
+      "161/2025/NĐ-CP",
+      "171/2026/NĐ-CP",
+      "181/2025/NĐ-CP",
+      "191/2026/NĐ-CP",
+      "211/2026/NĐ-CP",
+      "222/2026/NĐ-CP",
+      "231/2026/NĐ-CP",
+      "241/2026/NĐ-CP",
+      "333/2026/NĐ-CP",
+      "444/2026/NĐ-CP",
+      "555/2026/NĐ-CP",
+      "666/2026/NĐ-CP",
+      "777/2026/NĐ-CP",
+      "999/2026/NĐ-CP",
+      "DOC-72d364cef906aebb0b3a2c0e"
+    ],
+    "corpus_relations": [
+      {
+        "source_doc_id": "151/2026/NĐ-CP",
+        "target_doc_id": "141/2025/NĐ-CP",
+        "relation_type": "replaces",
+        "evidence": "Nghị định này thay thế Nghị định số 141/2025/NĐ-CP ngày 01 tháng 3 năm 2025 của Chính phủ."
+      },
+      {
+        "source_doc_id": "171/2026/NĐ-CP",
+        "target_doc_id": "161/2025/NĐ-CP",
+        "relation_type": "replaces",
+        "evidence": "Nghị định này thay thế Nghị định số 161/2025/NĐ-CP ngày 10 tháng 5 năm 2025 của Chính phủ."
+      },
+      {
+        "source_doc_id": "181/2025/NĐ-CP",
+        "target_doc_id": "141/2025/NĐ-CP",
+        "relation_type": "amends",
+        "evidence": "NGHỊ ĐỊNH Về việc sửa đổi, bổ sung một số điều của Nghị định số 141/2025/NĐ-CP CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;"
+      },
+      {
+        "source_doc_id": "231/2026/NĐ-CP",
+        "target_doc_id": "111/2026/NĐ-CP",
+        "relation_type": "amends",
+        "evidence": "NGHỊ ĐỊNH Về việc sửa đổi, bổ sung một số điều của Nghị định số 111/2026/NĐ-CP CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;"
+      },
+      {
+        "source_doc_id": "555/2026/NĐ-CP",
+        "target_doc_id": "168/2026/NĐ-CP",
+        "relation_type": "amends",
+        "evidence": "Nghị định này sửa đổi, bổ sung một số điều của Nghị định 168/2026/NĐ-CP ngày 30 tháng 12 năm 2026."
+      }
+    ],
+    "rules_path": "D:\\VERITAS-RAG\\config\\contract_rules.json",
+    "python": "3.13.3",
+    "note": "Real ingestion path up to the Gold checkpoint; nothing was persisted to the lakehouse."
+  },
+  "results": [
+    {
+      "case_id": "1112026NĐ-CP.pdf",
+      "file": "1112026NĐ-CP.pdf",
+      "doc_id": "111/2026/NĐ-CP",
+      "mutation_type": "clean",
+      "variant": "valid_document",
+      "severity": "n/a",
+      "target_layer": "none",
+      "in_scope": true,
+      "expected": "PASS",
+      "expected_stage": null,
+      "expected_codes": [],
+      "description": "Văn bản sạch đối chứng: ban hành 01/06/2026, có hiệu lực 01/07/2026, không lỗi cài sẵn. Dùng để đo False Positive Rate.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "PASS",
+      "stopped_at": null,
+      "stage_match": null,
+      "issue_codes": [],
+      "checkpoint_codes": [],
+      "diagnostic_codes": [],
+      "rule_hit": null,
+      "rule_hit_in_pipeline": null,
+      "detected_layers": [],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "PASSED",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "111/2026/NĐ-CP",
+        "title": "Số: 111/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-06-01",
+        "effective_from": "2026-07-01",
+        "effective_to": null
+      },
+      "relations": [
+        {
+          "source_doc_id": "231/2026/NĐ-CP",
+          "target_doc_id": "111/2026/NĐ-CP",
+          "relation_type": "amends",
+          "evidence": "NGHỊ ĐỊNH Về việc sửa đổi, bổ sung một số điều của Nghị định số 111/2026/NĐ-CP CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;"
+        }
+      ],
+      "related_documents": [
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 3,
+      "num_provisions": 3,
+      "num_tables": 0,
+      "num_gold_chunks": 3,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.24929178470254956,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [],
+        "gold": []
+      },
+      "contract_time_ms": 9.795,
+      "total_time_ms": 11.465
+    },
+    {
+      "case_id": "1212026NĐ-CP.pdf",
+      "file": "1212026NĐ-CP.pdf",
+      "doc_id": "121/2026/NĐ-CP",
+      "mutation_type": "ocr_corruption",
+      "variant": "diacritics_lost",
+      "severity": "n/a",
+      "target_layer": "quality",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "DIACRITIC_DENSITY_LOW"
+      ],
+      "description": "Toàn bộ văn bản mất dấu tiếng Việt (kể cả metadata). Parser vẫn trích được số hiệu và ngày vì so khớp dạng không dấu; lớp Quality phải chặn ở Silver vì mật độ ký tự có dấu dưới ngưỡng 0,10.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "DIACRITIC_DENSITY_LOW"
+      ],
+      "checkpoint_codes": [
+        "DIACRITIC_DENSITY_LOW"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "quality"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "FAILED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "121/2026/NĐ-CP",
+        "title": "Nghị định 121/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-01-15",
+        "effective_from": "2026-03-01",
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 1,
+      "num_gold_chunks": 4,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.001314060446780552,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "quality",
+            "code": "DIACRITIC_DENSITY_LOW",
+            "message": "diacritic_density=0.0013 < 0.1000",
+            "details": {}
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 8.701,
+      "total_time_ms": 10.807
+    },
+    {
+      "case_id": "1312026NĐ-CP.pdf",
+      "file": "1312026NĐ-CP.pdf",
+      "doc_id": "131/2026/ND",
+      "mutation_type": "metadata_corruption",
+      "variant": "invalid_doc_id",
+      "severity": "n/a",
+      "target_layer": "schema",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "pre_parse",
+      "expected_codes": [
+        "SCHEMA_VIOLATION"
+      ],
+      "description": "Số hiệu thiếu hậu tố '-CP' (131/2026/NĐ) nên không khớp mẫu doc_id của Schema; phải bị chặn ở pre_parse, trước Bronze.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "pre_parse",
+      "stage_match": true,
+      "issue_codes": [
+        "SCHEMA_VIOLATION"
+      ],
+      "checkpoint_codes": [
+        "SCHEMA_VIOLATION"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "schema"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "QUARANTINE",
+        "bronze": "QUARANTINE",
+        "silver": "QUARANTINE",
+        "gold": "QUARANTINE"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        },
+        "bronze": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        },
+        "silver": {
+          "schema": "FAILED",
+          "temporal": "NOT_CHECKED",
+          "quality": "NOT_CHECKED"
+        },
+        "gold": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "131/2026/ND",
+        "title": "Nghị định 131/2026/ND",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-01-20",
+        "effective_from": "2026-03-15",
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 0,
+      "num_gold_chunks": 4,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.25721153846153844,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "doc_id '131/2026/ND' does not match configured pattern.",
+            "details": {}
+          }
+        ],
+        "bronze": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "doc_id '131/2026/ND' does not match configured pattern.",
+            "details": {}
+          }
+        ],
+        "silver": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "doc_id '131/2026/ND' does not match configured pattern.",
+            "details": {}
+          }
+        ],
+        "gold": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "doc_id '131/2026/ND' does not match configured pattern.",
+            "details": {}
+          }
+        ]
+      },
+      "contract_time_ms": 0.184,
+      "total_time_ms": 4.221
+    },
+    {
+      "case_id": "1412025NĐ-CP.pdf",
+      "file": "1412025NĐ-CP.pdf",
+      "doc_id": "141/2025/NĐ-CP",
+      "mutation_type": "revoked_law",
+      "variant": "replaced_but_open_ended",
+      "severity": "n/a",
+      "target_layer": "temporal",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "REVOKED_TARGET_STILL_EFFECTIVE"
+      ],
+      "description": "Bị Nghị định 151/2026/NĐ-CP thay thế từ 01/04/2026 nhưng không ghi thời điểm hết hiệu lực (effective_to trống): văn bản đã bị thay thế vẫn được coi là còn hiệu lực. Chỉ phát hiện được khi tra chéo với 151 trong cùng thư mục.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "REVOKED_TARGET_STILL_EFFECTIVE"
+      ],
+      "checkpoint_codes": [
+        "REVOKED_TARGET_STILL_EFFECTIVE"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "temporal"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "FAILED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "141/2025/NĐ-CP",
+        "title": "Độc lập - Tự do - Hạnh phúc _____________________________ Số: 141/2025/NĐ-CP Hà Nội, ngày 01 tháng 3 năm 2025",
+        "doc_type": "Nghị định",
+        "issued_date": "2025-03-01",
+        "effective_from": "2025-04-15",
+        "effective_to": null
+      },
+      "relations": [
+        {
+          "source_doc_id": "151/2026/NĐ-CP",
+          "target_doc_id": "141/2025/NĐ-CP",
+          "relation_type": "replaces",
+          "evidence": "Nghị định này thay thế Nghị định số 141/2025/NĐ-CP ngày 01 tháng 3 năm 2025 của Chính phủ."
+        },
+        {
+          "source_doc_id": "181/2025/NĐ-CP",
+          "target_doc_id": "141/2025/NĐ-CP",
+          "relation_type": "amends",
+          "evidence": "NGHỊ ĐỊNH Về việc sửa đổi, bổ sung một số điều của Nghị định số 141/2025/NĐ-CP CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;"
+        }
+      ],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 0,
+      "num_gold_chunks": 4,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.25690276110444177,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "temporal",
+            "code": "REVOKED_TARGET_STILL_EFFECTIVE",
+            "message": "141/2025/NĐ-CP is replaced by 151/2026/NĐ-CP from 2026-04-01 but its effective_to is open-ended.",
+            "details": {
+              "source_doc_id": "151/2026/NĐ-CP",
+              "target_doc_id": "141/2025/NĐ-CP",
+              "relation_type": "replaces"
+            }
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 6.044,
+      "total_time_ms": 7.216
+    },
+    {
+      "case_id": "1512026NĐ-CP.pdf",
+      "file": "1512026NĐ-CP.pdf",
+      "doc_id": "151/2026/NĐ-CP",
+      "mutation_type": "clean",
+      "variant": "valid_replacing_document",
+      "severity": "n/a",
+      "target_layer": "none",
+      "in_scope": true,
+      "expected": "PASS",
+      "expected_stage": null,
+      "expected_codes": [],
+      "description": "Văn bản thay thế hợp lệ (ban hành và có hiệu lực sau 141). Lỗi nằm ở 141, không phải ở văn bản này: kiểm tra rule không gắn nhầm lỗi cho văn bản nguồn.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "PASS",
+      "stopped_at": null,
+      "stage_match": null,
+      "issue_codes": [],
+      "checkpoint_codes": [],
+      "diagnostic_codes": [],
+      "rule_hit": null,
+      "rule_hit_in_pipeline": null,
+      "detected_layers": [],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "PASSED",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "151/2026/NĐ-CP",
+        "title": "________ Độc lập - Tự do - Hạnh phúc _____________________________ Số: 151/2026/NĐ-CP Hà Nội, ngày 01 tháng 2 năm 2026",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-02-01",
+        "effective_from": "2026-04-01",
+        "effective_to": null
+      },
+      "relations": [
+        {
+          "source_doc_id": "151/2026/NĐ-CP",
+          "target_doc_id": "141/2025/NĐ-CP",
+          "relation_type": "replaces",
+          "evidence": "Nghị định này thay thế Nghị định số 141/2025/NĐ-CP ngày 01 tháng 3 năm 2025 của Chính phủ."
+        }
+      ],
+      "related_documents": [
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 0,
+      "num_gold_chunks": 5,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.23774765380604795,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [],
+        "gold": []
+      },
+      "contract_time_ms": 8.934,
+      "total_time_ms": 10.6
+    },
+    {
+      "case_id": "1612025NĐ-CP.pdf",
+      "file": "1612025NĐ-CP.pdf",
+      "doc_id": "161/2025/NĐ-CP",
+      "mutation_type": "clean",
+      "variant": "valid_time_limited_document",
+      "severity": "n/a",
+      "target_layer": "none",
+      "in_scope": true,
+      "expected": "PASS",
+      "expected_stage": null,
+      "expected_codes": [],
+      "description": "Có hiệu lực từ 01/07/2025 đến hết 31/03/2026 (effective_to = 2026-04-01), đúng ngày 171 thay thế nó có hiệu lực: không được báo REVOKED_TARGET_STILL_EFFECTIVE. Kiểm tra trích effective_to dạng 'đến hết ngày'.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "PASS",
+      "stopped_at": null,
+      "stage_match": null,
+      "issue_codes": [],
+      "checkpoint_codes": [],
+      "diagnostic_codes": [],
+      "rule_hit": null,
+      "rule_hit_in_pipeline": null,
+      "detected_layers": [],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "PASSED",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "161/2025/NĐ-CP",
+        "title": "Nghị định 161/2025/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2025-05-10",
+        "effective_from": "2025-07-01",
+        "effective_to": "2026-04-01"
+      },
+      "relations": [
+        {
+          "source_doc_id": "171/2026/NĐ-CP",
+          "target_doc_id": "161/2025/NĐ-CP",
+          "relation_type": "replaces",
+          "evidence": "Nghị định này thay thế Nghị định số 161/2025/NĐ-CP ngày 10 tháng 5 năm 2025 của Chính phủ."
+        }
+      ],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 1,
+      "num_gold_chunks": 5,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.23529411764705882,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [],
+        "gold": []
+      },
+      "contract_time_ms": 6.701,
+      "total_time_ms": 7.769
+    },
+    {
+      "case_id": "1712026NĐ-CP.pdf",
+      "file": "1712026NĐ-CP.pdf",
+      "doc_id": "171/2026/NĐ-CP",
+      "mutation_type": "clean",
+      "variant": "valid_replacing_document",
+      "severity": "n/a",
+      "target_layer": "none",
+      "in_scope": true,
+      "expected": "PASS",
+      "expected_stage": null,
+      "expected_codes": [],
+      "description": "Thay thế 161 đúng lúc 161 hết hiệu lực: cặp quan hệ hợp lệ.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "PASS",
+      "stopped_at": null,
+      "stage_match": null,
+      "issue_codes": [],
+      "checkpoint_codes": [],
+      "diagnostic_codes": [],
+      "rule_hit": null,
+      "rule_hit_in_pipeline": null,
+      "detected_layers": [],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "PASSED",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "171/2026/NĐ-CP",
+        "title": "Nghị định 171/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-02-15",
+        "effective_from": "2026-04-01",
+        "effective_to": null
+      },
+      "relations": [
+        {
+          "source_doc_id": "171/2026/NĐ-CP",
+          "target_doc_id": "161/2025/NĐ-CP",
+          "relation_type": "replaces",
+          "evidence": "Nghị định này thay thế Nghị định số 161/2025/NĐ-CP ngày 10 tháng 5 năm 2025 của Chính phủ."
+        }
+      ],
+      "related_documents": [
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 1,
+      "num_gold_chunks": 5,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.23622047244094488,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [],
+        "gold": []
+      },
+      "contract_time_ms": 5.292,
+      "total_time_ms": 7.118
+    },
+    {
+      "case_id": "1812025NĐ-CP.pdf",
+      "file": "1812025NĐ-CP.pdf",
+      "doc_id": "181/2025/NĐ-CP",
+      "mutation_type": "revoked_law",
+      "variant": "amendment_effective_before_target",
+      "severity": "n/a",
+      "target_layer": "temporal",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "RELATION_EFFECTIVE_ORDER_INVALID"
+      ],
+      "description": "Sửa đổi 141 và ban hành sau 141 (20/03 > 01/03/2025) nhưng có hiệu lực 01/04/2025, trước khi chính 141 có hiệu lực (15/04/2025).",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "RELATION_EFFECTIVE_ORDER_INVALID"
+      ],
+      "checkpoint_codes": [
+        "RELATION_EFFECTIVE_ORDER_INVALID"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "temporal"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "FAILED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "181/2025/NĐ-CP",
+        "title": "Nghị định 181/2025/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2025-03-20",
+        "effective_from": "2025-04-01",
+        "effective_to": null
+      },
+      "relations": [
+        {
+          "source_doc_id": "181/2025/NĐ-CP",
+          "target_doc_id": "141/2025/NĐ-CP",
+          "relation_type": "amends",
+          "evidence": "NGHỊ ĐỊNH Về việc sửa đổi, bổ sung một số điều của Nghị định số 141/2025/NĐ-CP CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;"
+        }
+      ],
+      "related_documents": [
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 5,
+      "num_provisions": 5,
+      "num_tables": 1,
+      "num_gold_chunks": 6,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.25052854122621565,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "temporal",
+            "code": "RELATION_EFFECTIVE_ORDER_INVALID",
+            "message": "181/2025/NĐ-CP takes effect before the document it amends.",
+            "details": {
+              "source_doc_id": "181/2025/NĐ-CP",
+              "target_doc_id": "141/2025/NĐ-CP",
+              "relation_type": "amends"
+            }
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 5.817,
+      "total_time_ms": 7.171
+    },
+    {
+      "case_id": "1912026NĐ-CP.pdf",
+      "file": "1912026NĐ-CP.pdf",
+      "doc_id": "191/2026/NĐ-CP",
+      "mutation_type": "wrong_date",
+      "variant": "end_before_start",
+      "severity": "n/a",
+      "target_layer": "temporal",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "INVALID_END_DATE"
+      ],
+      "description": "Có hiệu lực từ 01/06/2026 'đến hết ngày 30/04/2026': thời điểm hết hiệu lực (2026-05-01) đứng trước thời điểm có hiệu lực.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "INVALID_END_DATE"
+      ],
+      "checkpoint_codes": [
+        "INVALID_END_DATE"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "temporal"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "FAILED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "191/2026/NĐ-CP",
+        "title": "Nghị định 191/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-05-01",
+        "effective_from": "2026-06-01",
+        "effective_to": "2026-05-01"
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 1,
+      "num_gold_chunks": 5,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.23543123543123542,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "temporal",
+            "code": "INVALID_END_DATE",
+            "message": "effective_to must be after effective_from.",
+            "details": {}
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 6.009,
+      "total_time_ms": 7.007
+    },
+    {
+      "case_id": "2112026NĐ-CP.pdf",
+      "file": "2112026NĐ-CP.pdf",
+      "doc_id": "211/2026/NĐ-CP",
+      "mutation_type": "clean",
+      "variant": "valid_table_and_expiry",
+      "severity": "n/a",
+      "target_layer": "none",
+      "in_scope": true,
+      "expected": "PASS",
+      "expected_stage": null,
+      "expected_codes": [],
+      "description": "Bảng hợp lệ (cột 'Năm áp dụng' toàn năm 4 chữ số, không ô trống) và câu 'Nghị định này hết hiệu lực kể từ ngày 01/01/2028': các rule bảng không được báo nhầm, effective_to phải trích được = 2028-01-01.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "PASS",
+      "stopped_at": null,
+      "stage_match": null,
+      "issue_codes": [],
+      "checkpoint_codes": [],
+      "diagnostic_codes": [],
+      "rule_hit": null,
+      "rule_hit_in_pipeline": null,
+      "detected_layers": [],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "PASSED",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "211/2026/NĐ-CP",
+        "title": "Nghị định 211/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-03-05",
+        "effective_from": "2026-05-01",
+        "effective_to": "2028-01-01"
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 5,
+      "num_provisions": 5,
+      "num_tables": 2,
+      "num_gold_chunks": 5,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.24451754385964913,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [],
+        "gold": []
+      },
+      "contract_time_ms": 5.715,
+      "total_time_ms": 6.895
+    },
+    {
+      "case_id": "2222026NĐ-CP.pdf",
+      "file": "2222026NĐ-CP.pdf",
+      "doc_id": "222/2026/NĐ-CP",
+      "mutation_type": "ocr_corruption",
+      "variant": "metadata_preserved",
+      "severity": "rate_0.01",
+      "target_layer": "quality",
+      "in_scope": false,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "OCR_TOKEN_CORRUPTION",
+        "OCR_NOISE_EXCEEDED",
+        "DIACRITIC_DENSITY_LOW"
+      ],
+      "description": "Nhiễu OCR 1% số từ nhưng giữ nguyên số hiệu, ngày ban hành, tiêu đề Điều và câu hiệu lực: Schema phải PASS, lớp Quality ở Silver tự chặn. Văn bản này DƯỚI ngưỡng max_corrupted_token_ratio: probe đo độ nhạy, không tính vào Detection Rate.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "PASS",
+      "stopped_at": null,
+      "stage_match": false,
+      "issue_codes": [],
+      "checkpoint_codes": [],
+      "diagnostic_codes": [],
+      "rule_hit": false,
+      "rule_hit_in_pipeline": false,
+      "detected_layers": [],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "PASSED",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "222/2026/NĐ-CP",
+        "title": "Nghị định 222/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-03-10",
+        "effective_from": "2026-05-01",
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 1,
+      "num_gold_chunks": 5,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.2356828193832599,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.004405286343612335,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [],
+        "gold": []
+      },
+      "contract_time_ms": 5.63,
+      "total_time_ms": 7.435
+    },
+    {
+      "case_id": "2312026NĐ-CP.pdf",
+      "file": "2312026NĐ-CP.pdf",
+      "doc_id": "231/2026/NĐ-CP",
+      "mutation_type": "clean",
+      "variant": "valid_amending_document",
+      "severity": "n/a",
+      "target_layer": "none",
+      "in_scope": true,
+      "expected": "PASS",
+      "expected_stage": null,
+      "expected_codes": [],
+      "description": "Sửa đổi 111 (ban hành và có hiệu lực sau 111) và trích nguyên văn “Điều 2. …” trong ngoặc kép: không được báo trùng tiêu đề Điều, không được báo sai thứ tự quan hệ.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "PASS",
+      "stopped_at": null,
+      "stage_match": null,
+      "issue_codes": [],
+      "checkpoint_codes": [],
+      "diagnostic_codes": [],
+      "rule_hit": null,
+      "rule_hit_in_pipeline": null,
+      "detected_layers": [],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "PASSED",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "231/2026/NĐ-CP",
+        "title": "Nghị định 231/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-08-01",
+        "effective_from": "2026-09-15",
+        "effective_to": null
+      },
+      "relations": [
+        {
+          "source_doc_id": "231/2026/NĐ-CP",
+          "target_doc_id": "111/2026/NĐ-CP",
+          "relation_type": "amends",
+          "evidence": "NGHỊ ĐỊNH Về việc sửa đổi, bổ sung một số điều của Nghị định số 111/2026/NĐ-CP CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;"
+        }
+      ],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 3,
+      "num_provisions": 3,
+      "num_tables": 1,
+      "num_gold_chunks": 3,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.2774647887323944,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [],
+        "gold": []
+      },
+      "contract_time_ms": 5.456,
+      "total_time_ms": 6.756
+    },
+    {
+      "case_id": "2412026NĐ-CP.pdf",
+      "file": "2412026NĐ-CP.pdf",
+      "doc_id": "241/2026/NĐ-CP",
+      "mutation_type": "clean",
+      "variant": "valid_multi_page_document",
+      "severity": "n/a",
+      "target_layer": "none",
+      "in_scope": true,
+      "expected": "PASS",
+      "expected_stage": null,
+      "expected_codes": [],
+      "description": "Văn bản sạch nhiều trang, có Khoản và Điểm: kiểm tra toàn bộ pipeline không báo nhầm trên văn bản dài.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "PASS",
+      "stopped_at": null,
+      "stage_match": null,
+      "issue_codes": [],
+      "checkpoint_codes": [],
+      "diagnostic_codes": [],
+      "rule_hit": null,
+      "rule_hit_in_pipeline": null,
+      "detected_layers": [],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "PASSED",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "241/2026/NĐ-CP",
+        "title": "Nghị định 241/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-04-10",
+        "effective_from": "2026-07-01",
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 10,
+      "num_provisions": 10,
+      "num_tables": 1,
+      "num_gold_chunks": 13,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.27912824811399833,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [],
+        "gold": []
+      },
+      "contract_time_ms": 11.523,
+      "total_time_ms": 15.195
+    },
+    {
+      "case_id": "3332026NĐ-CP.pdf",
+      "file": "3332026NĐ-CP.pdf",
+      "doc_id": "333/2026/NĐ-CP",
+      "mutation_type": "ocr_corruption",
+      "variant": "metadata_preserved",
+      "severity": "rate_0.15",
+      "target_layer": "quality",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "OCR_TOKEN_CORRUPTION",
+        "OCR_NOISE_EXCEEDED",
+        "DIACRITIC_DENSITY_LOW"
+      ],
+      "description": "Nhiễu OCR 15% số từ nhưng giữ nguyên số hiệu, ngày ban hành, tiêu đề Điều và câu hiệu lực: Schema phải PASS, lớp Quality ở Silver tự chặn.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "OCR_TOKEN_CORRUPTION"
+      ],
+      "checkpoint_codes": [
+        "OCR_TOKEN_CORRUPTION"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "quality"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "FAILED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "333/2026/NĐ-CP",
+        "title": "Nghị định 333/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-03-10",
+        "effective_from": "2026-05-01",
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 4,
+      "num_provisions": 4,
+      "num_tables": 1,
+      "num_gold_chunks": 5,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.2241183162684869,
+        "ocr_noise_ratio": 0.018261504747991233,
+        "corrupted_token_ratio": 0.13656387665198239,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "quality",
+            "code": "OCR_TOKEN_CORRUPTION",
+            "message": "corrupted_token_ratio=0.1366 > 0.0200",
+            "details": {}
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 5.154,
+      "total_time_ms": 6.252
+    },
+    {
+      "case_id": "4442026NĐ-CP.pdf",
+      "file": "4442026NĐ-CP.pdf",
+      "doc_id": "444/2026/NĐ-CP",
+      "mutation_type": "ocr_corruption",
+      "variant": "partial_metadata_readable",
+      "severity": "n/a",
+      "target_layer": "quality",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "pre_parse",
+      "expected_codes": [
+        "OCR_TOKEN_CORRUPTION",
+        "OCR_NOISE_EXCEEDED",
+        "DIACRITIC_DENSITY_LOW"
+      ],
+      "description": "Nhiễu OCR mức nhẹ hơn 888: số hiệu và ngày ban hành vẫn đọc được (444/2026/NĐ-CP, 01/01/2026), nhưng câu hiệu lực bị hỏng ('Ng#ị địn# này có hiệu lực t#i h@nh...') nên không trích được effective_from; Schema chặn ở pre_parse, rule OCR được kiểm tra bằng diagnostic probe.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "pre_parse",
+      "stage_match": true,
+      "issue_codes": [
+        "OCR_TOKEN_CORRUPTION",
+        "SCHEMA_VIOLATION"
+      ],
+      "checkpoint_codes": [
+        "SCHEMA_VIOLATION"
+      ],
+      "diagnostic_codes": [
+        "OCR_TOKEN_CORRUPTION"
+      ],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": false,
+      "detected_layers": [
+        "schema"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "QUARANTINE",
+        "bronze": "QUARANTINE",
+        "silver": "QUARANTINE",
+        "gold": "QUARANTINE"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        },
+        "bronze": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        },
+        "silver": {
+          "schema": "FAILED",
+          "temporal": "NOT_CHECKED",
+          "quality": "NOT_CHECKED"
+        },
+        "gold": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "444/2026/NĐ-CP",
+        "title": "Số: 444/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-01-01",
+        "effective_from": null,
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 3,
+      "num_provisions": 3,
+      "num_tables": 0,
+      "num_gold_chunks": 3,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.21068702290076335,
+        "ocr_noise_ratio": 0.016608391608391608,
+        "corrupted_token_ratio": 0.19791666666666666,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "Missing required fields: effective_from",
+            "details": {}
+          }
+        ],
+        "bronze": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "Missing required fields: effective_from",
+            "details": {}
+          }
+        ],
+        "silver": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "Missing required fields: effective_from",
+            "details": {}
+          }
+        ],
+        "gold": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "Missing required fields: effective_from",
+            "details": {}
+          }
+        ]
+      },
+      "contract_time_ms": 0.172,
+      "total_time_ms": 4.257
+    },
+    {
+      "case_id": "5552026NĐ-CP.pdf",
+      "file": "5552026NĐ-CP.pdf",
+      "doc_id": "555/2026/NĐ-CP",
+      "mutation_type": "revoked_law",
+      "variant": "amends_later_document",
+      "severity": "n/a",
+      "target_layer": "temporal",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "RELATION_ISSUED_ORDER_INVALID"
+      ],
+      "description": "Nghị định 555/2026/NĐ-CP ban hành 01/01/2026 nhưng tự nhận sửa đổi Nghị định 168/2026/NĐ-CP ban hành 30/12/2026 (văn bản sửa đổi ra đời trước văn bản bị sửa đổi).",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "RELATION_ISSUED_ORDER_INVALID"
+      ],
+      "checkpoint_codes": [
+        "RELATION_ISSUED_ORDER_INVALID"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "temporal"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "FAILED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "555/2026/NĐ-CP",
+        "title": "Số: 555/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-01-01",
+        "effective_from": "2026-02-01",
+        "effective_to": null
+      },
+      "relations": [
+        {
+          "source_doc_id": "555/2026/NĐ-CP",
+          "target_doc_id": "168/2026/NĐ-CP",
+          "relation_type": "amends",
+          "evidence": "Nghị định này sửa đổi, bổ sung một số điều của Nghị định 168/2026/NĐ-CP ngày 30 tháng 12 năm 2026."
+        }
+      ],
+      "related_documents": [
+        {
+          "doc_id": "168/2026/NĐ-CP",
+          "issued_date": "2026-12-30",
+          "metadata_source": "citation"
+        },
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 2,
+      "num_provisions": 2,
+      "num_tables": 0,
+      "num_gold_chunks": 2,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.25384615384615383,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "temporal",
+            "code": "RELATION_ISSUED_ORDER_INVALID",
+            "message": "555/2026/NĐ-CP amends 168/2026/NĐ-CP but was issued (2026-01-01) before it (2026-12-30).",
+            "details": {
+              "source_doc_id": "555/2026/NĐ-CP",
+              "target_doc_id": "168/2026/NĐ-CP",
+              "relation_type": "amends"
+            }
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 4.99,
+      "total_time_ms": 5.984
+    },
+    {
+      "case_id": "6662026NĐ-CP.pdf",
+      "file": "6662026NĐ-CP.pdf",
+      "doc_id": "666/2026/NĐ-CP",
+      "mutation_type": "duplicated_article",
+      "variant": "repeated_article_heading",
+      "severity": "n/a",
+      "target_layer": "quality",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "DUPLICATE_ARTICLE_HEADING",
+        "DUPLICATE_ARTICLE_NUMBER",
+        "DUPLICATE_ARTICLE_CONTENT",
+        "DUPLICATE_CHUNK_CONTENT"
+      ],
+      "description": "Điều 1 (Phạm vi điều chỉnh) xuất hiện hai lần; Điều 2 và Điều 3 cùng tiêu đề 'Hiệu lực thi hành'.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "DUPLICATE_ARTICLE_HEADING"
+      ],
+      "checkpoint_codes": [
+        "DUPLICATE_ARTICLE_HEADING"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "quality"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "FAILED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "666/2026/NĐ-CP",
+        "title": "Số: 666/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-01-01",
+        "effective_from": "2026-02-01",
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 3,
+      "num_provisions": 3,
+      "num_tables": 0,
+      "num_gold_chunks": 3,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.26218097447795824,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "quality",
+            "code": "DUPLICATE_ARTICLE_HEADING",
+            "message": "Article heading(s) appear more than once in the Silver content: Điều 1",
+            "details": {
+              "article_numbers": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 5.87,
+      "total_time_ms": 6.93
+    },
+    {
+      "case_id": "7772026NĐ-CP.pdf",
+      "file": "7772026NĐ-CP.pdf",
+      "doc_id": "777/2026/NĐ-CP",
+      "mutation_type": "table_break",
+      "variant": "misaligned_merged_cells",
+      "severity": "n/a",
+      "target_layer": "quality",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "TABLE_VALUE_INVALID",
+        "TABLE_CELL_INTEGRITY_FAILED",
+        "TABLE_INTEGRITY_FAILED",
+        "MERGED_CELL_ISSUE",
+        "TABLE_HEADER_MISSING"
+      ],
+      "description": "Bảng Mã số / Chỉ số KPI / Năm có đường kẻ hàng lệch và ô gộp sai vị trí; cột Năm chứa giá trị không phải năm (20552, 20264). PyMuPDF để lại ô trống trong lưới bảng; Docling dựng lại lưới đúng hàng nên chỉ còn dấu vết ở giá trị cột Năm.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "TABLE_VALUE_INVALID"
+      ],
+      "checkpoint_codes": [
+        "TABLE_VALUE_INVALID"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "quality"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "PASSED",
+          "quality": "FAILED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "777/2026/NĐ-CP",
+        "title": "Số: 777/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-01-01",
+        "effective_from": "2026-02-01",
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 3,
+      "num_provisions": 3,
+      "num_tables": 1,
+      "num_gold_chunks": 4,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.22846441947565543,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 2,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "quality",
+            "code": "TABLE_VALUE_INVALID",
+            "message": "2 value(s) in a year column are not valid four-digit years.",
+            "details": {}
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 5.518,
+      "total_time_ms": 6.721
+    },
+    {
+      "case_id": "8882026NĐ-CP.pdf",
+      "file": "8882026NĐ-CP.pdf",
+      "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+      "mutation_type": "ocr_corruption",
+      "variant": "character_substitution",
+      "severity": "n/a",
+      "target_layer": "quality",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "pre_parse",
+      "expected_codes": [
+        "OCR_TOKEN_CORRUPTION",
+        "OCR_NOISE_EXCEEDED",
+        "DIACRITIC_DENSITY_LOW"
+      ],
+      "description": "Văn bản bị nhiễu OCR (2o26, o1, Đ0c, C#Ủ, d@, $HỦ...). Số hiệu và ngày tháng không đọc được nên Schema chặn ngay ở pre_parse; rule OCR được kiểm tra bằng diagnostic probe.",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "pre_parse",
+      "stage_match": true,
+      "issue_codes": [
+        "OCR_TOKEN_CORRUPTION",
+        "SCHEMA_VIOLATION"
+      ],
+      "checkpoint_codes": [
+        "SCHEMA_VIOLATION"
+      ],
+      "diagnostic_codes": [
+        "OCR_TOKEN_CORRUPTION"
+      ],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": false,
+      "detected_layers": [
+        "schema"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "QUARANTINE",
+        "bronze": "QUARANTINE",
+        "silver": "QUARANTINE",
+        "gold": "QUARANTINE"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        },
+        "bronze": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        },
+        "silver": {
+          "schema": "FAILED",
+          "temporal": "NOT_CHECKED",
+          "quality": "NOT_CHECKED"
+        },
+        "gold": {
+          "schema": "FAILED",
+          "provenance": "NOT_CHECKED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+        "title": "Nghị định DOC-72d364cef906aebb0b3a2c0e",
+        "doc_type": "Nghị định",
+        "issued_date": null,
+        "effective_from": null,
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "999/2026/NĐ-CP",
+          "issued_date": "2026-06-15",
+          "effective_from": "2026-06-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "9992026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 3,
+      "num_provisions": 3,
+      "num_tables": 0,
+      "num_gold_chunks": 3,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.20451127819548873,
+        "ocr_noise_ratio": 0.017482517482517484,
+        "corrupted_token_ratio": 0.24479166666666666,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "Missing required fields: issued_date, effective_from",
+            "details": {}
+          }
+        ],
+        "bronze": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "Missing required fields: issued_date, effective_from",
+            "details": {}
+          }
+        ],
+        "silver": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "Missing required fields: issued_date, effective_from",
+            "details": {}
+          }
+        ],
+        "gold": [
+          {
+            "layer": "schema",
+            "code": "SCHEMA_VIOLATION",
+            "message": "Missing required fields: issued_date, effective_from",
+            "details": {}
+          }
+        ]
+      },
+      "contract_time_ms": 0.129,
+      "total_time_ms": 3.134
+    },
+    {
+      "case_id": "9992026NĐ-CP.pdf",
+      "file": "9992026NĐ-CP.pdf",
+      "doc_id": "999/2026/NĐ-CP",
+      "mutation_type": "wrong_date",
+      "variant": "effective_before_issued",
+      "severity": "n/a",
+      "target_layer": "temporal",
+      "in_scope": true,
+      "expected": "QUARANTINE",
+      "expected_stage": "silver",
+      "expected_codes": [
+        "INVALID_START_DATE"
+      ],
+      "description": "Ban hành 15/06/2026 nhưng có hiệu lực từ 01/06/2026 (effective_from < issued_date). Theo PhanCong.md (Như An).",
+      "bundle_source": "pdf",
+      "parser_used": "docling",
+      "actual": "QUARANTINE",
+      "stopped_at": "silver",
+      "stage_match": true,
+      "issue_codes": [
+        "INVALID_START_DATE"
+      ],
+      "checkpoint_codes": [
+        "INVALID_START_DATE"
+      ],
+      "diagnostic_codes": [],
+      "rule_hit": true,
+      "rule_hit_in_pipeline": true,
+      "detected_layers": [
+        "temporal"
+      ],
+      "checkpoint_status": {
+        "pre_parse": "PASSED",
+        "bronze": "PASSED",
+        "silver": "QUARANTINE",
+        "gold": "PASSED"
+      },
+      "layer_status": {
+        "pre_parse": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "bronze": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        },
+        "silver": {
+          "schema": "PASSED",
+          "temporal": "FAILED",
+          "quality": "PASSED"
+        },
+        "gold": {
+          "schema": "PASSED",
+          "provenance": "PASSED"
+        }
+      },
+      "extracted_metadata": {
+        "doc_id": "999/2026/NĐ-CP",
+        "title": "Số: 999/2026/NĐ-CP",
+        "doc_type": "Nghị định",
+        "issued_date": "2026-06-15",
+        "effective_from": "2026-06-01",
+        "effective_to": null
+      },
+      "relations": [],
+      "related_documents": [
+        {
+          "doc_id": "111/2026/NĐ-CP",
+          "issued_date": "2026-06-01",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "121/2026/NĐ-CP",
+          "issued_date": "2026-01-15",
+          "effective_from": "2026-03-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1212026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "131/2026/ND",
+          "issued_date": "2026-01-20",
+          "effective_from": "2026-03-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "141/2025/NĐ-CP",
+          "issued_date": "2025-03-01",
+          "effective_from": "2025-04-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1412025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "151/2026/NĐ-CP",
+          "issued_date": "2026-02-01",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1512026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "161/2025/NĐ-CP",
+          "issued_date": "2025-05-10",
+          "effective_from": "2025-07-01",
+          "effective_to": "2026-04-01",
+          "metadata_source": "corpus",
+          "file": "1612025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "171/2026/NĐ-CP",
+          "issued_date": "2026-02-15",
+          "effective_from": "2026-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1712026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "181/2025/NĐ-CP",
+          "issued_date": "2025-03-20",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "1812025NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "191/2026/NĐ-CP",
+          "issued_date": "2026-05-01",
+          "effective_from": "2026-06-01",
+          "effective_to": "2026-05-01",
+          "metadata_source": "corpus",
+          "file": "1912026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "211/2026/NĐ-CP",
+          "issued_date": "2026-03-05",
+          "effective_from": "2026-05-01",
+          "effective_to": "2028-01-01",
+          "metadata_source": "corpus",
+          "file": "2112026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "222/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2222026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "231/2026/NĐ-CP",
+          "issued_date": "2026-08-01",
+          "effective_from": "2026-09-15",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2312026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "241/2026/NĐ-CP",
+          "issued_date": "2026-04-10",
+          "effective_from": "2026-07-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "2412026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "333/2026/NĐ-CP",
+          "issued_date": "2026-03-10",
+          "effective_from": "2026-05-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "3332026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "444/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "4442026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "555/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "5552026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "666/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "6662026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "777/2026/NĐ-CP",
+          "issued_date": "2026-01-01",
+          "effective_from": "2026-02-01",
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "7772026NĐ-CP.pdf"
+        },
+        {
+          "doc_id": "DOC-72d364cef906aebb0b3a2c0e",
+          "issued_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "metadata_source": "corpus",
+          "file": "8882026NĐ-CP.pdf"
+        }
+      ],
+      "num_articles": 3,
+      "num_provisions": 3,
+      "num_tables": 1,
+      "num_gold_chunks": 3,
+      "quality_metrics": {
+        "null_ratio": 0.0,
+        "diacritic_density": 0.24769230769230768,
+        "ocr_noise_ratio": 0.0,
+        "corrupted_token_ratio": 0.0,
+        "broken_cells_ratio": 0.0,
+        "empty_cells_ratio": 0.0,
+        "invalid_year_cells": 0,
+        "missing_table_headers": false,
+        "merged_cell_issues": 0
+      },
+      "issues": {
+        "pre_parse": [],
+        "bronze": [],
+        "silver": [
+          {
+            "layer": "temporal",
+            "code": "INVALID_START_DATE",
+            "message": "effective_from must be on or after issued_date.",
+            "details": {}
+          }
+        ],
+        "gold": []
+      },
+      "contract_time_ms": 5.624,
+      "total_time_ms": 6.465
+    }
+  ],
+  "evaluation": {
+    "num_results": 20,
+    "num_in_scope_mutations": 12,
+    "num_clean_controls": 7,
+    "rule_scoring_note": "For each case, expected_codes is an OR-list of acceptable rules: one matching code counts as a case-level rule hit. individual_rule_detection_rate reports each alternative code separately and is diagnostic, not an all-codes-required score.",
+    "metrics": {
+      "contract_detection_rate": 1.0,
+      "per_mutation_detection_rate": {
+        "ocr_corruption": 1.0,
+        "metadata_corruption": 1.0,
+        "revoked_law": 1.0,
+        "wrong_date": 1.0,
+        "duplicated_article": 1.0,
+        "table_break": 1.0
+      },
+      "rule_hit_rate": 1.0,
+      "individual_rule_detection_rate": {
+        "DIACRITIC_DENSITY_LOW": {
+          "targeted_cases": 4,
+          "fired": 1,
+          "rate": 0.25
+        },
+        "DUPLICATE_ARTICLE_CONTENT": {
+          "targeted_cases": 1,
+          "fired": 0,
+          "rate": 0.0
+        },
+        "DUPLICATE_ARTICLE_HEADING": {
+          "targeted_cases": 1,
+          "fired": 1,
+          "rate": 1.0
+        },
+        "DUPLICATE_ARTICLE_NUMBER": {
+          "targeted_cases": 1,
+          "fired": 0,
+          "rate": 0.0
+        },
+        "DUPLICATE_CHUNK_CONTENT": {
+          "targeted_cases": 1,
+          "fired": 0,
+          "rate": 0.0
+        },
+        "INVALID_END_DATE": {
+          "targeted_cases": 1,
+          "fired": 1,
+          "rate": 1.0
+        },
+        "INVALID_START_DATE": {
+          "targeted_cases": 1,
+          "fired": 1,
+          "rate": 1.0
+        },
+        "MERGED_CELL_ISSUE": {
+          "targeted_cases": 1,
+          "fired": 0,
+          "rate": 0.0
+        },
+        "OCR_NOISE_EXCEEDED": {
+          "targeted_cases": 3,
+          "fired": 0,
+          "rate": 0.0
+        },
+        "OCR_TOKEN_CORRUPTION": {
+          "targeted_cases": 3,
+          "fired": 3,
+          "rate": 1.0
+        },
+        "RELATION_EFFECTIVE_ORDER_INVALID": {
+          "targeted_cases": 1,
+          "fired": 1,
+          "rate": 1.0
+        },
+        "RELATION_ISSUED_ORDER_INVALID": {
+          "targeted_cases": 1,
+          "fired": 1,
+          "rate": 1.0
+        },
+        "REVOKED_TARGET_STILL_EFFECTIVE": {
+          "targeted_cases": 1,
+          "fired": 1,
+          "rate": 1.0
+        },
+        "SCHEMA_VIOLATION": {
+          "targeted_cases": 1,
+          "fired": 1,
+          "rate": 1.0
+        },
+        "TABLE_CELL_INTEGRITY_FAILED": {
+          "targeted_cases": 1,
+          "fired": 0,
+          "rate": 0.0
+        },
+        "TABLE_HEADER_MISSING": {
+          "targeted_cases": 1,
+          "fired": 0,
+          "rate": 0.0
+        },
+        "TABLE_INTEGRITY_FAILED": {
+          "targeted_cases": 1,
+          "fired": 0,
+          "rate": 0.0
+        },
+        "TABLE_VALUE_INVALID": {
+          "targeted_cases": 1,
+          "fired": 1,
+          "rate": 1.0
+        }
+      },
+      "per_target_layer_detection_rate": {
+        "quality": {
+          "cases": 6,
+          "detected": 6,
+          "rate": 1.0
+        },
+        "schema": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0
+        },
+        "temporal": {
+          "cases": 5,
+          "detected": 5,
+          "rate": 1.0
+        }
+      },
+      "per_severity_detection_rate": {
+        "n/a": {
+          "cases": 11,
+          "detected": 11,
+          "rate": 1.0
+        },
+        "rate_0.15": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0
+        }
+      },
+      "per_variant_detection_rate": {
+        "duplicated_article/repeated_article_heading/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "metadata_corruption/invalid_doc_id/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "ocr_corruption/character_substitution/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "ocr_corruption/diacritics_lost/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "ocr_corruption/metadata_preserved/rate_0.01": {
+          "cases": 1,
+          "detected": 0,
+          "rate": 0.0,
+          "in_scope": false
+        },
+        "ocr_corruption/metadata_preserved/rate_0.15": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "ocr_corruption/partial_metadata_readable/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "revoked_law/amendment_effective_before_target/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "revoked_law/amends_later_document/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "revoked_law/replaced_but_open_ended/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "table_break/misaligned_merged_cells/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "wrong_date/effective_before_issued/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        },
+        "wrong_date/end_before_start/n/a": {
+          "cases": 1,
+          "detected": 1,
+          "rate": 1.0,
+          "in_scope": true
+        }
+      },
+      "false_positive_rate": 0.0,
+      "blind_spot_detection_rate": 0.0,
+      "checkpoint_stop_distribution": {
+        "pre_parse": 3,
+        "silver": 9
+      },
+      "mean_contract_time_ms": 5.6629,
+      "confusion_matrix": {
+        "TP": 12,
+        "TN": 7,
+        "FP": 0,
+        "FN": 0
+      },
+      "rule_hit_in_pipeline_rate": 0.8333333333333334,
+      "stage_match_rate": 1.0
+    }
+  }
+}
