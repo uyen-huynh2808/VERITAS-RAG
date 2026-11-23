@@ -76,7 +76,7 @@ pip install -r requirements.txt
 python -m run.prepare_gold_dataset
 ```
 
-Nguồn câu hỏi được đọc từ `benchmark.questions_path` (mặc định `data/benchmark/questions.json`). File nguồn này chưa có trong workspace hiện tại; cần đặt file câu hỏi vào đúng đường dẫn trước khi chạy bước prepare. Lưu ý: script materialize và export dữ liệu lakehouse trước khi đọc nguồn câu hỏi để tạo skeleton. Nếu file câu hỏi thiếu hoặc không hợp lệ, lệnh có thể thất bại ở bước cuối sau khi Bronze/Silver/Gold đã được ghi. Bộ evaluation hiện có ở `data/benchmark/vn_legal_temporal_eval.json` là đầu vào mặc định của benchmark. Sau khi chuẩn bị skeleton, điền các nhãn gold cần thiết.
+Bộ evaluation hiện có ở `data/benchmark/vn_legal_temporal_eval.json` là đầu vào mặc định của benchmark. Sau khi chuẩn bị skeleton, điền các nhãn gold cần thiết.
 
 Mỗi sample có thể có dạng:
 
