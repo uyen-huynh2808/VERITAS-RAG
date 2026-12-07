@@ -6,7 +6,7 @@ VERITAS-RAG là prototype hỏi đáp pháp luật Việt Nam, tập trung vào 
 
 - Pipeline xử lý PDF từ `data/incoming` qua Bronze, Silver và Gold.
 - Metadata văn bản, trang PDF, bảng và cấu trúc Điều/Khoản/Điểm được trích xuất để tạo các chunk có provenance.
-- Contract được đánh giá tại bốn checkpoint: pre-parse, Bronze, Silver và Gold.
+- Contract được đánh giá tại bốn checkpoint: pre-bronze, Bronze, Silver và Gold.
 - Benchmark so sánh BM25, Naive Dense RAG và VERITAS trên cùng Gold corpus, dùng chung generator và bộ đánh giá.
 - Contract evaluation chạy trên PDF kiểm thử có manifest hoặc chấm một file kết quả JSON có sẵn.
 
@@ -17,7 +17,7 @@ PDF đầu vào
   ↓
 PDF parser + trích xuất metadata / provisions
   ↓
-Pre-parse contract
+Pre-bronze contract
   ↓
 Ghi Bronze → Bronze contract checkpoint
   ↓
@@ -32,7 +32,7 @@ Naive Dense ──────┼→ Generator dùng chung (Groq) → Benchmark 
 VERITAS temporal ─┘
 ```
 
-Parser trích xuất metadata trước khi pre-parse contract được gọi. Bronze và Silver được ghi trước checkpoint tương ứng. Nếu checkpoint thất bại, pipeline dừng promote xuống tầng tiếp theo; dữ liệu đã ghi ở tầng hiện tại vẫn còn. Gold chỉ được ghi sau khi qua Gold checkpoint. Silver checkpoint đánh giá nội dung và dữ liệu parser trả về, không đọc lại dữ liệu đã persist để kiểm chứng round-trip.
+Parser trích xuất metadata trước khi pre-bronze contract được gọi. Bronze và Silver được ghi trước checkpoint tương ứng. Nếu checkpoint thất bại, pipeline dừng promote xuống tầng tiếp theo; dữ liệu đã ghi ở tầng hiện tại vẫn còn. Gold chỉ được ghi sau khi qua Gold checkpoint. Silver checkpoint đánh giá nội dung và dữ liệu parser trả về, không đọc lại dữ liệu đã persist để kiểm chứng round-trip.
 
 Mỗi logical document trong luồng materialize benchmark hiện dùng một physical PDF. `doc_version_hash` là SHA-256 của file PDF đó. Parser có API multi-part, nhưng pipeline benchmark chưa materialize tài liệu nhiều part.
 
