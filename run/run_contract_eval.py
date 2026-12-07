@@ -15,7 +15,7 @@ Two modes
    Silver provisions, Gold-ready chunks from ``ChunkBuilder`` - and is then
    validated by the four contract checkpoints::
 
-       pre_parse  (Schema + document Provenance)
+       pre_bronze  (Schema + document Provenance)
        bronze     (Schema + document Provenance)
        silver     (Temporal incl. cross-document relations + Quality incl.
                    provision-structure integrity)
@@ -448,7 +448,7 @@ def save_json(
 # PDF mode: run the real ingestion path on defect PDFs
 # ---------------------------------------------------------------------------
 
-CHECKPOINTS = ("pre_parse", "bronze", "silver", "gold")
+CHECKPOINTS = ("pre_bronze", "bronze", "silver", "gold")
 
 DEFAULT_PDF_DIR = PROJECT_ROOT / "data" / "contract"
 MANIFEST_NAME = "expected_results.json"
@@ -792,7 +792,7 @@ class PDFContractEvaluator:
         # 3-12. Contract checkpoints -----------------------------------------
         contract_started = time.perf_counter()
         reports = {
-            "pre_parse": self.contract.validate_pre_parse(dict(metadata)),
+            "pre_bronze": self.contract.validate_pre_bronze(dict(metadata)),
             "bronze": self.contract.validate_bronze(dict(metadata)),
             "silver": self.contract.validate_silver(
                 dict(metadata),
