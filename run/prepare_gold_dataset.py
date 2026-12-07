@@ -607,20 +607,20 @@ class BenchmarkDatasetBuilder:
         #    FAIL → no Bronze
         # --------------------------------------------------------------
 
-        pre_parse_report = (
-            self.contract.validate_pre_parse(
+        pre_bronze_report = (
+            self.contract.validate_pre_bronze(
                 metadata_for_contract
             )
         )
 
-        if pre_parse_report["status"] != "PASSED":
+        if pre_bronze_report["status"] != "PASSED":
             logger.warning(
                 "Pre-parse contract validation failed: %s",
                 logical_doc_id,
             )
             logger.warning(
                 "Contract report: %s",
-                pre_parse_report,
+                pre_bronze_report,
             )
             return False
 
