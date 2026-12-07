@@ -52,7 +52,7 @@ class ExecutableDocumentContract(
     Validation is enforced across the Medallion lifecycle
     through multiple checkpoints.
 
-    Pre-parse:
+    Pre-bronze:
         Schema + document-level provenance
 
     Bronze:
@@ -1425,7 +1425,7 @@ class ExecutableDocumentContract(
         return report.model_dump()
 
     # ========================================================
-    # Pre-parse checkpoint
+    # Pre-bronze checkpoint
     # ========================================================
 
     def validate_pre_bronze(
