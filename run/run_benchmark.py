@@ -337,6 +337,10 @@ def main():
 
     args = parser.parse_args()
     config = load_system_config()
+
+    from src.core.reproducibility import set_global_seed
+    set_global_seed(config.seed)
+
     gold_path = args.gold or config.benchmark.gold_path
     dataset_path = args.dataset or config.benchmark.output_path
 
