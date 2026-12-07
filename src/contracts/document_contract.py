@@ -1428,7 +1428,7 @@ class ExecutableDocumentContract(
     # Pre-parse checkpoint
     # ========================================================
 
-    def validate_pre_parse(
+    def validate_pre_bronze(
         self,
         metadata: Dict[str, Any],
     ) -> Dict[str, Any]:
@@ -1566,7 +1566,7 @@ class ExecutableDocumentContract(
         """
         Backward-compatible single post-parse validation step.
 
-        New orchestration should use validate_pre_parse(),
+        New orchestration should use validate_pre_bronze(),
         validate_bronze(), validate_silver() and validate_gold().
         """
 
