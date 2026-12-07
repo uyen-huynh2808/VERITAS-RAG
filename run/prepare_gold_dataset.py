@@ -27,7 +27,7 @@ class BenchmarkDatasetBuilder:
 
         RAW PDF
             ↓
-        PRE-PARSE CONTRACT
+        PRE-BRONZE CONTRACT
             ├── Schema
             └── Document Provenance
             ↓
@@ -170,7 +170,7 @@ class BenchmarkDatasetBuilder:
         Compute the physical PDF hash before parsing.
 
         The hash is computed from the exact file referenced by
-        metadata.storage_path so that the pre-parse provenance contract
+        metadata.storage_path so that the pre-bronze provenance contract
         can validate document identity before Bronze persistence.
         """
 
@@ -596,7 +596,7 @@ class BenchmarkDatasetBuilder:
         ] = computed_preparse_hash
 
         # --------------------------------------------------------------
-        # 3. PRE-PARSE CONTRACT
+        # 3. PRE-BRONZE CONTRACT
         #
         #    Schema + Document Provenance
         #
@@ -615,7 +615,7 @@ class BenchmarkDatasetBuilder:
 
         if pre_bronze_report["status"] != "PASSED":
             logger.warning(
-                "Pre-parse contract validation failed: %s",
+                "Pre-bronze contract validation failed: %s",
                 logical_doc_id,
             )
             logger.warning(
@@ -625,7 +625,7 @@ class BenchmarkDatasetBuilder:
             return False
 
         logger.info(
-            "Pre-parse contract validation PASSED: %s",
+            "Pre-bronze contract validation PASSED: %s",
             logical_doc_id,
         )
 
@@ -653,12 +653,12 @@ class BenchmarkDatasetBuilder:
             != computed_preparse_hash
         ):
             logger.error(
-                "Document hash changed between pre-parse and "
+                "Document hash changed between pre-bronze and "
                 "parser output for %s.",
                 logical_doc_id,
             )
             logger.error(
-                "Pre-parse hash: %s",
+                "Pre-bronze hash: %s",
                 computed_preparse_hash,
             )
             logger.error(
