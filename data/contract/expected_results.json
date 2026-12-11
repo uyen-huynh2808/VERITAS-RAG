@@ -1,5 +1,5 @@
 {
-  "dataset": "Task1 - PDF giả lập lỗi để kiểm thử Executable Data Contract",
+  "dataset": "PDF giả lập lỗi để kiểm thử Executable Data Contract",
   "description": "Mỗi PDF lỗi chứa đúng một lỗi tương ứng một họ mutation trong README (Mục 3); 111/2026/NĐ-CP là văn bản sạch đối chứng (kỳ vọng PASS). Đọc bởi run/run_contract_eval.py.",
   "cases": [
     {
